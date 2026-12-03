@@ -1,0 +1,4 @@
+Docker Compose version v2.40.3
+PASS config --quiet [compose.yaml]
+PASS config --quiet [compose.models.yaml]
+PASS config --quiet [compose.host-models.yaml]

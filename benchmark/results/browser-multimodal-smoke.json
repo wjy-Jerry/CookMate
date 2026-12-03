@@ -1,0 +1,17 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "visionConfigured": true,
+  "voiceVision": "Possible match: chicken.",
+  "checks": [
+    "studio launch",
+    "recipe navigation",
+    "timer confirmation and pause",
+    "local preference and timer rehydration",
+    "Chromium microphone replay to Vosk, live video JPEG, VLM observation and Piper PCM response",
+    "sample video capture",
+    "sample frame inference",
+    "sample cleanup",
+    "original UI launch"
+  ]
+}
