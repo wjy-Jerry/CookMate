@@ -1,0 +1,4 @@
+{
+  "labels": ["chicken", "garlic", "pasta", "tomato", "knife", "pan", "bowl", "lemon", "stove", "oven", "other", "unclear"],
+  "prompt": "Look at the image. Name one clearly visible kitchen item or food from this list: chicken, garlic, pasta, tomato, knife, pan, bowl, lemon, stove, oven. Answer only with the item name in the list. If none is visible answer other. If visibility is poor answer unclear."
+}

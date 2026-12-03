@@ -8,12 +8,13 @@ import shutil
 import tempfile
 import threading
 import sys
+from time import perf_counter
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 
 class Vision:
-    def __init__(self, directory, device, threads):
+    def __init__(self, directory, device, threads, *, image_splitting=True):
         import torch
         from PIL import Image
         from transformers import AutoModelForImageTextToText, AutoProcessor
@@ -22,14 +23,17 @@ class Vision:
         self.torch = torch
         self.image = Image
         self.device = device
+        self.image_splitting = image_splitting
         self.dtype = torch.float16 if device == "cuda" else torch.float32
         self.processor = AutoProcessor.from_pretrained(directory, local_files_only=True)
+        self.processor.image_processor.do_image_splitting = image_splitting
         self.model = AutoModelForImageTextToText.from_pretrained(
             directory, local_files_only=True, torch_dtype=self.dtype,
             _attn_implementation="sdpa"
         ).to(device).eval()
 
     def classify(self, message):
+        started = perf_counter()
         frame = self.image.open(io.BytesIO(base64.b64decode(message["images"][0], validate=True)))
         if frame.format != "JPEG" or frame.width * frame.height > 512 * 512:
             raise ValueError("Invalid frame")
@@ -39,13 +43,23 @@ class Vision:
         batch = {key: value.to(self.device, dtype=self.dtype) if value.is_floating_point()
                  else value.to(self.device) for key, value in batch.items()}
         width = batch["input_ids"].shape[-1]
+        prepared = perf_counter()
         with self.torch.inference_mode():
-            generated = self.model.generate(**batch, do_sample=False, max_new_tokens=16)
-        tail = generated[0][width:]
+            generated = self.model.generate(**batch, do_sample=False, max_new_tokens=16,
+                                            return_dict_in_generate=True, output_scores=True)
+            tail = generated.sequences[0][width:].tolist()
+            special = set(self.processor.tokenizer.all_special_ids)
+            scores = [self.torch.log_softmax(score[0].float(), dim=0)[token]
+                      for score, token in zip(generated.scores, tail) if token not in special]
+            sequence_score = self.torch.stack(scores).mean().exp().item() if scores else None
+        finished = perf_counter()
         return {
             "message": {"content": self.processor.decode(tail, skip_special_tokens=True)},
             "prompt_eval_count": width,
-            "eval_count": len(tail)
+            "eval_count": len(tail),
+            "sequence_score": sequence_score,
+            "timing_ms": {"prepare": (prepared - started) * 1000,
+                          "inference": (finished - prepared) * 1000}
         }
 
 
@@ -57,12 +71,14 @@ def main():
     parser.add_argument("--espeak-data", help="Override Piper eSpeak data directory")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--no-image-splitting", action="store_true")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8091)
     args = parser.parse_args()
     if not (args.vision or args.piper):
         parser.error("provide --vision, --piper, or both")
-    vision = Vision(args.vision, args.device, args.threads) if args.vision else None
+    vision = (Vision(args.vision, args.device, args.threads, image_splitting=not args.no_image_splitting)
+              if args.vision else None)
     speech_temp = None
     if args.piper:
         if args.piper_lib:
@@ -142,12 +158,14 @@ def main():
                     self.respond(500, {"error": "inference failed"})
 
         def stream_voice(self, phrase):
+            started = perf_counter()
             chunks = iter(voice.synthesize(phrase))
             first = next(chunks)
             self.voice_started = True
             self.send_response(200)
             self.send_header("Content-Type", "application/octet-stream")
             self.send_header("X-Sample-Rate", str(first.sample_rate))
+            self.send_header("X-CookMate-Synthesis-Ms", f"{(perf_counter() - started) * 1000:.3f}")
             self.end_headers()
             self.write_chunk(first)
             for chunk in chunks:

@@ -1,0 +1,3899 @@
+[
+  {
+    "id": "85b1bb9d84c02cd7",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.0,
+        0.9985229,
+        0.99558496
+      ],
+      "area": 0.994114381455584,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/85b1bb9d84c02cd7.jpg",
+    "original_sha256": null,
+    "sha256": "9f092e7868b48a474635a2660ea5d7067d2301a7bf758ab3c5b90a365a67d925",
+    "mean_luma": 170.657
+  },
+  {
+    "id": "9014b160ff0251d1",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.13333334,
+        0.90625,
+        0.90833336
+      ],
+      "area": 0.702343768125,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9014b160ff0251d1.jpg",
+    "original_sha256": null,
+    "sha256": "e16dcb2344639d5ddb361a4d3f1c4c7d2ddac1c85eeca4f7593b56dc0a24225a",
+    "mean_luma": 90.336
+  },
+  {
+    "id": "d9032b832491e0f3",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.171875,
+        0.0,
+        0.9984375,
+        0.8958333
+      ],
+      "area": 0.7404622120312501,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/d9032b832491e0f3.jpg",
+    "original_sha256": null,
+    "sha256": "4bb9a69c01602f02627838cdb23f7f358dbb41ba12f7a9807d7bb59eae50b4a9",
+    "mean_luma": 127.768
+  },
+  {
+    "id": "50291259df21a35d",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.1452514,
+        0.042056076,
+        0.73743016,
+        0.885514
+      ],
+      "area": 0.49947786754649415,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/50291259df21a35d.jpg",
+    "original_sha256": null,
+    "sha256": "df772e671b9f29af013a6801a1e4fedf5cf88d036247bb5cc5a4820377ef7bca",
+    "mean_luma": 94.401
+  },
+  {
+    "id": "ddb9acb01243d190",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 1.0,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/ddb9acb01243d190.jpg",
+    "original_sha256": null,
+    "sha256": "3e28944e985fad41887c5e46dd555f9c96e046aae48f8cbe237f0985a777b394",
+    "mean_luma": 98.276
+  },
+  {
+    "id": "2880fa9149f57867",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0015625,
+        0.022916667,
+        1.0,
+        0.93333334
+      ],
+      "area": 0.9089941469484375,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/2880fa9149f57867.jpg",
+    "original_sha256": null,
+    "sha256": "56739ea0965617283c03a069183c34ec1a97177dd8f522ed38c40fafa477b932",
+    "mean_luma": 124.157
+  },
+  {
+    "id": "db7af132fd1170d2",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.759134,
+        0.486747,
+        0.95805144,
+        0.77590364
+      ],
+      "area": 0.0575182985878016,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/db7af132fd1170d2.jpg",
+    "original_sha256": null,
+    "sha256": "2699d4c28fbd994b0648245b0296b54683eb21956ac302e59b51aba999ac81b9",
+    "mean_luma": 152.787
+  },
+  {
+    "id": "b74d085a68232a3f",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 1.0,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/b74d085a68232a3f.jpg",
+    "original_sha256": null,
+    "sha256": "af72a34a09994018bc495f4ee503e6eab17e5d9bf08224b66ff85580d5d47ebe",
+    "mean_luma": 108.205
+  },
+  {
+    "id": "7a9bf369bbbbe699",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.30325443,
+        0.05506608,
+        0.4393491,
+        0.37224668
+      ],
+      "area": 0.04316658908740199,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/7a9bf369bbbbe699.jpg",
+    "original_sha256": null,
+    "sha256": "c0910b8b89757d46b4c829edfcd2f66db1ba53d4ff958eb51f9d499100b72269",
+    "mean_luma": 160.863
+  },
+  {
+    "id": "b64b82191136fc67",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.7170953,
+        0.33836207,
+        0.85779124,
+        0.5323276
+      ],
+      "area": 0.02729016257094819,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/b64b82191136fc67.jpg",
+    "original_sha256": null,
+    "sha256": "74984c27bc10ead689c1bd35058ef6c4d45523c2f2e352290bf5316d6a93efc7",
+    "mean_luma": 128.102
+  },
+  {
+    "id": "36214fe6cfba1273",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0328125,
+        0.44791666,
+        0.89375,
+        0.70416665
+      ],
+      "area": 0.22061522576562498,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/36214fe6cfba1273.jpg",
+    "original_sha256": null,
+    "sha256": "0d3491c21d3a89588070daeb9277381fbafec074db409a4ed3bd7f29433afc28",
+    "mean_luma": 61.784
+  },
+  {
+    "id": "9b2817d3ee2c5f97",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.12481645,
+        0.135255,
+        0.92511016,
+        1.0
+      ],
+      "area": 0.69204998425395,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/9b2817d3ee2c5f97.jpg",
+    "original_sha256": null,
+    "sha256": "126112f9606650f474b29c2ecc04046ac2044db4422d2af6a4b831585a86dcae",
+    "mean_luma": 145.299
+  },
+  {
+    "id": "6bc56f8366132974",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.6825095,
+        0.7221269,
+        0.9486692,
+        0.96569467
+      ],
+      "area": 0.06482792459286899,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/6bc56f8366132974.jpg",
+    "original_sha256": null,
+    "sha256": "5c8a9420f1ff2357a6f020f342b73168ef58830799cb5123e5b2c9455301fc57",
+    "mean_luma": 173.731
+  },
+  {
+    "id": "635ac16656fe05fb",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.18649046,
+        0.19955654,
+        0.4537445,
+        0.57427937
+      ],
+      "area": 0.10014619019773317,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/635ac16656fe05fb.jpg",
+    "original_sha256": null,
+    "sha256": "eee74a275cc24307eb05fe89345f3efb1f3b08b4d45c0edf28a16436099d1bbc",
+    "mean_luma": 178.431
+  },
+  {
+    "id": "8ae2a64b957c4f36",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.45353982,
+        0.104719765,
+        0.7057522,
+        0.82890856
+      ],
+      "area": 0.18264937955628216,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/8ae2a64b957c4f36.jpg",
+    "original_sha256": null,
+    "sha256": "1bf03cf248adf1a0cb1ef9447b61e486144bf0112aeca02d967bf95676524160",
+    "mean_luma": 177.714
+  },
+  {
+    "id": "1fc8f41dad194e06",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.17431192,
+        0.5607676,
+        0.57186544,
+        0.880597
+      ],
+      "area": 0.12714930376948796,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/1fc8f41dad194e06.jpg",
+    "original_sha256": null,
+    "sha256": "bb9d4b009c82c95ac028a85e05f85ed37bf6d97e3a544b33567cd497874af2ea",
+    "mean_luma": 109.105
+  },
+  {
+    "id": "58b5c1b5a4add461",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.08125,
+        0.05625,
+        0.940625,
+        1.0
+      ],
+      "area": 0.81103515625,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/58b5c1b5a4add461.jpg",
+    "original_sha256": null,
+    "sha256": "b680a91e19d2afbc5948f17c1cd13504ba3e1bf6967e97fc8b934c1c6d21c300",
+    "mean_luma": 91.26
+  },
+  {
+    "id": "b5bfc85ebf0c0da5",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.4,
+        0.05636743,
+        0.9390625,
+        0.9979123
+      ],
+      "area": 0.507551531484375,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/b5bfc85ebf0c0da5.jpg",
+    "original_sha256": null,
+    "sha256": "983f125ef7714f0a5c2497d9203f6928130af4c3513bfb6f53f9a028f800d7fc",
+    "mean_luma": 47.064
+  },
+  {
+    "id": "d07cd96a7823ccc3",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.15,
+        0.13333334,
+        0.7875,
+        0.8666667
+      ],
+      "area": 0.467500017,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/d07cd96a7823ccc3.jpg",
+    "original_sha256": "fa5bc43424455dfca4f34a6e7c8728a9e2dd485f55f7dfd6cb2d2e0a3fb62acc",
+    "sha256": "8ba934c930ebc0b545b986c32111569e999771da449bbd22db362f384054b2e7",
+    "mean_luma": 107.248
+  },
+  {
+    "id": "bcb19dc50d80a2c9",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.14749263,
+        0.13716814,
+        0.82300884,
+        0.7942478
+      ],
+      "area": 0.44386796159128855,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/bcb19dc50d80a2c9.jpg",
+    "original_sha256": null,
+    "sha256": "0271d48b0c524d90b3335b5abb8ed33936bcbc95b8e7ebacce3377e90c37a587",
+    "mean_luma": 120.125
+  },
+  {
+    "id": "418cdb0197426a92",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.3734375,
+        0.36875,
+        0.6015625,
+        0.6479167
+      ],
+      "area": 0.06368490343750001,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/418cdb0197426a92.jpg",
+    "original_sha256": null,
+    "sha256": "c65257cca3b57b77adcbcee7305615108770755d9c796efdffea8252e2955589",
+    "mean_luma": 91.298
+  },
+  {
+    "id": "44515e328e4d619d",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.22713864,
+        0.6216814,
+        0.8584071,
+        0.79646015
+      ],
+      "area": 0.11033231235322499,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/44515e328e4d619d.jpg",
+    "original_sha256": null,
+    "sha256": "7fa0e3acc9315e3ac3287b82c66750d10bbefbb9c2bc9a91f848da1e8edf0031",
+    "mean_luma": 142.47
+  },
+  {
+    "id": "6a1f0a0cc499fcba",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.1125,
+        0.25416666,
+        0.2578125,
+        0.5708333
+      ],
+      "area": 0.046015621125,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/6a1f0a0cc499fcba.jpg",
+    "original_sha256": null,
+    "sha256": "771196c89a7ef6bd49a34766a4b150d2c23891060dd4c5f634ce2470163262ed",
+    "mean_luma": 156.046
+  },
+  {
+    "id": "3185c3e8c9966a0c",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.6859375,
+        0.32083333,
+        0.8578125,
+        0.6354167
+      ],
+      "area": 0.05406901671874999,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/3185c3e8c9966a0c.jpg",
+    "original_sha256": null,
+    "sha256": "f49ac22103ee284625e9b182ae6af7719dd52f390ad5b1f95379d1c45d2e9642",
+    "mean_luma": 103.585
+  },
+  {
+    "id": "ff93272f1f840260",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.19469027,
+        0.82890856,
+        1.0,
+        1.0
+      ],
+      "area": 0.1377816013517112,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/ff93272f1f840260.jpg",
+    "original_sha256": null,
+    "sha256": "d58510e6da47c2a8c09bd15711dd5344fc041c5805bf2ec77be86216edef9745",
+    "mean_luma": 137.773
+  },
+  {
+    "id": "fab4600fdc2b48b7",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.3228477,
+        0.037527595,
+        0.6572848,
+        0.4812362
+      ],
+      "area": 0.1483926191012455,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/fab4600fdc2b48b7.jpg",
+    "original_sha256": null,
+    "sha256": "4b8da3f19eaed0f1ea0f50d4647233ccafe67ce11b76df8e6966f7e33b6a5fe0",
+    "mean_luma": 104.753
+  },
+  {
+    "id": "2523ac25dfbfa2f8",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.55625,
+        0.41458333,
+        0.7609375,
+        0.5395833
+      ],
+      "area": 0.025585931359374994,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/2523ac25dfbfa2f8.jpg",
+    "original_sha256": null,
+    "sha256": "01f5f26a52f23e2279c5554cfe4ca5b64282755f0de0e5ba90c02c312253cc65",
+    "mean_luma": 133.714
+  },
+  {
+    "id": "bfb906dcdef46ad3",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.046875,
+        0.13958333,
+        1.0,
+        0.6375
+      ],
+      "area": 0.47457682609374996,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/bfb906dcdef46ad3.jpg",
+    "original_sha256": null,
+    "sha256": "caa578c16360292a81dfe1734c6a73990a774dd1242bdd53417926b6348bf2a1",
+    "mean_luma": 143.387
+  },
+  {
+    "id": "fbdc731f2043485a",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.0,
+        0.3436807,
+        0.17525773,
+        0.98004436
+      ],
+      "area": 0.1115276505060918,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/fbdc731f2043485a.jpg",
+    "original_sha256": null,
+    "sha256": "5e9ac51bc3e8844012fac12b235e615228e01a3dd904afd5ca2226815ed00702",
+    "mean_luma": 73.159
+  },
+  {
+    "id": "987744ee1fddcc0f",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.0,
+        0.7875,
+        0.99791664
+      ],
+      "area": 0.785859354,
+      "mid": "/m/04v6l4",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/987744ee1fddcc0f.jpg",
+    "original_sha256": null,
+    "sha256": "65e13bfcd54f45060de1d7f11abe175d86c14511f1c72042e439b0517ae1430f",
+    "mean_luma": 85.383
+  },
+  {
+    "id": "bef1d1b7146ead5d",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.12291667,
+        0.1453125,
+        0.9770833,
+        0.65
+      ],
+      "area": 0.4310872210781249,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/bef1d1b7146ead5d.jpg",
+    "original_sha256": null,
+    "sha256": "53be52830d9e29e8c918cf220901603f60c739a245d912b62ddd859c8d00810a",
+    "mean_luma": 82.783
+  },
+  {
+    "id": "10c183f776fe5e73",
+    "partition": "dev",
+    "upstream": "validation",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.5850816,
+        0.4979021,
+        0.997669,
+        0.5468531
+      ],
+      "area": 0.020196565817399988,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/validation/10c183f776fe5e73.jpg",
+    "original_sha256": null,
+    "sha256": "03b92a6798e79b28b8e8564abc873a82aa949a0dfee50cf944d85e20630bf9a3",
+    "mean_luma": 118.73
+  },
+  {
+    "id": "53cc348aa9dee00f",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.94911504
+      ],
+      "area": 0.94911504,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/53cc348aa9dee00f.jpg",
+    "original_sha256": null,
+    "sha256": "cdb19f1f3dbdae57f8e8b7406d866908125e6f241fe3438aa5f02b5c71db111b",
+    "mean_luma": 100.865
+  },
+  {
+    "id": "709f524f0980400c",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.016717326,
+        0.030042918,
+        1.0,
+        0.9549356
+      ],
+      "area": 0.9094309495199917,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/709f524f0980400c.jpg",
+    "original_sha256": null,
+    "sha256": "ae9acb57b747ee3cc1e8437c870249679873ac1f13b88ae09acc136228f89600",
+    "mean_luma": 152.169
+  },
+  {
+    "id": "e8b683b22cca65d8",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.06858407,
+        0.9985251,
+        0.9712389
+      ],
+      "area": 0.9013235043912331,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/e8b683b22cca65d8.jpg",
+    "original_sha256": null,
+    "sha256": "a0bf0d1150393beffce33454d7018a76a287a53601ddf4600341dfd3f31dbe5b",
+    "mean_luma": 113.534
+  },
+  {
+    "id": "22bd54cd5a199e7f",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 1.0,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/22bd54cd5a199e7f.jpg",
+    "original_sha256": "73e0ae014395ac418ec7bd454a9556f177bc51553b47424c6cd320dddbcec7a4",
+    "sha256": "8d25e1de8114cab3d9d222f95359d420cf20898875d01065ded82ce23a876acb",
+    "mean_luma": 114.359
+  },
+  {
+    "id": "18f0e6d3ba429447",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.4609375,
+        0.34791666,
+        0.640625,
+        0.61041665
+      ],
+      "area": 0.047167966953125,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/18f0e6d3ba429447.jpg",
+    "original_sha256": "a0aafd507180c63b1911b2634ee7fc736bdcf88cde4bf4e546ee2bbf37141b2e",
+    "sha256": "b667162011baaf0901b069b5b444a7efcf93c2884984f9a4be7dfa4938bb12ea",
+    "mean_luma": 120.637
+  },
+  {
+    "id": "95d0f1658cdc1912",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.24791667,
+        0.1890625,
+        0.64166665,
+        0.4390625
+      ],
+      "area": 0.098437495,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/95d0f1658cdc1912.jpg",
+    "original_sha256": "d3a2c063bafc3331ad83a187c11d2881cff343aba8ab603c1d9724d361e4e53c",
+    "sha256": "8253450c26ba93ebfb5836cbede1183ba69c95018bb2003b8ecc90b917092ebb",
+    "mean_luma": 100.179
+  },
+  {
+    "id": "e302218457747b78",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.3098782,
+        0.15903614,
+        0.97158325,
+        0.9686747
+      ],
+      "area": 0.535741923826728,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/e302218457747b78.jpg",
+    "original_sha256": "1a4ca88052cbbc79e5821f047a24b22ce139d1c7bc77d05b854d330ea523ed92",
+    "sha256": "7ad0f91250ce0a2081d628357e1e7302c87b3655a1de6f7192a09576b4116407",
+    "mean_luma": 117.267
+  },
+  {
+    "id": "38803d0bee189f85",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.20577617,
+        0.99819493,
+        0.8519856
+      ],
+      "area": 0.6450429767441899,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/38803d0bee189f85.jpg",
+    "original_sha256": "d8018f0c63c299d09d23949ed2db38b80879a3b5f1246a65cd08cda4dfdf6f57",
+    "sha256": "1772c423bb2841bc348ec1a194e8104d2c79ffb938cff2c72a3dfdc53d39aff5",
+    "mean_luma": 138.852
+  },
+  {
+    "id": "3d560da944972c84",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.16371681,
+        0.57522124,
+        0.30088496,
+        0.7477876
+      ],
+      "area": 0.023670608353434004,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3d560da944972c84.jpg",
+    "original_sha256": "e2be91fa95637d28751e8f46ac46866276690ea31239a6401be006671c17802a",
+    "sha256": "bcf3bd4a26bdabfdac84e7198c1987e536d7a7be489cd963e393002020cf6867",
+    "mean_luma": 206.87
+  },
+  {
+    "id": "b42c9344c6d38fc8",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0515625,
+        0.020833334,
+        0.9078125,
+        0.91041666
+      ],
+      "area": 0.7617057228875,
+      "mid": "/m/05z55",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/b42c9344c6d38fc8.jpg",
+    "original_sha256": "7f3ca3bb1352bbe7d3fec42fc82f69611338dacfbb6e02d94e14f1568eb7a26c",
+    "sha256": "189912ac738f5da753d011cf40e891999d9a5d50aa30ca31c540a70bc079b272",
+    "mean_luma": 127.726
+  },
+  {
+    "id": "cb9a338c89c50e94",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.09672387,
+        0.12943633,
+        0.86115444,
+        0.88517743
+      ],
+      "area": 0.577711599845427,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/cb9a338c89c50e94.jpg",
+    "original_sha256": "c8b0ec0b81f0bfde15283a246116b2ab1c40dab1feb21eb656278dd21cdb75a2",
+    "sha256": "7c1e90d2ec91039d299a888f45e5cb6208020ddf7ac48b58a343ab4303f4db28",
+    "mean_luma": 130.613
+  },
+  {
+    "id": "cea0bb0c123285a8",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.115523465,
+        0.47920433,
+        0.85379064,
+        0.86799276
+      ],
+      "area": 0.2870297358887853,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/cea0bb0c123285a8.jpg",
+    "original_sha256": "4128fda39a3ff48657d4ac58f3100572ae2b87605f578a898c47a694f5329111",
+    "sha256": "845e637c53660cc367f61bb6c98ed9cd8cef9633196850d9f0930fd2fd3dff33",
+    "mean_luma": 170.419
+  },
+  {
+    "id": "ad559c3c6afb0471",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.34183672,
+        0.11,
+        0.65816325,
+        0.89166665
+      ],
+      "area": 0.2472618990112245,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ad559c3c6afb0471.jpg",
+    "original_sha256": "2783836c2364c5a96c090d6640276270f9913945cf7249c3a0f22c54045f36d3",
+    "sha256": "788133e7067ed6d1d410c09e9e2aae67a1ab423d68964429a8dacad50ab6ec4b",
+    "mean_luma": 242.376
+  },
+  {
+    "id": "dce80d7ba8ad2390",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.08222222,
+        0.565,
+        0.8755556,
+        0.9866667
+      ],
+      "area": 0.33452226834444604,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/dce80d7ba8ad2390.jpg",
+    "original_sha256": "f05d4db75ef05bad8d99738272c2379e51aa427a17afac7d579319a5f2135638",
+    "sha256": "a2b709fd2d34fbb33f8c5417dcfd608036bc1c2b7c450bff94a86d7472ade217",
+    "mean_luma": 99.953
+  },
+  {
+    "id": "aa2b39663d8a9b80",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.2976996,
+        0.44819278,
+        0.6197564,
+        0.9879518
+      ],
+      "area": 0.17383306275233598,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/aa2b39663d8a9b80.jpg",
+    "original_sha256": "724486bbe82b09579f92454d96d5e684f0974f37f096b8704fdb1850bc87af54",
+    "sha256": "242319176bd14c03777e345e859f0a66647323eae95dba9f8c9531fbf7a03409",
+    "mean_luma": 105.256
+  },
+  {
+    "id": "68f42c5bd9fec4a7",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.0,
+        0.7705882,
+        0.85365856,
+        0.94264704
+      ],
+      "area": 0.14687950158967042,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/68f42c5bd9fec4a7.jpg",
+    "original_sha256": "600372061a7cc9b2263fd721cf4e5df9019cdf004542b0ae4235920d95815190",
+    "sha256": "ee1d18e6454a095fae581835538cc0dae7d19726d1f8e467067fb7cc5f422e2c",
+    "mean_luma": 101.175
+  },
+  {
+    "id": "440460bcbdfe4fa2",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.095729016,
+        0.119469024,
+        0.9484536,
+        1.0
+      ],
+      "area": 0.7508504102087139,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/440460bcbdfe4fa2.jpg",
+    "original_sha256": "86eeaa55657c4070b009be1af1c2c8d0492c92d9e06cdaec85e700d2c4e22d50",
+    "sha256": "9706a4a33d3686c08e2ca757fd7dd709f6f0da8860a8215f78f5fb95fc2448e7",
+    "mean_luma": 116.368
+  },
+  {
+    "id": "f6fe56404a09b5e1",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.2796875,
+        0.65625,
+        0.428125,
+        0.8625
+      ],
+      "area": 0.03061523437500001,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f6fe56404a09b5e1.jpg",
+    "original_sha256": "31d5807e75ecacaa1bb730ac8617948175b3d446248b2218679318897788ed97",
+    "sha256": "377579ad28f9969506fc6f0ccca373ea4071dbffb595fae7f41393a163bcf3b6",
+    "mean_luma": 103.56
+  },
+  {
+    "id": "41888d280a8072d3",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.44791666,
+        0.6890625,
+        0.75208336,
+        0.9421875
+      ],
+      "area": 0.07699219593749997,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/41888d280a8072d3.jpg",
+    "original_sha256": "913e0659886cd17c76e43702cde99f84fb63dfe8ed8abbac86ee63db72e5e02e",
+    "sha256": "225393313efe54ccd9634fb2b8bf953a76c71c1e99dd0b6e145f43848fac974b",
+    "mean_luma": 105.983
+  },
+  {
+    "id": "6a67aec8d5309910",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.054151624,
+        0.010830325,
+        0.34476534,
+        0.2797834
+      ],
+      "area": 0.07816145255537671,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6a67aec8d5309910.jpg",
+    "original_sha256": "e9cfd2b13f033c91fc4dad1ff5cb0961e698b610089b4ba4fa96e0df5bd2c566",
+    "sha256": "d6476be116681f7363daa1f495e7977e371290052088144f43e6d8b78ba118ea",
+    "mean_luma": 92.18
+  },
+  {
+    "id": "f69adb509240c2e9",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.0,
+        0.0,
+        0.953125,
+        0.9976526
+      ],
+      "area": 0.950887634375,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f69adb509240c2e9.jpg",
+    "original_sha256": "a272e2fa077ddc2df1f457ff94a9af8e6bbe3fccd2e6639ef653a3ea805af011",
+    "sha256": "3de69b9ee646be45432c74b7c8b53306b54eedfce87d9afe281f33c1adb17219",
+    "mean_luma": 82.457
+  },
+  {
+    "id": "fd0ca27b7ea3663d",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.16542473,
+        0.6498906,
+        0.414307,
+        0.8708972
+      ],
+      "area": 0.05500462429298201,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/fd0ca27b7ea3663d.jpg",
+    "original_sha256": "8830bc99c61859a0aba1297fbf322da39c26270ac221f9e2eec9ba49f6ecc7fe",
+    "sha256": "6e253c76f9950a6b9a4b3902fbc0d7855883baabbdd1ceafacedd65facf4df30",
+    "mean_luma": 104.975
+  },
+  {
+    "id": "cc2ccb69d9b6a651",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.055964652,
+        0.29646018,
+        0.29602358,
+        0.5243363
+      ],
+      "area": 0.05470369708399935,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/cc2ccb69d9b6a651.jpg",
+    "original_sha256": "7d84c13eec5768531e6d3b78a5b76de4cf12f7cbcaf4cfe103a311db481df10c",
+    "sha256": "21873aa99d1edfe73119f1015c2257878ac35bfc773cf09b970344541be5d760",
+    "mean_luma": 137.937
+  },
+  {
+    "id": "527c5821fba5ac98",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.15625,
+        0.14583333,
+        0.8953125,
+        0.74583334
+      ],
+      "area": 0.443437507390625,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/527c5821fba5ac98.jpg",
+    "original_sha256": "14749d1ce2386f6235f64c84d10b51cc64661e2510f342e98a4ae5a72e039387",
+    "sha256": "a645c763e943470ebd7e1dfb78e6558c4f7099e05503c7d9580c04e2e73645dd",
+    "mean_luma": 90.901
+  },
+  {
+    "id": "b12ed97b197f9c45",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.7703125,
+        0.65416664,
+        0.9703125,
+        0.91041666
+      ],
+      "area": 0.05125000400000001,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/b12ed97b197f9c45.jpg",
+    "original_sha256": "d648fdf32bc15fe125c902e6b7c890787239319cc46531b5b1d96e2b28d1259e",
+    "sha256": "9922979035cacc1d0bbcc55d6c7c6f645beda9ccd8531ff506b33eeb7dccc293",
+    "mean_luma": 113.572
+  },
+  {
+    "id": "958db65f66dd29ea",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.13125,
+        0.2875,
+        0.6796875,
+        0.64375
+      ],
+      "area": 0.19538085937500005,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/958db65f66dd29ea.jpg",
+    "original_sha256": "092ec2745bffb3828d467e0489487c4b44dbaba7eac8acd21f18bf60c3fa11fc",
+    "sha256": "534c17fa344f8b7cb1ad9facdcca2eba7d168c176d40a415d8a5a5b2c410c461",
+    "mean_luma": 114.971
+  },
+  {
+    "id": "24dc4595b1b03f84",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.124,
+        0.0,
+        0.862,
+        0.99701494
+      ],
+      "area": 0.73579702572,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/24dc4595b1b03f84.jpg",
+    "original_sha256": "801ad383f7b629f9874fca93f95606d1348b07c0255d3ce274674636d6b8e189",
+    "sha256": "cbf6a409732c11a8d771835f13f95508f7631470a2d22760bd55b13098a5dd08",
+    "mean_luma": 189.978
+  },
+  {
+    "id": "e4b801c660eab0bd",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.5436508,
+        0.69166666,
+        0.78373015,
+        0.98333335
+      ],
+      "area": 0.07002314935185151,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/e4b801c660eab0bd.jpg",
+    "original_sha256": "1117a728902ee21adf5d3492098aee76676efbafaa78fea3b294f324bf87acdd",
+    "sha256": "25b6dd1994b14966f1e43c8496fa05f1c9b02fe1ae897810087d041ffd7c6495",
+    "mean_luma": 120.245
+  },
+  {
+    "id": "8426ee6831e88e68",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.4140625,
+        0.49375,
+        0.5921875,
+        0.68333334
+      ],
+      "area": 0.03376953243749999,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/8426ee6831e88e68.jpg",
+    "original_sha256": "8fd143f80a44a489305a314693dedf5afb91cbb2a2cfe5acf0792d1481ecdc15",
+    "sha256": "528343d7b3620197e84179e27ad180e9e178039bf63cae0f703fa4265fe6956f",
+    "mean_luma": 149.191
+  },
+  {
+    "id": "12727e5c555c41ec",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.422452,
+        0.65562916,
+        0.73855245,
+        1.0
+      ],
+      "area": 0.10885577749087799,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/12727e5c555c41ec.jpg",
+    "original_sha256": "0eeacf5ff4e62377ebf3813f843f4b423c11ec8e088180434c5c7b0fbe851fb6",
+    "sha256": "2a27c05b94dceae7122efb59dc32c2506307073f6ad528538f464f11f57b8231",
+    "mean_luma": 65.885
+  },
+  {
+    "id": "856147ad620858ee",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.5,
+        0.09312639,
+        0.8632353,
+        0.9977827
+      ],
+      "area": 0.32860310615974303,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/856147ad620858ee.jpg",
+    "original_sha256": "ed5679ed159894e128d8799bdf398d7113eb2c251369915f8b9689c50515a86e",
+    "sha256": "413e353b3444ca9ef46be9f3308005c0f18751d2729c3ad279f4cd5aab975375",
+    "mean_luma": 206.704
+  },
+  {
+    "id": "dbb0426e20917440",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.067746684,
+        0.32079646,
+        0.35493374,
+        0.75663716
+      ],
+      "area": 0.1251678075179792,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/dbb0426e20917440.jpg",
+    "original_sha256": "0667ee1ac97daa5b718f7fafd5f1cc048e6023dd6de2bbd0cd636b85661f53b0",
+    "sha256": "ff7d15199c7e63db56fd547cade5421afdc0529902efe86d0f4570e8c0425f54",
+    "mean_luma": 186.627
+  },
+  {
+    "id": "aaf16cba2aaf8001",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.0014771048,
+        0.0022075055,
+        1.0,
+        1.0
+      ],
+      "area": 0.9963186504169701,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/aaf16cba2aaf8001.jpg",
+    "original_sha256": "91a8b0993c2c730777a12558519df2fe9dd557915ca55866067f9107a073a1cb",
+    "sha256": "743bbae9bfe140a43187d3f8cadda3a92ee79dcfd4ae6cdc4b96996b08d00bf4",
+    "mean_luma": 86.833
+  },
+  {
+    "id": "d0c6adfe060294ed",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.0,
+        0.03318584,
+        0.8318584,
+        0.9977876
+      ],
+      "area": 0.802412076710784,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d0c6adfe060294ed.jpg",
+    "original_sha256": "d4968aa78a29469ebc78c3632d33499af5ecf30b0949081251f2cb010bcf351c",
+    "sha256": "42c19aeb6f18e5cba2cedeea8589697a876ecf38de875e6977dff2c0163cbb0c",
+    "mean_luma": 71.402
+  },
+  {
+    "id": "f91088dbfdaf8d26",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.071875,
+        0.16041666,
+        0.9578125,
+        0.8354167
+      ],
+      "area": 0.5980078479375,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f91088dbfdaf8d26.jpg",
+    "original_sha256": "233c00587d8eeee0344d4c2118361f258fef8e876f29010edecc1934ed2a1df8",
+    "sha256": "66d93a83c156db516e6745b5e25e7dcc26addc52fa5d139adebd56539ba9cb98",
+    "mean_luma": 95.603
+  },
+  {
+    "id": "bdef7fb177788c3d",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.034358047,
+        0.15703972,
+        0.88788426,
+        0.90794224
+      ],
+      "area": 0.6409149842277567,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/bdef7fb177788c3d.jpg",
+    "original_sha256": "3cc71addb67a9a7e7f89ec403c95deca5cf7a12972c2410bb78cfed73e032d25",
+    "sha256": "02a14f53e8edf0dbb1ad0ee376479e7db835e8ffe62850852ee73ad9e976182b",
+    "mean_luma": 134.57
+  },
+  {
+    "id": "3608c5c12183f9aa",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.38808665,
+        0.102888085,
+        0.57220215,
+        0.3501805
+      ],
+      "area": 0.04553036663393249,
+      "mid": "/m/07j87",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3608c5c12183f9aa.jpg",
+    "original_sha256": "0094acd82b196d64ab84ca26987b406b26e6e6ba68e25fb03b010dcbeb5236c9",
+    "sha256": "6d6514c93394d74d7bc9518d72df1e7925391d86943cf936c40fb8a895a12cae",
+    "mean_luma": 88.035
+  },
+  {
+    "id": "b4712091a42c8ea4",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.121875,
+        0.20876826,
+        0.94375,
+        0.8538622
+      ],
+      "area": 0.5301865819375,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/b4712091a42c8ea4.jpg",
+    "original_sha256": "f30af608a94f3222b3f14119a3f9b2fb19da718880da452f770fcc12e831cef3",
+    "sha256": "15cb42568f7ea9e4f833e3e90cd079f80bf5f8e3e5935f4c6b259b3fde93b371",
+    "mean_luma": 89.062
+  },
+  {
+    "id": "652acb4266a31500",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.53125,
+        0.15833333,
+        0.7984375,
+        0.68958336
+      ],
+      "area": 0.14194336739062502,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/652acb4266a31500.jpg",
+    "original_sha256": "5d04e5100c0b72de8e5a0f2087c7821e552311ebf40a2c1a4249faf4a88d20e1",
+    "sha256": "69d256693ed8f7952f25bf7100dfef42fb552e41cdde6435a688044984e28b9c",
+    "mean_luma": 94.057
+  },
+  {
+    "id": "1c68d9eb5a921a43",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.265625,
+        0.30416667,
+        0.465625,
+        0.5416667
+      ],
+      "area": 0.047500006,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/1c68d9eb5a921a43.jpg",
+    "original_sha256": "8f5d7d07671c136d3952e9db521fe229af80a34ae606819dde016a69c440ccf3",
+    "sha256": "80742b6f680e230ebf3a17fb64ac1b2d1389c48ec008bf4a9ab0cb86482d043e",
+    "mean_luma": 151.932
+  },
+  {
+    "id": "d6fdb7f6b0d43d19",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.13798219,
+        0.14065935,
+        0.7240356,
+        0.85934067
+      ],
+      "area": 0.4211856382893012,
+      "mid": "/m/04kkgm",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d6fdb7f6b0d43d19.jpg",
+    "original_sha256": "803ecf6839f359c5e22ed92bad25f6a5024e9bfab2fa1945a8943503222e527d",
+    "sha256": "1347843f7f8b10f5fc1c11cb1d53264f36c43025b758c9166834b3ffb1ca3cf7",
+    "mean_luma": 173.086
+  },
+  {
+    "id": "ca496701f5bb00f1",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.045655377,
+        0.3858093,
+        0.9499264,
+        0.5875831
+      ],
+      "area": 0.1824582005405974,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ca496701f5bb00f1.jpg",
+    "original_sha256": "5bc77d01f86e77a5328bdbf45d68847e2a12f6c824b63e61e795e2325347bf60",
+    "sha256": "6199b98ac6591ad38a6a671c8188eff1b40980e8163b28c08fbebf9780bda24d",
+    "mean_luma": 188.343
+  },
+  {
+    "id": "ffc356ccf3861654",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.6015625,
+        0.40208334,
+        0.9671875,
+        0.94166666
+      ],
+      "area": 0.19728515137499997,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ffc356ccf3861654.jpg",
+    "original_sha256": "f4e2cea32113ab9188eb6c159b11cfa63444de64e1c6f82be4115484edc44c52",
+    "sha256": "160c1527c9bfd6d4d7881546cfe8779e8d2cd12cd2366f8bf3ee81cc4431b563",
+    "mean_luma": 168.94
+  },
+  {
+    "id": "8fdb919566b4ba09",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0,
+        0.17073171,
+        1.0,
+        0.6962306
+      ],
+      "area": 0.52549889,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/8fdb919566b4ba09.jpg",
+    "original_sha256": "69223081e5ec8ff82df7654351e82291ff5e06aef4976a68db476b77c58fc9c9",
+    "sha256": "889b4ee6a680238f9c73b451d8c4bc6132fe266b13db59bff0e049de456dd82b",
+    "mean_luma": 177.684
+  },
+  {
+    "id": "a0620646a2b9d6e7",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.32448378,
+        0.23451327,
+        0.55309737,
+        0.46460176
+      ],
+      "area": 0.052601355716579104,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/a0620646a2b9d6e7.jpg",
+    "original_sha256": "16b003a5eca102a7fc0174c5c58be28121397f302720a26c84360be847ab23ab",
+    "sha256": "2bb798c98b52faac1cbc733a530458f550482cf61e7a1de17cd3951e058cbd1a",
+    "mean_luma": 108.608
+  },
+  {
+    "id": "5377023127e59034",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.6909091,
+        0.52926207,
+        0.96909094,
+        0.8015267
+      ],
+      "area": 0.07573907574031917,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/5377023127e59034.jpg",
+    "original_sha256": "fdd0d3df72b5c170f9c7ca0144f1faff7e45c74ed5e9de0fb477a8ffb2b81320",
+    "sha256": "29e29850d1d49a9ffd49051f58d921f98c25b7ecc40592486c8e3d0058f7f274",
+    "mean_luma": 128.032
+  },
+  {
+    "id": "71b37115872dac1a",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.25,
+        0.07522124,
+        0.6084071,
+        0.31563422
+      ],
+      "area": 0.086165718964158,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/71b37115872dac1a.jpg",
+    "original_sha256": "4e9cd11b50212e4f0c58f19ef476e984f0f7896a46fb5c922dcceed4953b75d9",
+    "sha256": "80eff4f7be1f13a7ee5f2aa560eb40eb2fd78936753230e931d9b70ba6eaa160",
+    "mean_luma": 121.434
+  },
+  {
+    "id": "7856ef4679862964",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.28159645,
+        0.6303387,
+        0.68070954,
+        0.9263623
+      ],
+      "area": 0.11814689370892396,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/7856ef4679862964.jpg",
+    "original_sha256": "ad7e62ffb35ef470cb62b05c0c93cda123bb26dfabf0562082fc9c871d3e31df",
+    "sha256": "d750865ead42102fde2317bebd9fcd36ecedb02b35c5663a28adc8881d766827",
+    "mean_luma": 124.973
+  },
+  {
+    "id": "79187bfa50516097",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.0,
+        0.033333335,
+        0.66875,
+        0.99791664
+      ],
+      "area": 0.64506508521875,
+      "mid": "/m/09k_b",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/79187bfa50516097.jpg",
+    "original_sha256": "2f4b21b7a6d8656fd11d70ad3b44b79d9be09ec7b11e4e74f7fe5418cc65c3ca",
+    "sha256": "c36b86bf23b55b2f0d01d7dc910bc4fa467c5e4f56cc31ce0983a6dc21f4b72d",
+    "mean_luma": 126.822
+  },
+  {
+    "id": "ac5cf204296bbfae",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.4097473,
+        0.27436823,
+        0.98194945,
+        1.0
+      ],
+      "area": 0.41520805890230555,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ac5cf204296bbfae.jpg",
+    "original_sha256": "22f23a17f4d90f55b3860377d414dc4a35676570e48890e6cfca31d57308c003",
+    "sha256": "49ba6aad8d202ddcf8d466eb8da9282ac7f7f830503074d0cac2313a9507843c",
+    "mean_luma": 144.554
+  },
+  {
+    "id": "e1f2937a9d457b15",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.02349486,
+        0.35920176,
+        0.979442,
+        0.59866965
+      ],
+      "area": 0.22891864456733468,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/e1f2937a9d457b15.jpg",
+    "original_sha256": "b6854eccb6b21cad371bfcd3060d647c29ca02fd0b9d2f64c2b9cfe997682960",
+    "sha256": "6b27d1ab8ba31bee648f29b8e432e872e6348456adc84af5d2d4500296d9db0f",
+    "mean_luma": 172.487
+  },
+  {
+    "id": "567f184e5b24f067",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.29749632,
+        0.11283186,
+        0.7437408,
+        0.90707964
+      ],
+      "area": 0.3544286875772544,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/567f184e5b24f067.jpg",
+    "original_sha256": "4cd2530361489466f0a8763a1561deed0a649bf6e43704fcd18fbe976ca736b3",
+    "sha256": "c6569d1b97207f574f03fd41434f4cc021132eeb0bad438fb50c1d62e1a2c937",
+    "mean_luma": 238.488
+  },
+  {
+    "id": "cb1d48a8133c9afb",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.054166667,
+        0.9984375,
+        0.99791664
+      ],
+      "area": 0.9422753636671876,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/cb1d48a8133c9afb.jpg",
+    "original_sha256": "8e1d0a2f8a0fc20376cc19f01f05ad631b979d08dc177992f5761d5c82cdb4f9",
+    "sha256": "3b35f0ee6bd858d314d24b468bb95b29a9437ce813eeda24c0326adf9138c179",
+    "mean_luma": 177.215
+  },
+  {
+    "id": "3dab4983c5513daf",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.26843658,
+        0.07522124,
+        1.0,
+        0.82743365
+      ],
+      "area": 0.5502910832260423,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3dab4983c5513daf.jpg",
+    "original_sha256": "a56d290cbd98415652129d2a59c9eab07456d14f27dad6f861132d81eec64996",
+    "sha256": "cdbe449ea0919a3a4c79f5b42cc57d2fe10705b9d7ca9a33b6dcd5160d7b16b3",
+    "mean_luma": 124.047
+  },
+  {
+    "id": "616b87c828ea63a7",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.0,
+        0.0,
+        0.99819493,
+        0.99819493
+      ],
+      "area": 0.9963931182777049,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/616b87c828ea63a7.jpg",
+    "original_sha256": "4b13e733008f1af7cebfcce79afcca4940553dc21cfecf68fcdcc1b5cf55aa5a",
+    "sha256": "c4db50f65afeb4c824dd41abedf39e4edf1ffc33cb2d1a571168b8c9772fb885",
+    "mean_luma": 103.118
+  },
+  {
+    "id": "6c31b74ad1e7b8ca",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.6108527,
+        0.16,
+        0.8,
+        0.51578945
+      ],
+      "area": 0.067296613835985,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6c31b74ad1e7b8ca.jpg",
+    "original_sha256": "d71d50f8ab05d5873c6177796a2a83f0a112ab6eac8ddf668d3649d125ac6f29",
+    "sha256": "344f4ea7a4544ad17e95a63d5044dfae43c50bf56f6a56ad1a5d550ddde09e80",
+    "mean_luma": 93.42
+  },
+  {
+    "id": "a266447e286d2b00",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.32490975,
+        0.44223827,
+        0.8790614,
+        0.7743682
+      ],
+      "area": 0.18405034872388448,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/a266447e286d2b00.jpg",
+    "original_sha256": "e01b4262fb95b09ba4844bcbccdf05adf7547d37eb9f602e54f6e0940a4626aa",
+    "sha256": "b18566090759720a43eb110c50006ab34b064547e481fbd9ffa5d187b93a663c",
+    "mean_luma": 105.187
+  },
+  {
+    "id": "23ab22b183cb37cd",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0,
+        0.025,
+        0.978125,
+        0.8020833
+      ],
+      "area": 0.7600846028125,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/23ab22b183cb37cd.jpg",
+    "original_sha256": "2d682e7f825e329ba70fba496955283851ece293117894bda11e8884fed32d27",
+    "sha256": "3fd4b905e7446cd032aa48927b7d19e3dd4b95fa6e616fe2cc9801c3859723d2",
+    "mean_luma": 128.996
+  },
+  {
+    "id": "92f9b261472a2fb5",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.05625,
+        0.15208334,
+        0.9640625,
+        0.9375
+      ],
+      "area": 0.7130110616562501,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/92f9b261472a2fb5.jpg",
+    "original_sha256": "2db0d049efd5ed5fd864211c2f067c537a2b0d2a7cdf5bf75e7fa906fe9f883c",
+    "sha256": "4bf348cc76d1db73d26fca01358be58d3f215800a43e9a2a3bd15cc169db5161",
+    "mean_luma": 82.337
+  },
+  {
+    "id": "151ff0336676b9b4",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.0,
+        0.18592058,
+        0.6732852,
+        0.5469314
+      ],
+      "area": 0.24306324214586397,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/151ff0336676b9b4.jpg",
+    "original_sha256": "e9049a5ec875cf043c2880b744b638c5350cb018151926ce67672a4be7e62065",
+    "sha256": "ef983619a77b0c1c877b556fa1a122d1e339b1c5b3fcb183fdb53e7f37d72f22",
+    "mean_luma": 123.866
+  },
+  {
+    "id": "32fc8ec0746a0b51",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.20250522,
+        0.9828125,
+        0.9102296
+      ],
+      "area": 0.6955603672187499,
+      "mid": "/m/04v6l4",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/32fc8ec0746a0b51.jpg",
+    "original_sha256": "759c78f3df197139ded9e9f4ac3ac894cb9c847032415ce70c637089d2be097c",
+    "sha256": "f99ca81376e74c0a09bb6a13f47dce915c54ac6cf966efd6e2e44f89b006782a",
+    "mean_luma": 144.962
+  },
+  {
+    "id": "17d6e0c2ef2c474f",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.033333335,
+        0.115625,
+        0.98333335,
+        0.8265625
+      ],
+      "area": 0.6753906356640624,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/17d6e0c2ef2c474f.jpg",
+    "original_sha256": "b3cb1c2cbb15c414d175f5abcdbac4715bc06ee16796bf4793232b3f80bfb1da",
+    "sha256": "c5660d5c9323c70844157ca4912f8a330b4c81e879aab72702b20779b100c123",
+    "mean_luma": 108.004
+  },
+  {
+    "id": "6ad78bbc4b44e3c6",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.17083333,
+        0.503125,
+        0.5125,
+        0.5921875
+      ],
+      "area": 0.030429687796874973,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6ad78bbc4b44e3c6.jpg",
+    "original_sha256": "5fa0f0192301d0679f177933fa5029855e87e1fc43fe833598dc8c41b878fc9a",
+    "sha256": "7334c03134de13d16991bbf37db11e3b65a402e6588b433dbf9ada59dfeb47b5",
+    "mean_luma": 115.454
+  },
+  {
+    "id": "6d261123912ce177",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.5796897,
+        0.40415704,
+        0.7757405,
+        0.5773672
+      ],
+      "area": 0.033957990436128,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6d261123912ce177.jpg",
+    "original_sha256": "1eff446a8101910176f50226b2dddd80a132c8510f076cda7a300ef4a2071492",
+    "sha256": "bdea57ae6fc1abe39c78f8d160121978c5ae63c9246051ddff27096afc132f4b",
+    "mean_luma": 84.376
+  },
+  {
+    "id": "171262219d941f83",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.56498194,
+        0.16787003,
+        0.77075815,
+        0.5
+      ],
+      "area": 0.0683444464540137,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/171262219d941f83.jpg",
+    "original_sha256": "22992ca6f8bfbda399274a02224f16ca3fbd039ef109810527a7d87ae5e251aa",
+    "sha256": "d5140b7ea7d051e1bef779e762377f3c6013f6fd873812a3cd131b98ef19c198",
+    "mean_luma": 136.436
+  },
+  {
+    "id": "8444691a31b82ffb",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "lemon",
+    "target": {
+      "name": "lemon",
+      "box": [
+        0.5320285,
+        0.36996338,
+        0.76156586,
+        0.5677656
+      ],
+      "area": 0.045402999380939196,
+      "mid": "/m/09k_b",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "lemon"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/8444691a31b82ffb.jpg",
+    "original_sha256": "0ae1e601ba3d21d34f3f1f58857a3a9220d8d53235b0d39f7150f41394a28718",
+    "sha256": "ce8d8fa0994f5550c2364926f129131dee2b7bf2cefa1c403843a5cbb28b1250",
+    "mean_luma": 28.971
+  },
+  {
+    "id": "0819e79e097b0e64",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.03125,
+        0.0,
+        0.9515625,
+        0.175
+      ],
+      "area": 0.1610546875,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/0819e79e097b0e64.jpg",
+    "original_sha256": "4966f910db14b6cb598051677f0f374fa7b9612df8535a50acc8288b3adc9f77",
+    "sha256": "642094a17a3d6020490847781a3e5c0b9b6e78495716e01ebce34de3d28426ad",
+    "mean_luma": 125.747
+  },
+  {
+    "id": "a5c9e103a9449a41",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.003125,
+        0.0020833334,
+        0.9203125,
+        1.0
+      ],
+      "area": 0.9152766926471875,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/a5c9e103a9449a41.jpg",
+    "original_sha256": "bcd2a54779cd198501ebd831ebfcb8ee870e11d29bc50fa06555605c28b20482",
+    "sha256": "b2fabc7d3240bc3db07a035b9ee1240227dabc1918c53bfc566fc6586345959a",
+    "mean_luma": 104.142
+  },
+  {
+    "id": "57107968b00b7433",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.13493253,
+        0.036956523,
+        0.66866565,
+        0.22391304
+      ],
+      "area": 0.09978488512274304,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/57107968b00b7433.jpg",
+    "original_sha256": "8ff27c89c6c0aa9aa82e6494d7f0a630e54b398ffd314382bc345c21317f8f02",
+    "sha256": "648959c4a5a1b46926ffd93a03731335d3e0c45fe44ad07d5f15ff74c6ad0232",
+    "mean_luma": 96.025
+  },
+  {
+    "id": "a495c038d94fc979",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0875,
+        0.108333334,
+        0.9203125,
+        1.0
+      ],
+      "area": 0.742591145278125,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/a495c038d94fc979.jpg",
+    "original_sha256": "70f6e2af6c14f05ac4956dc876c9284fa602e4761f3def0dc0378604635d5a02",
+    "sha256": "30eb70ee1c124c53a9a35104377060b35202a46fcfa1026e5155a2a6b032c6f3",
+    "mean_luma": 93.892
+  },
+  {
+    "id": "36a27300d604a6c1",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.059375,
+        0.0,
+        0.8296875,
+        0.1565762
+      ],
+      "area": 0.1206126040625,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/36a27300d604a6c1.jpg",
+    "original_sha256": "068292a8f30b30a754ccdf38dfa363591e0eaf990badf75522bb85c0796caf16",
+    "sha256": "b73458e1254c3af91de469afc4db0dee2bfa4bb5e0e15bd5263ded3b9c4ffefc",
+    "mean_luma": 141.923
+  },
+  {
+    "id": "6660ead275b92c0b",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.184375,
+        0.2125,
+        0.7953125,
+        0.8958333
+      ],
+      "area": 0.41747393796875,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6660ead275b92c0b.jpg",
+    "original_sha256": "da9a01ccafc65f697eca6313f2a7e3e5414836743b621ed9065de64fbee04442",
+    "sha256": "cc756dd3d97f08019e7794c38a4a3a0ddb200475f02b675a8536963da31bd033",
+    "mean_luma": 62.008
+  },
+  {
+    "id": "15902f2d2dddd63e",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.1703125,
+        0.49791667,
+        0.3203125,
+        0.74583334
+      ],
+      "area": 0.0371875005,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/15902f2d2dddd63e.jpg",
+    "original_sha256": "e278d1f00facdcd540736ac54030fb3c14e5e53aacac01ddf30aa06c5a9585ed",
+    "sha256": "26a529483cdf29ad136d07d936547c3627d158bff9989874bb25606750b90b0e",
+    "mean_luma": 100.873
+  },
+  {
+    "id": "9237651ed182576a",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "tomato",
+    "target": {
+      "name": "tomato",
+      "box": [
+        0.6017699,
+        0.32743362,
+        0.84513277,
+        0.6858407
+      ],
+      "area": 0.0872229756171196,
+      "mid": "/m/07j87",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "tomato"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/9237651ed182576a.jpg",
+    "original_sha256": "ebcb7f5584e6dbb05905647f305c24120bf8999fd6d5a76dd645d766c46391f5",
+    "sha256": "d3abff803a2cf5e992eef6a8e9e73c55d643f788f0faa9b76fc9b676441d9542",
+    "mean_luma": 195.334
+  },
+  {
+    "id": "0f9a09c029575e12",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.0,
+        0.52916664,
+        0.9953125,
+        0.99791664
+      ],
+      "area": 0.466552734375,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/0f9a09c029575e12.jpg",
+    "original_sha256": "46d8fb9bcf08fd82eb4861cce285bd617c73c5301fdce9e3f41f8fb5d44c8312",
+    "sha256": "d849d648c35d228dd3733ee05ea9b3bcb8b1ecea6cf8d4802e2e389671867777",
+    "mean_luma": 89.275
+  },
+  {
+    "id": "09d82bb286960716",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.0,
+        0.01875,
+        0.9984375,
+        0.99791664
+      ],
+      "area": 0.9776366921249999,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/09d82bb286960716.jpg",
+    "original_sha256": "d936f064f2d6f958821a522c48f56e3bdb58cbbdb520de1537d0abf6888e318d",
+    "sha256": "0e5ced9c5b32445b7b65ffbf3fce751f0b913f60e842b80b6d44bd7c832d66c3",
+    "mean_luma": 87.579
+  },
+  {
+    "id": "ac3ae635a0d5a679",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.0,
+        0.13537906,
+        1.0,
+        0.94404334
+      ],
+      "area": 0.80866428,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ac3ae635a0d5a679.jpg",
+    "original_sha256": "771307e0373e62bf318d84247a906ae7d0498f828394bec3eeead7752e9ce520",
+    "sha256": "b2da1ac1e86f1251965dc4ecfa82994506883787dcff5ffe8e853bce13c7826b",
+    "mean_luma": 150.062
+  },
+  {
+    "id": "f3522cfd7483cc9e",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "bowl",
+    "target": {
+      "name": "bowl",
+      "box": [
+        0.22122571,
+        0.18340611,
+        0.53064275,
+        0.51746726
+      ],
+      "area": 0.103364212211996,
+      "mid": "/m/04kkgm",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "bowl"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f3522cfd7483cc9e.jpg",
+    "original_sha256": "dcce4cff0de28f86d5c9728233fb2a4e7553df4dd1884b483e77258522ba1fc2",
+    "sha256": "24dfd79229132ef7da5bda7cbd2fe6307818f65f290c868b81d62e226b10fdd7",
+    "mean_luma": 152.562
+  },
+  {
+    "id": "f3afe69753018cae",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.041420117,
+        0.0,
+        0.7633136,
+        0.6145374
+      ],
+      "area": 0.4436305441197642,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f3afe69753018cae.jpg",
+    "original_sha256": "a7f59888e1b3a4b340adfe812432c5d18c0cceea993b6794c3f0d4f3e6d15af4",
+    "sha256": "84a8d5a7df890f149d3d7884a578ae16e8756e96f6577bd46753020eae3fe99a",
+    "mean_luma": 170.822
+  },
+  {
+    "id": "dab862ffeff4af06",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pasta",
+    "target": {
+      "name": "pasta",
+      "box": [
+        0.1953125,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 0.8046875,
+      "mid": "/m/05z55",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pasta"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/dab862ffeff4af06.jpg",
+    "original_sha256": "37e1bf014e7a61c5548cc496e245599c2ec05bc96df3b3a53fa97f24712b5af8",
+    "sha256": "cdc7b249ab83763ef9621a59585576614772c1d52fd6e219ab6ed23e38ed503d",
+    "mean_luma": 128.45
+  },
+  {
+    "id": "e75c980c218966f0",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.8979167,
+        0.5609375,
+        0.99791664,
+        0.9
+      ],
+      "area": 0.03390622965625001,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/e75c980c218966f0.jpg",
+    "original_sha256": "7069549015f2d3c54cf7a32e00ee6ef77e3e9f35e42826c170986d162854b2db",
+    "sha256": "4fdb5afb951fe31382f52a542eaae8904f9002b67d555efdca7eee0a15ad62f3",
+    "mean_luma": 130.637
+  },
+  {
+    "id": "639515b29879a242",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0265625,
+        0.40833333,
+        0.9859375,
+        0.67291665
+      ],
+      "area": 0.253834622625,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/639515b29879a242.jpg",
+    "original_sha256": "b779be7f63adb46b828d9e6953e1e6d6fc6f68a1bd60981a9ac04044f8491f5a",
+    "sha256": "a25ca5429ea98d249293c971031520a4ff7380725bfcb0887edb5ede502fa009",
+    "mean_luma": 62.251
+  },
+  {
+    "id": "fd8b6b2fcbf2b06d",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.016224189,
+        0.61725664,
+        0.93657815,
+        0.8340708
+      ],
+      "area": 0.19954577095688775,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/fd8b6b2fcbf2b06d.jpg",
+    "original_sha256": "a38c831b4a5fe4295fdb6dc445a85557c2f9c8fb2640623bfa96659906854b27",
+    "sha256": "f27621d2f485ce8a979b9eac6b6ad20505b5cf888885bf101a06109f6575a674",
+    "mean_luma": 109.23
+  },
+  {
+    "id": "5decb4347f30394f",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.428125,
+        0.22916667,
+        0.94375,
+        0.65208334
+      ],
+      "area": 0.21806640796875,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/5decb4347f30394f.jpg",
+    "original_sha256": "a6e2e4c88096410cab438c765ecd48879712e9510ce2febcff6ee29233d168aa",
+    "sha256": "c3ae46addcd0ccce0e9dd3fecdec74cee8e3f32f5943d5a8c9d659f0412123c4",
+    "mean_luma": 80.423
+  },
+  {
+    "id": "bf0ad1c2a08e14b3",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.03125,
+        0.23333333,
+        0.41875,
+        0.40625
+      ],
+      "area": 0.067005209625,
+      "mid": "/m/058qzx",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/bf0ad1c2a08e14b3.jpg",
+    "original_sha256": "16a06c393fb792d4d6d2dc89d1c8c8c3cba84babebda8a611b1c6781351c7753",
+    "sha256": "475314f51ae630ccffe6bf5646cdc0294181f8be9b8a038b5cf43bcd5e8bb06f",
+    "mean_luma": 80.354
+  },
+  {
+    "id": "3831e090176f2fcb",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 1.0,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/3831e090176f2fcb.jpg",
+    "original_sha256": "b7d53478d04c4ba30689aef597eda3b98f7d6b61ffa459e6d3d53b88a7f68439",
+    "sha256": "312003f69f5e339dfd8cff2d3c0074599f0bcbbd770bd326061221401df20915",
+    "mean_luma": 69.715
+  },
+  {
+    "id": "cb9a28db7dfb5afe",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.57645464,
+        0.0,
+        1.0,
+        0.6554217
+      ],
+      "area": 0.277600819878312,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/cb9a28db7dfb5afe.jpg",
+    "original_sha256": "0ed94ea64a56293c490db7d12c2f8f333d45039ef5d5c9902686f1bb6b3368c5",
+    "sha256": "67b428a9d17cca165ca7c80e6d1e715bb7a3197606ca3d1050d83cfb432175bd",
+    "mean_luma": 104.143
+  },
+  {
+    "id": "d9d729c0fee44059",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.13125,
+        0.9984375,
+        0.99791664
+      ],
+      "area": 0.8653124733750001,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/d9d729c0fee44059.jpg",
+    "original_sha256": "d34a43ee90b032cda18edafdadb73456b6b7bf32191139fa6c90b2ec3faef53f",
+    "sha256": "213ef6b6edfdd29ad8fcde48e0b77e8629c2ae6e27521540a6263cb4881ee244",
+    "mean_luma": 102.893
+  },
+  {
+    "id": "8084596d4172aeb6",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0,
+        0.025270758,
+        0.43140793,
+        0.14440434
+      ],
+      "area": 0.051395172004105254,
+      "mid": "/m/058qzx",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/8084596d4172aeb6.jpg",
+    "original_sha256": "483ea2b30e783ccb2805e45a7ef3a5b85c7c776791751a86ee970a877b480d15",
+    "sha256": "e28f7e896138026fd836062125df9fa0f9e47554719b84c0174eff9bff9169a8",
+    "mean_luma": 135.49
+  },
+  {
+    "id": "c7c71b8189908011",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.28539824,
+        0.3421829,
+        0.75884956,
+        0.47640118
+      ],
+      "area": 0.06354582183412959,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/c7c71b8189908011.jpg",
+    "original_sha256": "789b7e4c04395702c2aabe2b0c15c947cf60f2711c1ba6363b033f3669cdefa4",
+    "sha256": "d89892cf7fa115db7cc54503f1515098beee007f0c4b2120b7c53b944e6845fc",
+    "mean_luma": 94.342
+  },
+  {
+    "id": "2cfb499e4024b32c",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.01330377,
+        0.32941177,
+        0.9977827,
+        0.7441176
+      ],
+      "area": 0.4082691517831619,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/2cfb499e4024b32c.jpg",
+    "original_sha256": "6a688cc470ed2c529cb7d6bb74c00ddc8889ed0567e952910ad560465d308bc1",
+    "sha256": "f8d4af0967f3622cd278605dce3fd9f4449a05dea93bd51669bfead94c42dbbd",
+    "mean_luma": 119.113
+  },
+  {
+    "id": "00ff185256c0dc67",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.17699115,
+        0.097345136,
+        0.7942478,
+        0.5339233
+      ],
+      "area": 0.2694807749737906,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/00ff185256c0dc67.jpg",
+    "original_sha256": "69d5a7ae74e6d3fd921f986acbea450005152111c39e1d33ca23ea3fa82e4c99",
+    "sha256": "6736054a5203b15c07c96b4d6ca9b93967ef979305b32d81571d2f68ca20c94f",
+    "mean_luma": 89.006
+  },
+  {
+    "id": "535f6ac27e88e6d6",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.8875,
+        0.20416667,
+        1.0,
+        0.78125
+      ],
+      "area": 0.06492187462500003,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/535f6ac27e88e6d6.jpg",
+    "original_sha256": "23b22b4bd0a2e7038ed2bfbb5d48d7a66b369d0569340c4b614991af699eb429",
+    "sha256": "89e10f41c3f99a66a1b284180ab7ff17bd17176307670b7ab7b766c144779ba1",
+    "mean_luma": 129.685
+  },
+  {
+    "id": "7c43089cf235d1a9",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.0015873016,
+        0.14989734,
+        0.33174604,
+        0.7659138
+      ],
+      "area": 0.20338321726723407,
+      "mid": "/m/029bxz",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/7c43089cf235d1a9.jpg",
+    "original_sha256": "0ac7533e923cec66f713b1f3d3dad7006ad0f0c67ff651f1168f936b1fdf06e6",
+    "sha256": "21e6c18c944a7f5d75ccf83712a22294b72b3fc01b2173874a1e921c431c9ec7",
+    "mean_luma": 97.161
+  },
+  {
+    "id": "4fafa63aab9187e3",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.05162242,
+        0.13938053,
+        0.9439528,
+        1.0
+      ],
+      "area": 0.7679568987004987,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/4fafa63aab9187e3.jpg",
+    "original_sha256": "37674771f1e4fbbb07d439e641dccacc6fa7e02f18bf02d88ac8eb44c9d16c0f",
+    "sha256": "ec3c6b872ec0e66910e87c024c755e60cf8d2b500c55b39359ec3c4df3fd845c",
+    "mean_luma": 120.423
+  },
+  {
+    "id": "1ff181d69ef19502",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.0015337423,
+        0.587234,
+        1.0,
+        0.9
+      ],
+      "area": 0.3122862975557982,
+      "mid": "/m/058qzx",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/1ff181d69ef19502.jpg",
+    "original_sha256": "9359713b6d637c199a806972c3563ac90f9a299fd5788278c32dc68660a4730f",
+    "sha256": "56c2b49002b790a87e5c9b33d350f7faae4cd5d9b3c33c0683b55863db3fa0c3",
+    "mean_luma": 128.046
+  },
+  {
+    "id": "eefed11264749b42",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "area": 1.0,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/eefed11264749b42.jpg",
+    "original_sha256": "39719ba810625568254b5eba51f7c5aada8aeea2ccc660dd8c6ad4876d27e424",
+    "sha256": "85e2945f247f216ebcb311ec0a64f47beb485ae76505a0a471843250ee216b16",
+    "mean_luma": 59.265
+  },
+  {
+    "id": "6c93afc482872440",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.24492557,
+        0.024096385,
+        1.0,
+        1.0
+      ],
+      "area": 0.7368798658310645,
+      "mid": "/m/02wv84t",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/6c93afc482872440.jpg",
+    "original_sha256": "994ec17bbe3c226668bedb5c8befa3810d6401c3445f1aab6d5dbb9dd477a26d",
+    "sha256": "16c614aec53ba1788164c482eaae340b8b374b6379fc0f08d41faf36713c2b54",
+    "mean_luma": 122.056
+  },
+  {
+    "id": "5ec5448c6bc4e86d",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.309375,
+        0.53333336,
+        0.9953125,
+        0.99583334
+      ],
+      "area": 0.31724608003125004,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/5ec5448c6bc4e86d.jpg",
+    "original_sha256": "e8b33127e994f541d4ddc6e6ec2084b0ed9c1a8e020cfa0faf16b908fdbae1ca",
+    "sha256": "a443d7bc9a34bca8d7df1139251600d84e24c589b5913347c275608e8e8c008c",
+    "mean_luma": 139.295
+  },
+  {
+    "id": "2c43aba1965ccc40",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0546875,
+        0.020833334,
+        0.453125,
+        0.99791664
+      ],
+      "area": 0.389306629734375,
+      "mid": "/m/04v6l4",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/2c43aba1965ccc40.jpg",
+    "original_sha256": "7f31f403c47e8bd42470e5a5892d3a496d5c8ed7d5e8cb0e9e3b8a5ed2ccac67",
+    "sha256": "84b20828807af9e9224f93dad109ffa3d336d8140758ed9b350d0fac222681ee",
+    "mean_luma": 110.685
+  },
+  {
+    "id": "865818e827cdfe7b",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.054411765,
+        0.15077606,
+        0.9602941,
+        0.98004436
+      ],
+      "area": 0.7512195039454805,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/865818e827cdfe7b.jpg",
+    "original_sha256": "b707eebef559d297249ce29061283a95ee48672bac76c672add3ad34049a6d04",
+    "sha256": "eb49a0c25fa116a8472782c3dc808237be6ece07362880990d5b19fecee18407",
+    "mean_luma": 129.072
+  },
+  {
+    "id": "c51922ae1d97c8cc",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.7118998,
+        0.8081123,
+        1.0,
+        1.0
+      ],
+      "area": 0.055282884747540006,
+      "mid": "/m/04v6l4",
+      "occluded": false,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/c51922ae1d97c8cc.jpg",
+    "original_sha256": "615eb985b936a648d1824e0c5087456cc45a76a1d8e7d3b88b95da0350765674",
+    "sha256": "6a21c57055edeea18d99e3f5c3068f1125b7cd8cb6da6be0528eabc32a000916",
+    "mean_luma": 106.543
+  },
+  {
+    "id": "0f3a8d79829e0af1",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "knife",
+    "target": {
+      "name": "knife",
+      "box": [
+        0.34476534,
+        0.012635379,
+        0.99819493,
+        0.6209386
+      ],
+      "area": 0.3974833242937094,
+      "mid": "/m/058qzx",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "knife"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/0f3a8d79829e0af1.jpg",
+    "original_sha256": "4447e6f7ff215cd22d44cdc23270724ebb90f63df0fc47fa5efa6515426ea3a9",
+    "sha256": "07982470c27c4f31418f8170e6ce3862d262d13aa46e1fa2db2d20fdce02807d",
+    "mean_luma": 152.951
+  },
+  {
+    "id": "4d0bc744909f36f4",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.42238268,
+        0.2797834,
+        0.8700361,
+        0.5758123
+      ],
+      "area": 0.132518349503838,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": true,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/4d0bc744909f36f4.jpg",
+    "original_sha256": "72433aff3a5a897635884fcd8e60c76b3aa77d1225ac0d6a09010d4ea0ad773e",
+    "sha256": "f1c8069f8204f2275b0c70c754cc63f8c14374c5b6d99b47403fc6a20f248627",
+    "mean_luma": 99.453
+  },
+  {
+    "id": "02c221b14cbcc489",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.6125,
+        0.46666667,
+        1.0,
+        0.87083334
+      ],
+      "area": 0.156614584625,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/02c221b14cbcc489.jpg",
+    "original_sha256": "c8bae979bfc72d6f962f845ee8454492bf6b3a092b06ffa97eabe220021e4a15",
+    "sha256": "f7bd2f9a8c4b98809454b0ecc106e765fe32c249c35794190e989101f7e4d1bd",
+    "mean_luma": 81.442
+  },
+  {
+    "id": "f5d9d92fa89d79fb",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.039711192,
+        0.10469314,
+        0.96750903,
+        0.9566787
+      ],
+      "area": 0.7904703605752194,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/f5d9d92fa89d79fb.jpg",
+    "original_sha256": "06923509b0542f7bb4e16b1cf39982e7e3cc38e9e5340f0b5efac32dec400130",
+    "sha256": "dd2009b51b1f6111cb4cde2f9ffe74239a515ff2e4f8303360f92e3f317f2d27",
+    "mean_luma": 110.291
+  },
+  {
+    "id": "9dd5dd9bc5f8f481",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.1734375,
+        0.083333336,
+        0.5296875,
+        0.38333333
+      ],
+      "area": 0.1068749978625,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/9dd5dd9bc5f8f481.jpg",
+    "original_sha256": "0e9ab0acb8ec54f200b5c6d87d8da6a45b574fcb24d47ca8faafc4d15e219e81",
+    "sha256": "f96a5793323c4f7aecffc21466fc94c255235cd3387b2e76a861a426f1370185",
+    "mean_luma": 142.653
+  },
+  {
+    "id": "743782b4b99f67de",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.123173274,
+        0.8845554,
+        0.99582464
+      ],
+      "area": 0.7719084781126764,
+      "mid": "/m/04v6l4",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/743782b4b99f67de.jpg",
+    "original_sha256": "aa6b2138f2ab7168ee4ce54192aa50ad2b84997f13c455b06ce18d54ebc0828d",
+    "sha256": "4423fe26d0e190a62751f1bd83b673584dcf4466979cc743b37b4205d541397d",
+    "mean_luma": 62.653
+  },
+  {
+    "id": "2607f946dc091571",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.4046008,
+        0.19518073,
+        0.9945873,
+        1.0
+      ],
+      "area": 0.47483250423985496,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven",
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/2607f946dc091571.jpg",
+    "original_sha256": "9de9135f5d70db5989b0b2e1df784e432e76588acf15ff9fa806e0b628ff5329",
+    "sha256": "61d9499d1a0c480b708bea72b8841254ad49d9f0aa5009ec9e56cd04785c693e",
+    "mean_luma": 106.104
+  },
+  {
+    "id": "ec35b3c29893433a",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "pan",
+    "target": {
+      "name": "pan",
+      "box": [
+        0.0,
+        0.086666666,
+        0.99750626,
+        0.99666667
+      ],
+      "area": 0.907730700590025,
+      "mid": "/m/04v6l4",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "pan"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ec35b3c29893433a.jpg",
+    "original_sha256": "94507e5045a6e10ff4fdc097d5069ef7933783e2c366f3e6e9ee9244c9731f0f",
+    "sha256": "51315ca64b90c0b04e57509fb6a57be643ce8384087225a76cf5cfece2300fd0",
+    "mean_luma": 94.439
+  },
+  {
+    "id": "ca6d51ce769782ab",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "oven",
+    "target": {
+      "name": "oven",
+      "box": [
+        0.0,
+        0.0,
+        0.98644984,
+        0.99759614
+      ],
+      "area": 0.9840785526876176,
+      "mid": "/m/029bxz",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "oven"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/ca6d51ce769782ab.jpg",
+    "original_sha256": "8f5bf84c6546538788ddbb1f3bd4eb788bf680604c3e2f124eddcc43a14c36ee",
+    "sha256": "6cbae90c68ddd1bb726b3d280b03de9d678b5a73be0446d7bcaf22c937b13a83",
+    "mean_luma": 125.587
+  },
+  {
+    "id": "37172175625ba0f5",
+    "partition": "test",
+    "upstream": "test",
+    "designated": "stove",
+    "target": {
+      "name": "stove",
+      "box": [
+        0.025,
+        0.27083334,
+        0.8328125,
+        0.99791664
+      ],
+      "area": 0.58734697828125,
+      "mid": "/m/02wv84t",
+      "occluded": true,
+      "source": "xclick"
+    },
+    "person_annotated": false,
+    "accepted": [
+      "stove"
+    ],
+    "url": "https://open-images-dataset.s3.amazonaws.com/test/37172175625ba0f5.jpg",
+    "original_sha256": "526268b89004e29119c733c3cd42977df49b89476d9194542197d0a6fcfedb72",
+    "sha256": "997ae7cb96cbc72fceddaa7a9ceb100a96d45be9e5ee76e574708b17f47c7224",
+    "mean_luma": 134.46
+  }
+]
