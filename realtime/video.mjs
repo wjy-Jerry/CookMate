@@ -16,7 +16,7 @@ export async function sampleVideo() {
   const context = canvas.getContext('2d');
   let index = 0;
   const draw = () => {
-    const photo = pictures[Math.floor(index / 120) % pictures.length];
+    const photo = pictures[Math.floor(index / 168) % pictures.length];
     context.fillStyle = '#26382e';
     context.fillRect(0, 0, canvas.width, canvas.height);
     const scale = Math.min(canvas.width / photo.width, canvas.height / photo.height);

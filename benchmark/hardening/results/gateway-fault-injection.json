@@ -1,0 +1,1 @@
+{"fixture":"deliberate loopback HTTP faults and stub responses","events":[{"status":502,"body":{"error":"vision unavailable"},"trace":true},{"status":502,"body":{"error":"vision unavailable"},"trace":true},{"status":200,"body":{"label":"bowl","model":"smolvlm-256m","score":null,"tokens":{"input":null,"output":null}},"trace":true}]}

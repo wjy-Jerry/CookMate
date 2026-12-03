@@ -1,0 +1,2819 @@
+{
+  "phase": "test",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.6.0+cu126",
+  "minSequenceScore": 0.45,
+  "results": [
+    {
+      "model": "256m",
+      "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+      "imageSplitting": true,
+      "mode": "fp16",
+      "initMs": 5896.792199986521,
+      "firstMs": 949.5673999772407,
+      "processRssBeforeMiB": 427.92578125,
+      "processRssAfterMiB": 1610.78515625,
+      "gpuAllocatedPeakMiB": 932.52880859375,
+      "gpuReservedPeakMiB": 1230.0,
+      "imagesPerSecond": 1.5771821887845463,
+      "aggregate": {
+        "n": 112,
+        "correct": 56,
+        "selectiveCorrect": 55,
+        "answered": 93,
+        "latencyMs": {
+          "p50": 594.007,
+          "p95": 917.63,
+          "p99": 1021.615
+        },
+        "tokens": {
+          "inputTokens": 108792,
+          "outputTokens": 507
+        }
+      },
+      "byClass": {
+        "bowl": {
+          "n": 14,
+          "correct": 1,
+          "selectiveCorrect": 0,
+          "answered": 11,
+          "latencyMs": {
+            "p50": 592.482,
+            "p95": 1006.391,
+            "p99": 1006.391
+          },
+          "tokens": {
+            "inputTokens": 13566,
+            "outputTokens": 57
+          }
+        },
+        "knife": {
+          "n": 14,
+          "correct": 14,
+          "selectiveCorrect": 14,
+          "answered": 14,
+          "latencyMs": {
+            "p50": 595.59,
+            "p95": 758.273,
+            "p99": 758.273
+          },
+          "tokens": {
+            "inputTokens": 13301,
+            "outputTokens": 56
+          }
+        },
+        "lemon": {
+          "n": 14,
+          "correct": 8,
+          "selectiveCorrect": 8,
+          "answered": 14,
+          "latencyMs": {
+            "p50": 580.049,
+            "p95": 737.01,
+            "p99": 737.01
+          },
+          "tokens": {
+            "inputTokens": 13564,
+            "outputTokens": 45
+          }
+        },
+        "oven": {
+          "n": 14,
+          "correct": 7,
+          "selectiveCorrect": 7,
+          "answered": 13,
+          "latencyMs": {
+            "p50": 601.32,
+            "p95": 780.816,
+            "p99": 780.816
+          },
+          "tokens": {
+            "inputTokens": 14098,
+            "outputTokens": 57
+          }
+        },
+        "pan": {
+          "n": 14,
+          "correct": 12,
+          "selectiveCorrect": 12,
+          "answered": 13,
+          "latencyMs": {
+            "p50": 573.414,
+            "p95": 727.257,
+            "p99": 727.257
+          },
+          "tokens": {
+            "inputTokens": 13301,
+            "outputTokens": 44
+          }
+        },
+        "pasta": {
+          "n": 14,
+          "correct": 1,
+          "selectiveCorrect": 1,
+          "answered": 5,
+          "latencyMs": {
+            "p50": 619.731,
+            "p95": 1025.122,
+            "p99": 1025.122
+          },
+          "tokens": {
+            "inputTokens": 14094,
+            "outputTokens": 122
+          }
+        },
+        "stove": {
+          "n": 14,
+          "correct": 9,
+          "selectiveCorrect": 9,
+          "answered": 14,
+          "latencyMs": {
+            "p50": 592.946,
+            "p95": 716.689,
+            "p99": 716.689
+          },
+          "tokens": {
+            "inputTokens": 13302,
+            "outputTokens": 51
+          }
+        },
+        "tomato": {
+          "n": 14,
+          "correct": 4,
+          "selectiveCorrect": 4,
+          "answered": 9,
+          "latencyMs": {
+            "p50": 596.699,
+            "p95": 1021.615,
+            "p99": 1021.615
+          },
+          "tokens": {
+            "inputTokens": 13566,
+            "outputTokens": 75
+          }
+        }
+      },
+      "byAttribute": {
+        "occluded": {
+          "n": 47,
+          "correct": 17,
+          "selectiveCorrect": 17,
+          "answered": 38,
+          "latencyMs": {
+            "p50": 592.946,
+            "p95": 995.616,
+            "p99": 1021.615
+          },
+          "tokens": {
+            "inputTokens": 46411,
+            "outputTokens": 222
+          }
+        },
+        "notOccluded": {
+          "n": 65,
+          "correct": 39,
+          "selectiveCorrect": 38,
+          "answered": 55,
+          "latencyMs": {
+            "p50": 595.258,
+            "p95": 880.989,
+            "p99": 1025.122
+          },
+          "tokens": {
+            "inputTokens": 62381,
+            "outputTokens": 285
+          }
+        },
+        "lowerLuma": {
+          "n": 32,
+          "correct": 20,
+          "selectiveCorrect": 19,
+          "answered": 27,
+          "latencyMs": {
+            "p50": 587.079,
+            "p95": 780.816,
+            "p99": 1021.615
+          },
+          "tokens": {
+            "inputTokens": 31120,
+            "outputTokens": 125
+          }
+        },
+        "higherLuma": {
+          "n": 80,
+          "correct": 36,
+          "selectiveCorrect": 36,
+          "answered": 66,
+          "latencyMs": {
+            "p50": 594.212,
+            "p95": 917.63,
+            "p99": 1025.122
+          },
+          "tokens": {
+            "inputTokens": 77672,
+            "outputTokens": 382
+          }
+        },
+        "personAnnotated": {
+          "n": 9,
+          "correct": 5,
+          "selectiveCorrect": 5,
+          "answered": 8,
+          "latencyMs": {
+            "p50": 599.618,
+            "p95": 780.816,
+            "p99": 780.816
+          },
+          "tokens": {
+            "inputTokens": 8913,
+            "outputTokens": 35
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "53cc348aa9dee00f",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.4201529026031494,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 100.865,
+          "personAnnotated": false,
+          "wallMs": 619.7307999827899,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 249.89500001538545,
+            "inference": 369.6920999791473
+          }
+        },
+        {
+          "id": "709f524f0980400c",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.931194543838501,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 152.169,
+          "personAnnotated": false,
+          "wallMs": 880.9886999661103,
+          "inputTokens": 931,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 203.55459995334968,
+            "inference": 677.2571000037715
+          }
+        },
+        {
+          "id": "e8b683b22cca65d8",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8922037482261658,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 113.534,
+          "personAnnotated": false,
+          "wallMs": 917.6303999847732,
+          "inputTokens": 931,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 235.48870004015043,
+            "inference": 681.9839999661781
+          }
+        },
+        {
+          "id": "22bd54cd5a199e7f",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8715318441390991,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 114.359,
+          "personAnnotated": false,
+          "wallMs": 1025.1218999619596,
+          "inputTokens": 1196,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 280.5878999643028,
+            "inference": 744.3084000260569
+          }
+        },
+        {
+          "id": "18f0e6d3ba429447",
+          "raw": " Tomatoes.",
+          "label": "unclear",
+          "score": 0.6978265047073364,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 120.637,
+          "personAnnotated": false,
+          "wallMs": 578.6585999885574,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 187.69849999807775,
+            "inference": 390.7743000308983
+          }
+        },
+        {
+          "id": "95d0f1658cdc1912",
+          "raw": " Tomatoes.",
+          "label": "unclear",
+          "score": 0.5610299706459045,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 100.179,
+          "personAnnotated": false,
+          "wallMs": 587.4265000456944,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 194.4880000082776,
+            "inference": 392.79950002674013
+          }
+        },
+        {
+          "id": "e302218457747b78",
+          "raw": " Pasta.",
+          "label": "pasta",
+          "score": 0.68965083360672,
+          "selective": "pasta",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 117.267,
+          "personAnnotated": false,
+          "wallMs": 589.931600028649,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 200.77669998863712,
+            "inference": 389.0186999924481
+          }
+        },
+        {
+          "id": "38803d0bee189f85",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8587895631790161,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 138.852,
+          "personAnnotated": false,
+          "wallMs": 1013.3465999970213,
+          "inputTokens": 1196,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 269.65089997975156,
+            "inference": 743.4775999863632
+          }
+        },
+        {
+          "id": "3d560da944972c84",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.7147617340087891,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 206.87,
+          "personAnnotated": false,
+          "wallMs": 591.8922999990173,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 203.33569997455925,
+            "inference": 388.370800006669
+          }
+        },
+        {
+          "id": "b42c9344c6d38fc8",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.5713886022567749,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": false,
+          "meanLuma": 127.726,
+          "personAnnotated": false,
+          "wallMs": 561.4062999957241,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 191.77059998037294,
+            "inference": 369.5096999872476
+          }
+        },
+        {
+          "id": "cb9a338c89c50e94",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.6084038615226746,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 130.613,
+          "personAnnotated": false,
+          "wallMs": 578.4502000315115,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 208.80630001192912,
+            "inference": 369.493699981831
+          }
+        },
+        {
+          "id": "cea0bb0c123285a8",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.6795306205749512,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 170.419,
+          "personAnnotated": false,
+          "wallMs": 724.8227999662049,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 251.9598999642767,
+            "inference": 472.5371000240557
+          }
+        },
+        {
+          "id": "ad559c3c6afb0471",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9954487681388855,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 242.376,
+          "personAnnotated": false,
+          "wallMs": 456.5121000050567,
+          "inputTokens": 668,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 145.87219996610656,
+            "inference": 310.500800027512
+          }
+        },
+        {
+          "id": "dce80d7ba8ad2390",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.664486289024353,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 99.953,
+          "personAnnotated": false,
+          "wallMs": 587.0790999615565,
+          "inputTokens": 932,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 205.8070999919437,
+            "inference": 381.08620001003146
+          }
+        },
+        {
+          "id": "aa2b39663d8a9b80",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.8904869556427002,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 105.256,
+          "personAnnotated": false,
+          "wallMs": 586.3331999862567,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 211.13080001669005,
+            "inference": 375.0434999819845
+          }
+        },
+        {
+          "id": "68f42c5bd9fec4a7",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.9706254005432129,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 101.175,
+          "personAnnotated": false,
+          "wallMs": 619.0991000039503,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 228.6481000483036,
+            "inference": 390.32579999184236
+          }
+        },
+        {
+          "id": "440460bcbdfe4fa2",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8928241729736328,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 116.368,
+          "personAnnotated": false,
+          "wallMs": 577.8461000300013,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 208.53529998566955,
+            "inference": 369.1144000040367
+          }
+        },
+        {
+          "id": "f6fe56404a09b5e1",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.852836549282074,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 103.56,
+          "personAnnotated": false,
+          "wallMs": 882.2116000228561,
+          "inputTokens": 931,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 208.93710001837462,
+            "inference": 673.1125999940559
+          }
+        },
+        {
+          "id": "41888d280a8072d3",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.8508388996124268,
+          "selective": "stove",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 105.983,
+          "personAnnotated": false,
+          "wallMs": 607.5513999676332,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 209.5355999772437,
+            "inference": 397.86650001769885
+          }
+        },
+        {
+          "id": "6a67aec8d5309910",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.6802186965942383,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 92.18,
+          "personAnnotated": false,
+          "wallMs": 734.0044000302441,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 261.41080004163086,
+            "inference": 472.3983999574557
+          }
+        },
+        {
+          "id": "f69adb509240c2e9",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8434223532676697,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 82.457,
+          "personAnnotated": false,
+          "wallMs": 592.4818000057712,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 216.04609995847568,
+            "inference": 376.20920001063496
+          }
+        },
+        {
+          "id": "fd0ca27b7ea3663d",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.6309165954589844,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 104.975,
+          "personAnnotated": false,
+          "wallMs": 608.6642000009306,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 236.2227999838069,
+            "inference": 372.3009999957867
+          }
+        },
+        {
+          "id": "cc2ccb69d9b6a651",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.5419281721115112,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 137.937,
+          "personAnnotated": false,
+          "wallMs": 596.6985000413842,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 215.86019999813288,
+            "inference": 380.6942999945022
+          }
+        },
+        {
+          "id": "527c5821fba5ac98",
+          "raw": " Bowl.",
+          "label": "bowl",
+          "score": 0.3734157681465149,
+          "selective": "unclear",
+          "correct": true,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 90.901,
+          "personAnnotated": false,
+          "wallMs": 608.6187999462709,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 230.57899996638298,
+            "inference": 377.88530002580956
+          }
+        },
+        {
+          "id": "b12ed97b197f9c45",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.482358455657959,
+          "selective": "chicken",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 113.572,
+          "personAnnotated": true,
+          "wallMs": 570.0777000165544,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 197.0438999705948,
+            "inference": 372.89749999763444
+          }
+        },
+        {
+          "id": "958db65f66dd29ea",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8914798498153687,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 114.971,
+          "personAnnotated": false,
+          "wallMs": 570.0577000388876,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 196.96230004774407,
+            "inference": 372.94329999713227
+          }
+        },
+        {
+          "id": "24dc4595b1b03f84",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8704960346221924,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 189.978,
+          "personAnnotated": false,
+          "wallMs": 602.6482000015676,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 230.18000001320615,
+            "inference": 372.2985999775119
+          }
+        },
+        {
+          "id": "e4b801c660eab0bd",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.5621927976608276,
+          "selective": "chicken",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 120.245,
+          "personAnnotated": false,
+          "wallMs": 589.8538999608718,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 217.18829998280853,
+            "inference": 372.4031000165269
+          }
+        },
+        {
+          "id": "8426ee6831e88e68",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.5549091100692749,
+          "selective": "chicken",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 149.191,
+          "personAnnotated": false,
+          "wallMs": 567.1688999864273,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 194.43640002282336,
+            "inference": 372.60539998533204
+          }
+        },
+        {
+          "id": "12727e5c555c41ec",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.953472375869751,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 65.885,
+          "personAnnotated": false,
+          "wallMs": 574.4417000096291,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 205.44240000890568,
+            "inference": 368.8704999512993
+          }
+        },
+        {
+          "id": "856147ad620858ee",
+          "raw": " Foil.",
+          "label": "unclear",
+          "score": 0.39257749915122986,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 206.704,
+          "personAnnotated": false,
+          "wallMs": 597.2196999937296,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 202.57470000069588,
+            "inference": 394.51610000105575
+          }
+        },
+        {
+          "id": "dbb0426e20917440",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.8537700772285461,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 186.627,
+          "personAnnotated": false,
+          "wallMs": 571.6047000023536,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 202.66249997075647,
+            "inference": 368.81590000120923
+          }
+        },
+        {
+          "id": "aaf16cba2aaf8001",
+          "raw": " Tomato.",
+          "label": "tomato",
+          "score": 0.9570106863975525,
+          "selective": "tomato",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 86.833,
+          "personAnnotated": false,
+          "wallMs": 603.9800000144169,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 204.73060000222176,
+            "inference": 399.0518000209704
+          }
+        },
+        {
+          "id": "d0c6adfe060294ed",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.7931244373321533,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 71.402,
+          "personAnnotated": false,
+          "wallMs": 628.9601000025868,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 237.7394000068307,
+            "inference": 391.0829999949783
+          }
+        },
+        {
+          "id": "f91088dbfdaf8d26",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.4200652539730072,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 95.603,
+          "personAnnotated": false,
+          "wallMs": 556.4009999507107,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 186.51049997424707,
+            "inference": 369.70470001688227
+          }
+        },
+        {
+          "id": "bdef7fb177788c3d",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.7566497325897217,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 134.57,
+          "personAnnotated": false,
+          "wallMs": 746.8062000116333,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 279.551999992691,
+            "inference": 467.06840000115335
+          }
+        },
+        {
+          "id": "3608c5c12183f9aa",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8871238827705383,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": true,
+          "meanLuma": 88.035,
+          "personAnnotated": false,
+          "wallMs": 1021.6145999729633,
+          "inputTokens": 1196,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 252.64600000809878,
+            "inference": 768.7464999617077
+          }
+        },
+        {
+          "id": "b4712091a42c8ea4",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.9757657647132874,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 89.062,
+          "personAnnotated": false,
+          "wallMs": 579.7913999995217,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 188.36229998851195,
+            "inference": 391.2776000215672
+          }
+        },
+        {
+          "id": "652acb4266a31500",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.7670654654502869,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 94.057,
+          "personAnnotated": false,
+          "wallMs": 570.457499998156,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 195.68340003024787,
+            "inference": 374.57220000214875
+          }
+        },
+        {
+          "id": "1c68d9eb5a921a43",
+          "raw": " Tomato.",
+          "label": "tomato",
+          "score": 0.6174803972244263,
+          "selective": "tomato",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 151.932,
+          "personAnnotated": false,
+          "wallMs": 615.1134999818169,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 218.20140001364052,
+            "inference": 396.7775999917649
+          }
+        },
+        {
+          "id": "d6fdb7f6b0d43d19",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.7798923850059509,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": false,
+          "meanLuma": 173.086,
+          "personAnnotated": false,
+          "wallMs": 594.0072999801487,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 203.08989996556193,
+            "inference": 390.7863000058569
+          }
+        },
+        {
+          "id": "ca496701f5bb00f1",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9972506761550903,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 188.343,
+          "personAnnotated": false,
+          "wallMs": 596.0422999924049,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 201.67909999145195,
+            "inference": 394.21820000279695
+          }
+        },
+        {
+          "id": "ffc356ccf3861654",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.8668097853660583,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 168.94,
+          "personAnnotated": false,
+          "wallMs": 577.5227000121959,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 190.6141000217758,
+            "inference": 386.7800999432802
+          }
+        },
+        {
+          "id": "8fdb919566b4ba09",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9852799773216248,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 177.684,
+          "personAnnotated": false,
+          "wallMs": 594.2117999657057,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 204.21010005520657,
+            "inference": 389.87059995997697
+          }
+        },
+        {
+          "id": "a0620646a2b9d6e7",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.7767911553382874,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 108.608,
+          "personAnnotated": false,
+          "wallMs": 575.0335999764502,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 204.67040000949055,
+            "inference": 370.23790000239387
+          }
+        },
+        {
+          "id": "5377023127e59034",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.7441975474357605,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 128.032,
+          "personAnnotated": false,
+          "wallMs": 600.7491000345908,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 206.00120001472533,
+            "inference": 394.5939000113867
+          }
+        },
+        {
+          "id": "71b37115872dac1a",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.5373300313949585,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 121.434,
+          "personAnnotated": false,
+          "wallMs": 614.7771999821998,
+          "inputTokens": 932,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 237.05249995691702,
+            "inference": 377.5993000017479
+          }
+        },
+        {
+          "id": "7856ef4679862964",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9551368951797485,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 124.973,
+          "personAnnotated": false,
+          "wallMs": 600.2718000090681,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 208.15149997361004,
+            "inference": 391.9914999860339
+          }
+        },
+        {
+          "id": "79187bfa50516097",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.6162708401679993,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": false,
+          "meanLuma": 126.822,
+          "personAnnotated": false,
+          "wallMs": 580.0487999804318,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 190.2680000057444,
+            "inference": 389.65080003254116
+          }
+        },
+        {
+          "id": "ac5cf204296bbfae",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9667584896087646,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 144.554,
+          "personAnnotated": false,
+          "wallMs": 727.2565999883227,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 259.6812999690883,
+            "inference": 467.3905000090599
+          }
+        },
+        {
+          "id": "e1f2937a9d457b15",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9919624924659729,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 172.487,
+          "personAnnotated": false,
+          "wallMs": 589.9488999857567,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 201.1462000082247,
+            "inference": 388.676900009159
+          }
+        },
+        {
+          "id": "567f184e5b24f067",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9883872866630554,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 238.488,
+          "personAnnotated": false,
+          "wallMs": 595.5896999803372,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 202.27910001995042,
+            "inference": 393.1136000319384
+          }
+        },
+        {
+          "id": "cb1d48a8133c9afb",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.4743373394012451,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 177.215,
+          "personAnnotated": false,
+          "wallMs": 619.1454000072554,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 217.12960000149906,
+            "inference": 401.8340999609791
+          }
+        },
+        {
+          "id": "3dab4983c5513daf",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9054670929908752,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 124.047,
+          "personAnnotated": false,
+          "wallMs": 581.521000014618,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 212.1603999985382,
+            "inference": 369.2332999780774
+          }
+        },
+        {
+          "id": "616b87c828ea63a7",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.7921655774116516,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 103.118,
+          "personAnnotated": false,
+          "wallMs": 716.6885000187904,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 250.69130002520978,
+            "inference": 465.8157999510877
+          }
+        },
+        {
+          "id": "6c31b74ad1e7b8ca",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.4687047600746155,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 93.42,
+          "personAnnotated": false,
+          "wallMs": 582.1511000394821,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 209.71279998775572,
+            "inference": 372.3127000266686
+          }
+        },
+        {
+          "id": "a266447e286d2b00",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.8325268030166626,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 105.187,
+          "personAnnotated": false,
+          "wallMs": 738.1633000331931,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 252.08720000227913,
+            "inference": 485.8918000245467
+          }
+        },
+        {
+          "id": "23ab22b183cb37cd",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9803572297096252,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 128.996,
+          "personAnnotated": false,
+          "wallMs": 581.0882999794558,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 188.06189997121692,
+            "inference": 392.8959000040777
+          }
+        },
+        {
+          "id": "92f9b261472a2fb5",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9389939904212952,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 82.337,
+          "personAnnotated": false,
+          "wallMs": 564.9117999710143,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 191.12089998088777,
+            "inference": 373.566500027664
+          }
+        },
+        {
+          "id": "151ff0336676b9b4",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8827596306800842,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 123.866,
+          "personAnnotated": false,
+          "wallMs": 1006.391300004907,
+          "inputTokens": 1196,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 260.26410004124045,
+            "inference": 745.9227999788709
+          }
+        },
+        {
+          "id": "32fc8ec0746a0b51",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8894941210746765,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": true,
+          "meanLuma": 144.962,
+          "personAnnotated": false,
+          "wallMs": 556.4030999667011,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 187.69789999350905,
+            "inference": 368.57819999568164
+          }
+        },
+        {
+          "id": "17d6e0c2ef2c474f",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.9711518287658691,
+          "selective": "stove",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 108.004,
+          "personAnnotated": false,
+          "wallMs": 582.9129999619909,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 193.76439996995032,
+            "inference": 388.9680000138469
+          }
+        },
+        {
+          "id": "6ad78bbc4b44e3c6",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.8710852265357971,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 115.454,
+          "personAnnotated": false,
+          "wallMs": 581.9253000081517,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 192.4767000018619,
+            "inference": 389.3157999846153
+          }
+        },
+        {
+          "id": "6d261123912ce177",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.9331236481666565,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven",
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 84.376,
+          "personAnnotated": false,
+          "wallMs": 598.3773999614641,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 208.3433999796398,
+            "inference": 389.91009996971115
+          }
+        },
+        {
+          "id": "171262219d941f83",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.4465295374393463,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 136.436,
+          "personAnnotated": false,
+          "wallMs": 722.7557000005618,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 252.01500003458932,
+            "inference": 470.4592999769375
+          }
+        },
+        {
+          "id": "8444691a31b82ffb",
+          "raw": " Lemon.",
+          "label": "lemon",
+          "score": 0.9269872903823853,
+          "selective": "lemon",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "lemon"
+          ],
+          "designated": "lemon",
+          "occluded": true,
+          "meanLuma": 28.971,
+          "personAnnotated": false,
+          "wallMs": 737.0101999840699,
+          "inputTokens": 1196,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 271.3639999856241,
+            "inference": 465.51790001103655
+          }
+        },
+        {
+          "id": "0819e79e097b0e64",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.8279209733009338,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven",
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 125.747,
+          "personAnnotated": false,
+          "wallMs": 582.5202999985777,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 193.71490000048652,
+            "inference": 388.67240003310144
+          }
+        },
+        {
+          "id": "a5c9e103a9449a41",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.44464290142059326,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 104.142,
+          "personAnnotated": false,
+          "wallMs": 559.497999958694,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 189.6510999649763,
+            "inference": 369.71910001011565
+          }
+        },
+        {
+          "id": "57107968b00b7433",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.8316518068313599,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven",
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 96.025,
+          "personAnnotated": false,
+          "wallMs": 595.845699950587,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 205.1837999606505,
+            "inference": 390.5236000427976
+          }
+        },
+        {
+          "id": "a495c038d94fc979",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.5267446041107178,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 93.892,
+          "personAnnotated": false,
+          "wallMs": 556.1247000005096,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 189.20829996932298,
+            "inference": 366.7880000430159
+          }
+        },
+        {
+          "id": "36a27300d604a6c1",
+          "raw": " Tomato.",
+          "label": "tomato",
+          "score": 0.7099236249923706,
+          "selective": "tomato",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 141.923,
+          "personAnnotated": false,
+          "wallMs": 599.7019999776967,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 205.1095999777317,
+            "inference": 394.3987999809906
+          }
+        },
+        {
+          "id": "6660ead275b92c0b",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.7684154510498047,
+          "selective": "stove",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 62.008,
+          "personAnnotated": false,
+          "wallMs": 601.320100016892,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 210.771800018847,
+            "inference": 390.4214999638498
+          }
+        },
+        {
+          "id": "15902f2d2dddd63e",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.812084972858429,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 100.873,
+          "personAnnotated": false,
+          "wallMs": 557.8980999998748,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 189.32599999243394,
+            "inference": 368.3866000501439
+          }
+        },
+        {
+          "id": "9237651ed182576a",
+          "raw": " Tomato.",
+          "label": "tomato",
+          "score": 0.7193922996520996,
+          "selective": "tomato",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "tomato"
+          ],
+          "designated": "tomato",
+          "occluded": false,
+          "meanLuma": 195.334,
+          "personAnnotated": false,
+          "wallMs": 593.3462000102736,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 203.8954999879934,
+            "inference": 389.3249000539072
+          }
+        },
+        {
+          "id": "0f9a09c029575e12",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9748696684837341,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 89.275,
+          "personAnnotated": false,
+          "wallMs": 564.6893000230193,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 195.6343000056222,
+            "inference": 368.92969999462366
+          }
+        },
+        {
+          "id": "09d82bb286960716",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.5743523240089417,
+          "selective": "knife",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 87.579,
+          "personAnnotated": false,
+          "wallMs": 586.0254000290297,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 187.76950001483783,
+            "inference": 398.1237999978475
+          }
+        },
+        {
+          "id": "ac3ae635a0d5a679",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.8948575854301453,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 150.062,
+          "personAnnotated": false,
+          "wallMs": 995.615900028497,
+          "inputTokens": 1196,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 253.1163000385277,
+            "inference": 742.2860999940895
+          }
+        },
+        {
+          "id": "f3522cfd7483cc9e",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.4947953522205353,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "bowl"
+          ],
+          "designated": "bowl",
+          "occluded": true,
+          "meanLuma": 152.562,
+          "personAnnotated": false,
+          "wallMs": 597.1226000110619,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 220.0157000334002,
+            "inference": 376.95319997146726
+          }
+        },
+        {
+          "id": "f3afe69753018cae",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9163678884506226,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 170.822,
+          "personAnnotated": false,
+          "wallMs": 609.089000034146,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 215.56280000368133,
+            "inference": 393.32710002781823
+          }
+        },
+        {
+          "id": "dab862ffeff4af06",
+          "raw": " Chicken, garlic, pasta, tomato, knife, pan, bowl, lemon,",
+          "label": "unclear",
+          "score": 0.861067533493042,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pasta"
+          ],
+          "designated": "pasta",
+          "occluded": true,
+          "meanLuma": 128.45,
+          "personAnnotated": false,
+          "wallMs": 846.8715999624692,
+          "inputTokens": 931,
+          "outputTokens": 16,
+          "timingsMs": {
+            "prepare": 194.46020002942532,
+            "inference": 652.2498999838717
+          }
+        },
+        {
+          "id": "e75c980c218966f0",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.7135410308837891,
+          "selective": "stove",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 130.637,
+          "personAnnotated": true,
+          "wallMs": 589.6929000155069,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 196.5912000159733,
+            "inference": 392.93229999020696
+          }
+        },
+        {
+          "id": "639515b29879a242",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9937826991081238,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 62.251,
+          "personAnnotated": false,
+          "wallMs": 583.1000999896787,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 188.89210000634193,
+            "inference": 394.0753999631852
+          }
+        },
+        {
+          "id": "fd8b6b2fcbf2b06d",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9676687717437744,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 109.23,
+          "personAnnotated": false,
+          "wallMs": 596.5970000252128,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 203.28369998605922,
+            "inference": 393.1880000163801
+          }
+        },
+        {
+          "id": "5decb4347f30394f",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9930394887924194,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 80.423,
+          "personAnnotated": false,
+          "wallMs": 596.0151000181213,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 196.949900011532,
+            "inference": 398.8795999903232
+          }
+        },
+        {
+          "id": "bf0ad1c2a08e14b3",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9724965691566467,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": false,
+          "meanLuma": 80.354,
+          "personAnnotated": false,
+          "wallMs": 580.6832000380382,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 191.59090000903234,
+            "inference": 388.9593000058085
+          }
+        },
+        {
+          "id": "3831e090176f2fcb",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8913456797599792,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 69.715,
+          "personAnnotated": false,
+          "wallMs": 557.3578999610618,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 188.84009995963424,
+            "inference": 368.3870999957435
+          }
+        },
+        {
+          "id": "cb9a28db7dfb5afe",
+          "raw": " Pasta.",
+          "label": "pasta",
+          "score": 0.7987493872642517,
+          "selective": "pasta",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 104.143,
+          "personAnnotated": false,
+          "wallMs": 595.2575000119396,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 203.25230003800243,
+            "inference": 391.8691999861039
+          }
+        },
+        {
+          "id": "d9d729c0fee44059",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9816160202026367,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 102.893,
+          "personAnnotated": false,
+          "wallMs": 561.5747999981977,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 190.97070000134408,
+            "inference": 370.47979998169467
+          }
+        },
+        {
+          "id": "8084596d4172aeb6",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9276102185249329,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": true,
+          "meanLuma": 135.49,
+          "personAnnotated": false,
+          "wallMs": 737.6464999979362,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 250.10499998461455,
+            "inference": 487.3555999947712
+          }
+        },
+        {
+          "id": "c7c71b8189908011",
+          "raw": " Garland.",
+          "label": "unclear",
+          "score": 0.955342173576355,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "pan",
+            "stove"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 94.342,
+          "personAnnotated": false,
+          "wallMs": 602.137700014282,
+          "inputTokens": 932,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 204.36890004202724,
+            "inference": 397.62329997029155
+          }
+        },
+        {
+          "id": "2cfb499e4024b32c",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8731755614280701,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 119.113,
+          "personAnnotated": true,
+          "wallMs": 614.7052000160329,
+          "inputTokens": 932,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 244.556299992837,
+            "inference": 370.02620002022013
+          }
+        },
+        {
+          "id": "00ff185256c0dc67",
+          "raw": " Grill plezier.",
+          "label": "unclear",
+          "score": 0.9615386128425598,
+          "selective": "unclear",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 89.006,
+          "personAnnotated": true,
+          "wallMs": 648.5517999972217,
+          "inputTokens": 932,
+          "outputTokens": 6,
+          "timingsMs": {
+            "prepare": 211.8015000014566,
+            "inference": 436.6043000482023
+          }
+        },
+        {
+          "id": "535f6ac27e88e6d6",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.7771338224411011,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 129.685,
+          "personAnnotated": false,
+          "wallMs": 556.9666000083089,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 187.39810003899038,
+            "inference": 369.44019998190925
+          }
+        },
+        {
+          "id": "7c43089cf235d1a9",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.9666799902915955,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": false,
+          "meanLuma": 97.161,
+          "personAnnotated": true,
+          "wallMs": 752.462700009346,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 264.7589999833144,
+            "inference": 487.5641000107862
+          }
+        },
+        {
+          "id": "4fafa63aab9187e3",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.9894760847091675,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 120.423,
+          "personAnnotated": true,
+          "wallMs": 599.6184999821708,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 205.33779996912926,
+            "inference": 394.07880004728213
+          }
+        },
+        {
+          "id": "1ff181d69ef19502",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.973193347454071,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": true,
+          "meanLuma": 128.046,
+          "personAnnotated": false,
+          "wallMs": 600.2689999877475,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 208.0582000198774,
+            "inference": 392.0475999475457
+          }
+        },
+        {
+          "id": "eefed11264749b42",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9242640733718872,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 59.265,
+          "personAnnotated": false,
+          "wallMs": 571.8775999848731,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 197.2216999856755,
+            "inference": 374.4423000025563
+          }
+        },
+        {
+          "id": "6c93afc482872440",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.8172916769981384,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven",
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": false,
+          "meanLuma": 122.056,
+          "personAnnotated": true,
+          "wallMs": 595.8473000209779,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 206.40319999074563,
+            "inference": 389.3135000253096
+          }
+        },
+        {
+          "id": "5ec5448c6bc4e86d",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.7089992761611938,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 139.295,
+          "personAnnotated": false,
+          "wallMs": 561.148000007961,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 190.28069998603314,
+            "inference": 370.725900051184
+          }
+        },
+        {
+          "id": "2c43aba1965ccc40",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9565609097480774,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": true,
+          "meanLuma": 110.685,
+          "personAnnotated": false,
+          "wallMs": 573.4135000384413,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 204.00040003005415,
+            "inference": 369.27709996234626
+          }
+        },
+        {
+          "id": "865818e827cdfe7b",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.7803184986114502,
+          "selective": "stove",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": true,
+          "meanLuma": 129.072,
+          "personAnnotated": false,
+          "wallMs": 593.0148999905214,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 201.77899999544024,
+            "inference": 391.1049999878742
+          }
+        },
+        {
+          "id": "c51922ae1d97c8cc",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.8489800095558167,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": false,
+          "meanLuma": 106.543,
+          "personAnnotated": true,
+          "wallMs": 583.4058999898843,
+          "inputTokens": 932,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 212.8106000018306,
+            "inference": 370.45569997280836
+          }
+        },
+        {
+          "id": "0f3a8d79829e0af1",
+          "raw": " Knife.",
+          "label": "knife",
+          "score": 0.9714370965957642,
+          "selective": "knife",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "knife"
+          ],
+          "designated": "knife",
+          "occluded": true,
+          "meanLuma": 152.951,
+          "personAnnotated": false,
+          "wallMs": 758.2733999588527,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 251.07680005021393,
+            "inference": 506.9794000010006
+          }
+        },
+        {
+          "id": "4d0bc744909f36f4",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.9299299716949463,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": true,
+          "meanLuma": 99.453,
+          "personAnnotated": true,
+          "wallMs": 780.815799953416,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 293.7726000091061,
+            "inference": 486.85530002694577
+          }
+        },
+        {
+          "id": "02c221b14cbcc489",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.5098975300788879,
+          "selective": "pan",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 81.442,
+          "personAnnotated": false,
+          "wallMs": 559.5832000253722,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 190.2311000158079,
+            "inference": 369.2193999886513
+          }
+        },
+        {
+          "id": "f5d9d92fa89d79fb",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.9733919501304626,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": true,
+          "meanLuma": 110.291,
+          "personAnnotated": false,
+          "wallMs": 741.5388000081293,
+          "inputTokens": 1196,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 252.18060001498088,
+            "inference": 489.14499999955297
+          }
+        },
+        {
+          "id": "9dd5dd9bc5f8f481",
+          "raw": " Oven.",
+          "label": "oven",
+          "score": 0.8935132026672363,
+          "selective": "oven",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": true,
+          "meanLuma": 142.653,
+          "personAnnotated": false,
+          "wallMs": 584.6826999913901,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 194.19170002220199,
+            "inference": 390.3627999825403
+          }
+        },
+        {
+          "id": "743782b4b99f67de",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.9723923802375793,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": true,
+          "meanLuma": 62.653,
+          "personAnnotated": false,
+          "wallMs": 584.1652000090107,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 206.58260001800954,
+            "inference": 377.4547000066377
+          }
+        },
+        {
+          "id": "2607f946dc091571",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.7847011089324951,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "oven",
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 106.104,
+          "personAnnotated": false,
+          "wallMs": 592.9455000441521,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 202.3423000355251,
+            "inference": 390.48030000412837
+          }
+        },
+        {
+          "id": "ec35b3c29893433a",
+          "raw": " Pan.",
+          "label": "pan",
+          "score": 0.7648446559906006,
+          "selective": "pan",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "pan"
+          ],
+          "designated": "pan",
+          "occluded": true,
+          "meanLuma": 94.439,
+          "personAnnotated": false,
+          "wallMs": 594.5840000058524,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 222.3698000307195,
+            "inference": 372.0776999834925
+          }
+        },
+        {
+          "id": "ca6d51ce769782ab",
+          "raw": " Chicken.",
+          "label": "chicken",
+          "score": 0.8423413038253784,
+          "selective": "chicken",
+          "correct": false,
+          "selectiveCorrect": false,
+          "accepted": [
+            "oven"
+          ],
+          "designated": "oven",
+          "occluded": true,
+          "meanLuma": 125.587,
+          "personAnnotated": false,
+          "wallMs": 572.3673999891616,
+          "inputTokens": 931,
+          "outputTokens": 3,
+          "timingsMs": {
+            "prepare": 203.2406999496743,
+            "inference": 368.99970000376925
+          }
+        },
+        {
+          "id": "37172175625ba0f5",
+          "raw": " Stove.",
+          "label": "stove",
+          "score": 0.9529394507408142,
+          "selective": "stove",
+          "correct": true,
+          "selectiveCorrect": true,
+          "accepted": [
+            "stove"
+          ],
+          "designated": "stove",
+          "occluded": true,
+          "meanLuma": 134.46,
+          "personAnnotated": false,
+          "wallMs": 579.7702999552712,
+          "inputTokens": 931,
+          "outputTokens": 4,
+          "timingsMs": {
+            "prepare": 188.61989997094497,
+            "inference": 390.9319000085816
+          }
+        }
+      ]
+    }
+  ]
+}

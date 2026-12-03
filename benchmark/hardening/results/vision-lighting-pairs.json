@@ -1,0 +1,503 @@
+{
+  "condition": "paired brightness stress",
+  "model": "SmolVLM 256M FP16 tiled",
+  "summary": [
+    {
+      "factor": 0.55,
+      "n": 16,
+      "correct": 8
+    },
+    {
+      "factor": 1,
+      "n": 16,
+      "correct": 7
+    },
+    {
+      "factor": 1.35,
+      "n": 16,
+      "correct": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "cb9a338c89c50e94",
+      "factor": 0.55,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "pan",
+      "imageSha256": "256327bbe573ce0f0c760f0b77eaed26ede9058f4b8548292ca0b2c7c3a283e8",
+      "correct": false
+    },
+    {
+      "id": "cb9a338c89c50e94",
+      "factor": 1,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "pan",
+      "imageSha256": "7c1e90d2ec91039d299a888f45e5cb6208020ddf7ac48b58a343ab4303f4db28",
+      "correct": false
+    },
+    {
+      "id": "cb9a338c89c50e94",
+      "factor": 1.35,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "unclear",
+      "imageSha256": "c18ce262712b4b4f18bb9b6286d63f658c0248a701cf31d745255d51cd03de80",
+      "correct": false
+    },
+    {
+      "id": "cea0bb0c123285a8",
+      "factor": 0.55,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "pan",
+      "imageSha256": "32990001e11638506826ec7a6346fb1dc8b1d1f7895596915d5dc636a6fc4f2d",
+      "correct": false
+    },
+    {
+      "id": "cea0bb0c123285a8",
+      "factor": 1,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "pan",
+      "imageSha256": "845e637c53660cc367f61bb6c98ed9cd8cef9633196850d9f0930fd2fd3dff33",
+      "correct": false
+    },
+    {
+      "id": "cea0bb0c123285a8",
+      "factor": 1.35,
+      "accepted": [
+        "bowl"
+      ],
+      "label": "pan",
+      "imageSha256": "00ee68866547f7890e441c63abe158be2a41de1f9e8b7048fbdfeeee94272ff6",
+      "correct": false
+    },
+    {
+      "id": "ad559c3c6afb0471",
+      "factor": 0.55,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "eb25211a8398812a084c0b57633d381473a955f2ed549c16db98aef11b7b04e5",
+      "correct": true
+    },
+    {
+      "id": "ad559c3c6afb0471",
+      "factor": 1,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "788133e7067ed6d1d410c09e9e2aae67a1ab423d68964429a8dacad50ab6ec4b",
+      "correct": true
+    },
+    {
+      "id": "ad559c3c6afb0471",
+      "factor": 1.35,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "3dd6f078cceaadc1c4ca6276d23518729055d536166940ca1f9ede6d31282a9e",
+      "correct": true
+    },
+    {
+      "id": "ca496701f5bb00f1",
+      "factor": 0.55,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "068dc8dad2c66a2b87a10146fbd1f06f4797b5df5b77916371fdb42232a79be1",
+      "correct": true
+    },
+    {
+      "id": "ca496701f5bb00f1",
+      "factor": 1,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "6199b98ac6591ad38a6a671c8188eff1b40980e8163b28c08fbebf9780bda24d",
+      "correct": true
+    },
+    {
+      "id": "ca496701f5bb00f1",
+      "factor": 1.35,
+      "accepted": [
+        "knife"
+      ],
+      "label": "knife",
+      "imageSha256": "02737134e56520b0a607e894d7f4d898a5018c0ea787ad5d22722ad559092912",
+      "correct": true
+    },
+    {
+      "id": "3d560da944972c84",
+      "factor": 0.55,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "knife",
+      "imageSha256": "8c8fcb6ace2acad979ea8f7b608d3d47771076620fdc841572540bec4db5afac",
+      "correct": false
+    },
+    {
+      "id": "3d560da944972c84",
+      "factor": 1,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "knife",
+      "imageSha256": "bcf3bd4a26bdabfdac84e7198c1987e536d7a7be489cd963e393002020cf6867",
+      "correct": false
+    },
+    {
+      "id": "3d560da944972c84",
+      "factor": 1.35,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "pan",
+      "imageSha256": "1ff8e60d231a457c47bd49e95e5df936d082196972afc27e2189fcd2eda2a929",
+      "correct": false
+    },
+    {
+      "id": "aa2b39663d8a9b80",
+      "factor": 0.55,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "lemon",
+      "imageSha256": "3c226bd50e475c95f269d4a2903446f35235e37452c456508c4c6e163c61b0a7",
+      "correct": true
+    },
+    {
+      "id": "aa2b39663d8a9b80",
+      "factor": 1,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "lemon",
+      "imageSha256": "242319176bd14c03777e345e859f0a66647323eae95dba9f8c9531fbf7a03409",
+      "correct": true
+    },
+    {
+      "id": "aa2b39663d8a9b80",
+      "factor": 1.35,
+      "accepted": [
+        "lemon"
+      ],
+      "label": "lemon",
+      "imageSha256": "32be08dfff90ae76bebdc7b02009f8f0560a19af9e925792adf353381467ec50",
+      "correct": true
+    },
+    {
+      "id": "41888d280a8072d3",
+      "factor": 0.55,
+      "accepted": [
+        "oven"
+      ],
+      "label": "stove",
+      "imageSha256": "cde0af2f543ed6e2ba869ed8983c2582542b983d1cfc4edf9791cc5902fd07a1",
+      "correct": false
+    },
+    {
+      "id": "41888d280a8072d3",
+      "factor": 1,
+      "accepted": [
+        "oven"
+      ],
+      "label": "stove",
+      "imageSha256": "225393313efe54ccd9634fb2b8bf953a76c71c1e99dd0b6e145f43848fac974b",
+      "correct": false
+    },
+    {
+      "id": "41888d280a8072d3",
+      "factor": 1.35,
+      "accepted": [
+        "oven"
+      ],
+      "label": "stove",
+      "imageSha256": "0742e29e89bfbf6e5e7c77a5d9f053340fea092519911d127e6649c0dcea35e0",
+      "correct": false
+    },
+    {
+      "id": "d0c6adfe060294ed",
+      "factor": 0.55,
+      "accepted": [
+        "oven"
+      ],
+      "label": "oven",
+      "imageSha256": "fa165ab71702572c809eb3540fb813fd159b2a3a46c8ed17dcd32421998eb2f4",
+      "correct": true
+    },
+    {
+      "id": "d0c6adfe060294ed",
+      "factor": 1,
+      "accepted": [
+        "oven"
+      ],
+      "label": "oven",
+      "imageSha256": "42c19aeb6f18e5cba2cedeea8589697a876ecf38de875e6977dff2c0163cbb0c",
+      "correct": true
+    },
+    {
+      "id": "d0c6adfe060294ed",
+      "factor": 1.35,
+      "accepted": [
+        "oven"
+      ],
+      "label": "oven",
+      "imageSha256": "8f79ee21d02d4851f43a9f3fec369aac0d80ffbf623b059507ee83285af45443",
+      "correct": true
+    },
+    {
+      "id": "ac5cf204296bbfae",
+      "factor": 0.55,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "a01000bd35704546b4fa69d6cda1c30bab1fffe1c8b66411b3844cea396f3468",
+      "correct": true
+    },
+    {
+      "id": "ac5cf204296bbfae",
+      "factor": 1,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "49ba6aad8d202ddcf8d466eb8da9282ac7f7f830503074d0cac2313a9507843c",
+      "correct": true
+    },
+    {
+      "id": "ac5cf204296bbfae",
+      "factor": 1.35,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "62dc05eddea8aa4c2899b618176cef9dfb53d35298dc6288f5f4c68114d632c2",
+      "correct": true
+    },
+    {
+      "id": "3dab4983c5513daf",
+      "factor": 0.55,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "3fd73f133f5a2622eefffaadfddb23fb7e7ec70724edec94f125d980dd70bca0",
+      "correct": true
+    },
+    {
+      "id": "3dab4983c5513daf",
+      "factor": 1,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "cdbe449ea0919a3a4c79f5b42cc57d2fe10705b9d7ca9a33b6dcd5160d7b16b3",
+      "correct": true
+    },
+    {
+      "id": "3dab4983c5513daf",
+      "factor": 1.35,
+      "accepted": [
+        "pan"
+      ],
+      "label": "pan",
+      "imageSha256": "6d4c6dba9979ecb97bd44001a4fcaee0879da06ac2012bef7580c59e76219a56",
+      "correct": true
+    },
+    {
+      "id": "53cc348aa9dee00f",
+      "factor": 0.55,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "pasta",
+      "imageSha256": "14f945309ff5c23e4f6fd6735af758493ec686d94924e3d127146d22f1cb0cb7",
+      "correct": true
+    },
+    {
+      "id": "53cc348aa9dee00f",
+      "factor": 1,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "pan",
+      "imageSha256": "cdb19f1f3dbdae57f8e8b7406d866908125e6f241fe3438aa5f02b5c71db111b",
+      "correct": false
+    },
+    {
+      "id": "53cc348aa9dee00f",
+      "factor": 1.35,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "unclear",
+      "imageSha256": "0a4bb2ae78943c9e8beba9b86a4aca0ac5db9f9b6f1bdf3f268790c7be85aeb2",
+      "correct": false
+    },
+    {
+      "id": "709f524f0980400c",
+      "factor": 0.55,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "unclear",
+      "imageSha256": "8afdf099e2fe2485405c337d4487b6f59661ec3a8baaf1b192437cfb24d240ac",
+      "correct": false
+    },
+    {
+      "id": "709f524f0980400c",
+      "factor": 1,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "unclear",
+      "imageSha256": "ae9acb57b747ee3cc1e8437c870249679873ac1f13b88ae09acc136228f89600",
+      "correct": false
+    },
+    {
+      "id": "709f524f0980400c",
+      "factor": 1.35,
+      "accepted": [
+        "pasta"
+      ],
+      "label": "unclear",
+      "imageSha256": "c4f94cf547cad46a3db698ea98e480ba2336b065f37f70c7feed6322e52236a8",
+      "correct": false
+    },
+    {
+      "id": "68f42c5bd9fec4a7",
+      "factor": 0.55,
+      "accepted": [
+        "stove"
+      ],
+      "label": "stove",
+      "imageSha256": "ed5e40761feef3a4f8d5ab7dce2642987ae8f43a8bc2840acd440537befb6769",
+      "correct": true
+    },
+    {
+      "id": "68f42c5bd9fec4a7",
+      "factor": 1,
+      "accepted": [
+        "stove"
+      ],
+      "label": "stove",
+      "imageSha256": "ee1d18e6454a095fae581835538cc0dae7d19726d1f8e467067fb7cc5f422e2c",
+      "correct": true
+    },
+    {
+      "id": "68f42c5bd9fec4a7",
+      "factor": 1.35,
+      "accepted": [
+        "stove"
+      ],
+      "label": "stove",
+      "imageSha256": "d033a37c39546efd0762e731b09791fe9ce089c43e785b1e634c455759e715c5",
+      "correct": true
+    },
+    {
+      "id": "616b87c828ea63a7",
+      "factor": 0.55,
+      "accepted": [
+        "stove"
+      ],
+      "label": "pan",
+      "imageSha256": "f9104942e59c14bbf8b7f22a41303b2cb90c009da8d9ac108d6484d28f0cfd4f",
+      "correct": false
+    },
+    {
+      "id": "616b87c828ea63a7",
+      "factor": 1,
+      "accepted": [
+        "stove"
+      ],
+      "label": "pan",
+      "imageSha256": "c4db50f65afeb4c824dd41abedf39e4edf1ffc33cb2d1a571168b8c9772fb885",
+      "correct": false
+    },
+    {
+      "id": "616b87c828ea63a7",
+      "factor": 1.35,
+      "accepted": [
+        "stove"
+      ],
+      "label": "pan",
+      "imageSha256": "a1c04be2d2ed5c80a4ef1b6fa736391c79a4e630e6902ccb0c1fc865b6647c94",
+      "correct": false
+    },
+    {
+      "id": "18f0e6d3ba429447",
+      "factor": 0.55,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "unclear",
+      "imageSha256": "c2ac69f467cbfdd897805de9e89e92dbdba2d2b27e8d0466d29064a2c2fa9ba8",
+      "correct": false
+    },
+    {
+      "id": "18f0e6d3ba429447",
+      "factor": 1,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "unclear",
+      "imageSha256": "b667162011baaf0901b069b5b444a7efcf93c2884984f9a4be7dfa4938bb12ea",
+      "correct": false
+    },
+    {
+      "id": "18f0e6d3ba429447",
+      "factor": 1.35,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "tomato",
+      "imageSha256": "23fe9912b3789e6ab332e0fd19765e4b3887045e4cb66751a8e8a9199b0345a9",
+      "correct": true
+    },
+    {
+      "id": "95d0f1658cdc1912",
+      "factor": 0.55,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "chicken",
+      "imageSha256": "2fcfc7d662cbc553c1aec3168b8ef1e84bdae68d745e08daa6ceb16dbc5104e0",
+      "correct": false
+    },
+    {
+      "id": "95d0f1658cdc1912",
+      "factor": 1,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "unclear",
+      "imageSha256": "8253450c26ba93ebfb5836cbede1183ba69c95018bb2003b8ecc90b917092ebb",
+      "correct": false
+    },
+    {
+      "id": "95d0f1658cdc1912",
+      "factor": 1.35,
+      "accepted": [
+        "tomato"
+      ],
+      "label": "unclear",
+      "imageSha256": "0587f521288843d023f205fed9f01379fcfd8dab77860c715db2bea8688ca90b",
+      "correct": false
+    }
+  ]
+}

@@ -6,5 +6,6 @@ models
 node_modules
 **/__pycache__
 benchmark/results
+benchmark/hardening/results
 test
 docs

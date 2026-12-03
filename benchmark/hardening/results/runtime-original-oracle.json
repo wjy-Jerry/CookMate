@@ -1,0 +1,560 @@
+{
+  "summary": [
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "n": 16,
+      "correct": 0
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "n": 16,
+      "correct": 15
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "n": 8,
+      "correct": 0
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "n": 8,
+      "correct": 8
+    }
+  ],
+  "rows": [
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much garlic",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 3,
+      "actual": null,
+      "passed": false,
+      "ms": 0.2640000000000029
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much olive oil",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 2,
+      "actual": null,
+      "passed": false,
+      "ms": 0.0742000000000047
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much chicken breast",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 400,
+      "actual": null,
+      "passed": false,
+      "ms": 0.008900000000004127
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much lemon",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 1,
+      "actual": null,
+      "passed": false,
+      "ms": 0.008500000000005059
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions mince",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 1,
+      "actual": [],
+      "passed": false,
+      "ms": 0.03249999999999886
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions garlic",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 3,
+      "actual": [],
+      "passed": false,
+      "ms": 0.021399999999999864
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions golden",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 4,
+      "actual": [],
+      "passed": false,
+      "ms": 0.00840000000000174
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions simmer",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 5,
+      "actual": [],
+      "passed": false,
+      "ms": 0.006800000000005468
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much parmesan",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 60,
+      "actual": null,
+      "passed": false,
+      "ms": 0.007799999999996032
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much pasta",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 180,
+      "actual": null,
+      "passed": false,
+      "ms": 0.012000000000000455
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much cream",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 60,
+      "actual": null,
+      "passed": false,
+      "ms": 0.035600000000002296
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "how much basil pesto",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 3,
+      "actual": null,
+      "passed": false,
+      "ms": 0.005699999999997374
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions salted water",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 1,
+      "actual": [],
+      "passed": false,
+      "ms": 0.0081999999999951
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions skillet",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 3,
+      "actual": [],
+      "passed": false,
+      "ms": 0.004200000000004422
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions reserve",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 5,
+      "actual": [],
+      "passed": false,
+      "ms": 0.003099999999996328
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": false,
+      "query": "which step mentions bowls",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 6,
+      "actual": [],
+      "passed": false,
+      "ms": 0.004199999999997317
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 3,
+      "recipe": 0,
+      "ingredient": "garlic",
+      "expected": 4.5,
+      "actual": 3,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 5,
+      "recipe": 0,
+      "ingredient": "garlic",
+      "expected": 7.5,
+      "actual": 3,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 3,
+      "recipe": 0,
+      "ingredient": "lemon",
+      "expected": 1.5,
+      "actual": 1,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 5,
+      "recipe": 0,
+      "ingredient": "lemon",
+      "expected": 2.5,
+      "actual": 1,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 3,
+      "recipe": 1,
+      "ingredient": "pasta",
+      "expected": 270,
+      "actual": 180,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 5,
+      "recipe": 1,
+      "ingredient": "pasta",
+      "expected": 450,
+      "actual": 180,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 3,
+      "recipe": 1,
+      "ingredient": "cream",
+      "expected": 90,
+      "actual": 60,
+      "passed": false
+    },
+    {
+      "experiment": "memory",
+      "enabled": false,
+      "servings": 5,
+      "recipe": 1,
+      "ingredient": "cream",
+      "expected": 150,
+      "actual": 60,
+      "passed": false
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much garlic",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 3,
+      "actual": 3,
+      "passed": true,
+      "ms": 0.014800000000001035
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much olive oil",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 2,
+      "actual": 2,
+      "passed": true,
+      "ms": 0.020699999999997942
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much chicken breast",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 400,
+      "actual": 400,
+      "passed": true,
+      "ms": 0.015200000000000102
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much lemon",
+      "recipe": 0,
+      "kind": "quantity",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "ms": 0.006999999999997897
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions mince",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 1,
+      "actual": [
+        1
+      ],
+      "passed": true,
+      "ms": 0.056800000000002626
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions garlic",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 3,
+      "actual": [
+        1,
+        3
+      ],
+      "passed": true,
+      "ms": 0.023499999999998522
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions golden",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 4,
+      "actual": [
+        4
+      ],
+      "passed": true,
+      "ms": 0.024900000000002365
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions simmer",
+      "recipe": 0,
+      "kind": "step",
+      "expected": 5,
+      "actual": [
+        5
+      ],
+      "passed": true,
+      "ms": 0.020800000000001262
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much parmesan",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 60,
+      "actual": 20,
+      "passed": false,
+      "ms": 0.012300000000003308
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much pasta",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 180,
+      "actual": 180,
+      "passed": true,
+      "ms": 0.014000000000002899
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much cream",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 60,
+      "actual": 60,
+      "passed": true,
+      "ms": 0.007199999999997431
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "how much basil pesto",
+      "recipe": 1,
+      "kind": "quantity",
+      "expected": 3,
+      "actual": 3,
+      "passed": true,
+      "ms": 0.006500000000002615
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions salted water",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 1,
+      "actual": [
+        1
+      ],
+      "passed": true,
+      "ms": 0.04219999999999402
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions skillet",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 3,
+      "actual": [
+        3,
+        4
+      ],
+      "passed": true,
+      "ms": 0.01580000000000581
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions reserve",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 5,
+      "actual": [
+        5
+      ],
+      "passed": true,
+      "ms": 0.017800000000001148
+    },
+    {
+      "experiment": "retrieval",
+      "enabled": true,
+      "query": "which step mentions bowls",
+      "recipe": 1,
+      "kind": "step",
+      "expected": 6,
+      "actual": [
+        6
+      ],
+      "passed": true,
+      "ms": 0.016399999999997306
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 3,
+      "recipe": 0,
+      "ingredient": "garlic",
+      "expected": 4.5,
+      "actual": 4.5,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 5,
+      "recipe": 0,
+      "ingredient": "garlic",
+      "expected": 7.5,
+      "actual": 7.5,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 3,
+      "recipe": 0,
+      "ingredient": "lemon",
+      "expected": 1.5,
+      "actual": 1.5,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 5,
+      "recipe": 0,
+      "ingredient": "lemon",
+      "expected": 2.5,
+      "actual": 2.5,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 3,
+      "recipe": 1,
+      "ingredient": "pasta",
+      "expected": 270,
+      "actual": 270,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 5,
+      "recipe": 1,
+      "ingredient": "pasta",
+      "expected": 450,
+      "actual": 450,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 3,
+      "recipe": 1,
+      "ingredient": "cream",
+      "expected": 90,
+      "actual": 90,
+      "passed": true
+    },
+    {
+      "experiment": "memory",
+      "enabled": true,
+      "servings": 5,
+      "recipe": 1,
+      "ingredient": "cream",
+      "expected": 150,
+      "actual": 150,
+      "passed": true
+    }
+  ]
+}

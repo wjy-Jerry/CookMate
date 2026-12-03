@@ -1,0 +1,1786 @@
+{
+  "model": "Xenova/mobileclip_s0",
+  "revision": "757d59c9c6870a76a4b0306f05f5061bca15c39f",
+  "execution": "ONNX Runtime CPU, quantized",
+  "ortVersion": "1.31.1",
+  "gpuAllocatedMiB": 0,
+  "initMs": 417.3673000186682,
+  "firstMs": 83.57489999616519,
+  "processRssBeforeMiB": 320.59765625,
+  "processRssAfterMiB": 466.96484375,
+  "prompts": [
+    "a photograph of chicken",
+    "a photograph of garlic",
+    "a photograph of pasta",
+    "a photograph of tomato",
+    "a photograph of a kitchen knife",
+    "a photograph of a frying pan",
+    "a photograph of bowl",
+    "a photograph of lemon",
+    "a photograph of a gas stove",
+    "a photograph of oven",
+    "a photograph of a room or an unrelated object",
+    "a photograph of an unclear blurry photograph"
+  ],
+  "dev": {
+    "n": 32,
+    "correct": 1,
+    "imagesPerSecond": 14.516565260921139,
+    "latencyMs": {
+      "p50": 62.941,
+      "p95": 65.323,
+      "p99": 66.877
+    },
+    "rows": [
+      {
+        "id": "85b1bb9d84c02cd7",
+        "label": "unclear",
+        "cosine": 0.14171765744686127,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "dev",
+        "wallMs": 63.152599963359535
+      },
+      {
+        "id": "9014b160ff0251d1",
+        "label": "unclear",
+        "cosine": 0.1441611647605896,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "dev",
+        "wallMs": 61.74600002123043
+      },
+      {
+        "id": "d9032b832491e0f3",
+        "label": "other",
+        "cosine": 0.1615981012582779,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "dev",
+        "wallMs": 62.25359998643398
+      },
+      {
+        "id": "50291259df21a35d",
+        "label": "unclear",
+        "cosine": 0.14142867922782898,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "dev",
+        "wallMs": 61.608799966052175
+      },
+      {
+        "id": "ddb9acb01243d190",
+        "label": "tomato",
+        "cosine": 0.16958434879779816,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "dev",
+        "wallMs": 60.804300010204315
+      },
+      {
+        "id": "2880fa9149f57867",
+        "label": "tomato",
+        "cosine": 0.1347675323486328,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "dev",
+        "wallMs": 63.466699968557805
+      },
+      {
+        "id": "db7af132fd1170d2",
+        "label": "pasta",
+        "cosine": 0.06500174105167389,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "dev",
+        "wallMs": 62.96939996536821
+      },
+      {
+        "id": "b74d085a68232a3f",
+        "label": "pasta",
+        "cosine": 0.15108910202980042,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "dev",
+        "wallMs": 62.4070999911055
+      },
+      {
+        "id": "7a9bf369bbbbe699",
+        "label": "other",
+        "cosine": 0.13514302670955658,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "dev",
+        "wallMs": 66.87720003537834
+      },
+      {
+        "id": "b64b82191136fc67",
+        "label": "tomato",
+        "cosine": 0.14691880345344543,
+        "correct": true,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "dev",
+        "wallMs": 61.980900005437434
+      },
+      {
+        "id": "36214fe6cfba1273",
+        "label": "tomato",
+        "cosine": 0.13650855422019958,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "dev",
+        "wallMs": 63.75289999414235
+      },
+      {
+        "id": "9b2817d3ee2c5f97",
+        "label": "other",
+        "cosine": 0.15034346282482147,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "dev",
+        "wallMs": 65.3234000201337
+      },
+      {
+        "id": "6bc56f8366132974",
+        "label": "other",
+        "cosine": 0.1451381891965866,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "dev",
+        "wallMs": 63.5236999951303
+      },
+      {
+        "id": "635ac16656fe05fb",
+        "label": "unclear",
+        "cosine": 0.14761462807655334,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "dev",
+        "wallMs": 63.611800025682896
+      },
+      {
+        "id": "8ae2a64b957c4f36",
+        "label": "other",
+        "cosine": 0.16911545395851135,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "dev",
+        "wallMs": 62.90550000267103
+      },
+      {
+        "id": "1fc8f41dad194e06",
+        "label": "other",
+        "cosine": 0.13651582598686218,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "dev",
+        "wallMs": 64.99660003464669
+      },
+      {
+        "id": "58b5c1b5a4add461",
+        "label": "other",
+        "cosine": 0.1365801990032196,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "dev",
+        "wallMs": 63.06360004236922
+      },
+      {
+        "id": "b5bfc85ebf0c0da5",
+        "label": "pasta",
+        "cosine": 0.11423774063587189,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "dev",
+        "wallMs": 62.54410004476085
+      },
+      {
+        "id": "d07cd96a7823ccc3",
+        "label": "other",
+        "cosine": 0.19552208483219147,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "dev",
+        "wallMs": 62.38839996512979
+      },
+      {
+        "id": "bcb19dc50d80a2c9",
+        "label": "other",
+        "cosine": 0.12643341720104218,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "dev",
+        "wallMs": 61.22979999054223
+      },
+      {
+        "id": "418cdb0197426a92",
+        "label": "other",
+        "cosine": 0.1645190715789795,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "dev",
+        "wallMs": 63.28970001777634
+      },
+      {
+        "id": "44515e328e4d619d",
+        "label": "other",
+        "cosine": 0.15464046597480774,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "dev",
+        "wallMs": 63.677099999040365
+      },
+      {
+        "id": "6a1f0a0cc499fcba",
+        "label": "other",
+        "cosine": 0.11986349523067474,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "dev",
+        "wallMs": 64.28230000892654
+      },
+      {
+        "id": "3185c3e8c9966a0c",
+        "label": "other",
+        "cosine": 0.13660158216953278,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "dev",
+        "wallMs": 64.48699999600649
+      },
+      {
+        "id": "ff93272f1f840260",
+        "label": "other",
+        "cosine": 0.1471930891275406,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "dev",
+        "wallMs": 64.83569997362792
+      },
+      {
+        "id": "fab4600fdc2b48b7",
+        "label": "other",
+        "cosine": 0.1362578123807907,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "dev",
+        "wallMs": 62.9412000416778
+      },
+      {
+        "id": "2523ac25dfbfa2f8",
+        "label": "unclear",
+        "cosine": 0.1428201049566269,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "dev",
+        "wallMs": 61.60370004363358
+      },
+      {
+        "id": "bfb906dcdef46ad3",
+        "label": "other",
+        "cosine": 0.15151530504226685,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "dev",
+        "wallMs": 60.91609998838976
+      },
+      {
+        "id": "fbdc731f2043485a",
+        "label": "other",
+        "cosine": 0.18997398018836975,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "dev",
+        "wallMs": 60.62490004114807
+      },
+      {
+        "id": "987744ee1fddcc0f",
+        "label": "unclear",
+        "cosine": 0.1130218505859375,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "dev",
+        "wallMs": 60.765700007323176
+      },
+      {
+        "id": "bef1d1b7146ead5d",
+        "label": "unclear",
+        "cosine": 0.1381983757019043,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "dev",
+        "wallMs": 63.471000001300126
+      },
+      {
+        "id": "10c183f776fe5e73",
+        "label": "unclear",
+        "cosine": 0.13537921011447906,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "dev",
+        "wallMs": 60.63070002710447
+      }
+    ]
+  },
+  "test": {
+    "n": 112,
+    "correct": 4,
+    "imagesPerSecond": 14.425230180927917,
+    "latencyMs": {
+      "p50": 63.12,
+      "p95": 66.961,
+      "p99": 68.151
+    },
+    "rows": [
+      {
+        "id": "53cc348aa9dee00f",
+        "label": "pasta",
+        "cosine": 0.13489767909049988,
+        "correct": true,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 66.28970004385337
+      },
+      {
+        "id": "709f524f0980400c",
+        "label": "pasta",
+        "cosine": 0.13282349705696106,
+        "correct": true,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 64.21969999792054
+      },
+      {
+        "id": "e8b683b22cca65d8",
+        "label": "tomato",
+        "cosine": 0.1277938187122345,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 62.3809999669902
+      },
+      {
+        "id": "22bd54cd5a199e7f",
+        "label": "tomato",
+        "cosine": 0.142302006483078,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 63.63819999387488
+      },
+      {
+        "id": "18f0e6d3ba429447",
+        "label": "other",
+        "cosine": 0.11182546615600586,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 68.5139000415802
+      },
+      {
+        "id": "95d0f1658cdc1912",
+        "label": "other",
+        "cosine": 0.13124117255210876,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 62.518600025214255
+      },
+      {
+        "id": "e302218457747b78",
+        "label": "other",
+        "cosine": 0.13644935190677643,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 61.399900005199015
+      },
+      {
+        "id": "38803d0bee189f85",
+        "label": "unclear",
+        "cosine": 0.120091512799263,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 64.5168999908492
+      },
+      {
+        "id": "3d560da944972c84",
+        "label": "pasta",
+        "cosine": 0.10540888458490372,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 60.28069998137653
+      },
+      {
+        "id": "b42c9344c6d38fc8",
+        "label": "other",
+        "cosine": 0.14639322459697723,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 60.95900002401322
+      },
+      {
+        "id": "cb9a338c89c50e94",
+        "label": "other",
+        "cosine": 0.16775673627853394,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 61.111099959816784
+      },
+      {
+        "id": "cea0bb0c123285a8",
+        "label": "pasta",
+        "cosine": 0.0759839117527008,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 61.974600015673786
+      },
+      {
+        "id": "ad559c3c6afb0471",
+        "label": "pasta",
+        "cosine": 0.12667316198349,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 60.32340001547709
+      },
+      {
+        "id": "dce80d7ba8ad2390",
+        "label": "other",
+        "cosine": 0.1527450531721115,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 62.59960000170395
+      },
+      {
+        "id": "aa2b39663d8a9b80",
+        "label": "other",
+        "cosine": 0.1598854809999466,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 62.81289999606088
+      },
+      {
+        "id": "68f42c5bd9fec4a7",
+        "label": "other",
+        "cosine": 0.12325721979141235,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 63.39619995560497
+      },
+      {
+        "id": "440460bcbdfe4fa2",
+        "label": "other",
+        "cosine": 0.16863413155078888,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 60.7985999668017
+      },
+      {
+        "id": "f6fe56404a09b5e1",
+        "label": "other",
+        "cosine": 0.12811164557933807,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 61.69300002511591
+      },
+      {
+        "id": "41888d280a8072d3",
+        "label": "other",
+        "cosine": 0.11060116440057755,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 60.373100044671446
+      },
+      {
+        "id": "6a67aec8d5309910",
+        "label": "other",
+        "cosine": 0.12736009061336517,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 63.423899991903454
+      },
+      {
+        "id": "f69adb509240c2e9",
+        "label": "lemon",
+        "cosine": 0.13292577862739563,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 61.65659998077899
+      },
+      {
+        "id": "fd0ca27b7ea3663d",
+        "label": "unclear",
+        "cosine": 0.14750134944915771,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 60.8922999817878
+      },
+      {
+        "id": "cc2ccb69d9b6a651",
+        "label": "unclear",
+        "cosine": 0.15070867538452148,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 67.57200002903119
+      },
+      {
+        "id": "527c5821fba5ac98",
+        "label": "other",
+        "cosine": 0.1397574245929718,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 63.422300037927926
+      },
+      {
+        "id": "b12ed97b197f9c45",
+        "label": "other",
+        "cosine": 0.13895194232463837,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 61.49550003465265
+      },
+      {
+        "id": "958db65f66dd29ea",
+        "label": "other",
+        "cosine": 0.1313595324754715,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 60.56399998487905
+      },
+      {
+        "id": "24dc4595b1b03f84",
+        "label": "unclear",
+        "cosine": 0.16182376444339752,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 64.63879998773336
+      },
+      {
+        "id": "e4b801c660eab0bd",
+        "label": "other",
+        "cosine": 0.1381818801164627,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 61.32249999791384
+      },
+      {
+        "id": "8426ee6831e88e68",
+        "label": "other",
+        "cosine": 0.13259680569171906,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 61.20060000102967
+      },
+      {
+        "id": "12727e5c555c41ec",
+        "label": "other",
+        "cosine": 0.15938657522201538,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 62.288900022394955
+      },
+      {
+        "id": "856147ad620858ee",
+        "label": "unclear",
+        "cosine": 0.10452346503734589,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 62.94400000479072
+      },
+      {
+        "id": "dbb0426e20917440",
+        "label": "other",
+        "cosine": 0.16778478026390076,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 63.42739996034652
+      },
+      {
+        "id": "aaf16cba2aaf8001",
+        "label": "other",
+        "cosine": 0.15521329641342163,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 61.96650001220405
+      },
+      {
+        "id": "d0c6adfe060294ed",
+        "label": "unclear",
+        "cosine": 0.13714241981506348,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 60.620600008405745
+      },
+      {
+        "id": "f91088dbfdaf8d26",
+        "label": "other",
+        "cosine": 0.13713929057121277,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 65.17570000141859
+      },
+      {
+        "id": "bdef7fb177788c3d",
+        "label": "unclear",
+        "cosine": 0.1440977156162262,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 63.11980000464246
+      },
+      {
+        "id": "3608c5c12183f9aa",
+        "label": "other",
+        "cosine": 0.14386746287345886,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 61.881500005256385
+      },
+      {
+        "id": "b4712091a42c8ea4",
+        "label": "other",
+        "cosine": 0.13681118190288544,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 64.05270000686869
+      },
+      {
+        "id": "652acb4266a31500",
+        "label": "unclear",
+        "cosine": 0.14364348351955414,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 65.58200001018122
+      },
+      {
+        "id": "1c68d9eb5a921a43",
+        "label": "other",
+        "cosine": 0.15065093338489532,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 63.35070001659915
+      },
+      {
+        "id": "d6fdb7f6b0d43d19",
+        "label": "unclear",
+        "cosine": 0.130640909075737,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 65.29519998002797
+      },
+      {
+        "id": "ca496701f5bb00f1",
+        "label": "unclear",
+        "cosine": 0.10495640337467194,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 66.59930001478642
+      },
+      {
+        "id": "ffc356ccf3861654",
+        "label": "pasta",
+        "cosine": 0.07120390236377716,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 64.92269999580458
+      },
+      {
+        "id": "8fdb919566b4ba09",
+        "label": "pasta",
+        "cosine": 0.09479670226573944,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 64.37709997408092
+      },
+      {
+        "id": "a0620646a2b9d6e7",
+        "label": "other",
+        "cosine": 0.17556069791316986,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 65.9942000056617
+      },
+      {
+        "id": "5377023127e59034",
+        "label": "other",
+        "cosine": 0.13283658027648926,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 62.68540001474321
+      },
+      {
+        "id": "71b37115872dac1a",
+        "label": "other",
+        "cosine": 0.12352582812309265,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 61.83729995973408
+      },
+      {
+        "id": "7856ef4679862964",
+        "label": "unclear",
+        "cosine": 0.10448326915502548,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 64.12900000577793
+      },
+      {
+        "id": "79187bfa50516097",
+        "label": "lemon",
+        "cosine": 0.11515084654092789,
+        "correct": true,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 62.91619996773079
+      },
+      {
+        "id": "ac5cf204296bbfae",
+        "label": "other",
+        "cosine": 0.13433529436588287,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 66.41790003050119
+      },
+      {
+        "id": "e1f2937a9d457b15",
+        "label": "other",
+        "cosine": 0.1509999781847,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 60.28029997833073
+      },
+      {
+        "id": "567f184e5b24f067",
+        "label": "lemon",
+        "cosine": 0.11439035832881927,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 63.2142000249587
+      },
+      {
+        "id": "cb1d48a8133c9afb",
+        "label": "unclear",
+        "cosine": 0.1649688333272934,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 61.38610001653433
+      },
+      {
+        "id": "3dab4983c5513daf",
+        "label": "pasta",
+        "cosine": 0.0620947927236557,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 60.68239995511249
+      },
+      {
+        "id": "616b87c828ea63a7",
+        "label": "other",
+        "cosine": 0.12578105926513672,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 62.659299990627915
+      },
+      {
+        "id": "6c31b74ad1e7b8ca",
+        "label": "other",
+        "cosine": 0.1711578518152237,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 63.425300002563745
+      },
+      {
+        "id": "a266447e286d2b00",
+        "label": "other",
+        "cosine": 0.13237731158733368,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 65.84210001165047
+      },
+      {
+        "id": "23ab22b183cb37cd",
+        "label": "other",
+        "cosine": 0.1450672149658203,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 62.8543000202626
+      },
+      {
+        "id": "92f9b261472a2fb5",
+        "label": "unclear",
+        "cosine": 0.14876022934913635,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 64.61529998341575
+      },
+      {
+        "id": "151ff0336676b9b4",
+        "label": "unclear",
+        "cosine": 0.15400221943855286,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 63.12319997232407
+      },
+      {
+        "id": "32fc8ec0746a0b51",
+        "label": "other",
+        "cosine": 0.1782483160495758,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 60.8302999753505
+      },
+      {
+        "id": "17d6e0c2ef2c474f",
+        "label": "other",
+        "cosine": 0.1498585343360901,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 62.15770001290366
+      },
+      {
+        "id": "6ad78bbc4b44e3c6",
+        "label": "unclear",
+        "cosine": 0.14278918504714966,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 66.0308999940753
+      },
+      {
+        "id": "6d261123912ce177",
+        "label": "other",
+        "cosine": 0.13543114066123962,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 67.24469998152927
+      },
+      {
+        "id": "171262219d941f83",
+        "label": "pasta",
+        "cosine": 0.14064720273017883,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 62.57289997301996
+      },
+      {
+        "id": "8444691a31b82ffb",
+        "label": "unclear",
+        "cosine": 0.1006292924284935,
+        "correct": false,
+        "accepted": [
+          "lemon"
+        ],
+        "designated": "lemon",
+        "partition": "test",
+        "wallMs": 63.39840003056452
+      },
+      {
+        "id": "0819e79e097b0e64",
+        "label": "pasta",
+        "cosine": 0.14370116591453552,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 65.90950000099838
+      },
+      {
+        "id": "a5c9e103a9449a41",
+        "label": "tomato",
+        "cosine": 0.1448732614517212,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 61.99899996863678
+      },
+      {
+        "id": "57107968b00b7433",
+        "label": "other",
+        "cosine": 0.13544563949108124,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 61.97360000805929
+      },
+      {
+        "id": "a495c038d94fc979",
+        "label": "other",
+        "cosine": 0.17126549780368805,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 62.99740000395104
+      },
+      {
+        "id": "36a27300d604a6c1",
+        "label": "lemon",
+        "cosine": 0.14230047166347504,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 65.26850000955164
+      },
+      {
+        "id": "6660ead275b92c0b",
+        "label": "chicken",
+        "cosine": 0.13264518976211548,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 66.73299998510629
+      },
+      {
+        "id": "15902f2d2dddd63e",
+        "label": "tomato",
+        "cosine": 0.1628676801919937,
+        "correct": true,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 65.63780002761632
+      },
+      {
+        "id": "9237651ed182576a",
+        "label": "other",
+        "cosine": 0.1286192536354065,
+        "correct": false,
+        "accepted": [
+          "tomato"
+        ],
+        "designated": "tomato",
+        "partition": "test",
+        "wallMs": 66.15960004273802
+      },
+      {
+        "id": "0f9a09c029575e12",
+        "label": "unclear",
+        "cosine": 0.16572922468185425,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 62.980599992442876
+      },
+      {
+        "id": "09d82bb286960716",
+        "label": "unclear",
+        "cosine": 0.15268951654434204,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 61.857900000177324
+      },
+      {
+        "id": "ac3ae635a0d5a679",
+        "label": "unclear",
+        "cosine": 0.1447252780199051,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 63.872599974274635
+      },
+      {
+        "id": "f3522cfd7483cc9e",
+        "label": "pasta",
+        "cosine": 0.1065497174859047,
+        "correct": false,
+        "accepted": [
+          "bowl"
+        ],
+        "designated": "bowl",
+        "partition": "test",
+        "wallMs": 66.27049995586276
+      },
+      {
+        "id": "f3afe69753018cae",
+        "label": "unclear",
+        "cosine": 0.14806830883026123,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 61.54620001325384
+      },
+      {
+        "id": "dab862ffeff4af06",
+        "label": "other",
+        "cosine": 0.17382830381393433,
+        "correct": false,
+        "accepted": [
+          "pasta"
+        ],
+        "designated": "pasta",
+        "partition": "test",
+        "wallMs": 62.07530002575368
+      },
+      {
+        "id": "e75c980c218966f0",
+        "label": "unclear",
+        "cosine": 0.13222096860408783,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 62.096500012557954
+      },
+      {
+        "id": "639515b29879a242",
+        "label": "other",
+        "cosine": 0.14017701148986816,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 68.15100001404062
+      },
+      {
+        "id": "fd8b6b2fcbf2b06d",
+        "label": "unclear",
+        "cosine": 0.151982381939888,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 63.416499993763864
+      },
+      {
+        "id": "5decb4347f30394f",
+        "label": "other",
+        "cosine": 0.14379633963108063,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 62.705299991648644
+      },
+      {
+        "id": "bf0ad1c2a08e14b3",
+        "label": "other",
+        "cosine": 0.1433098018169403,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 62.23460001638159
+      },
+      {
+        "id": "3831e090176f2fcb",
+        "label": "lemon",
+        "cosine": 0.08121750503778458,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 63.99890000466257
+      },
+      {
+        "id": "cb9a28db7dfb5afe",
+        "label": "unclear",
+        "cosine": 0.12569808959960938,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 64.2618999700062
+      },
+      {
+        "id": "d9d729c0fee44059",
+        "label": "unclear",
+        "cosine": 0.1455451101064682,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 64.61010000202805
+      },
+      {
+        "id": "8084596d4172aeb6",
+        "label": "other",
+        "cosine": 0.11545675992965698,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 63.57110000681132
+      },
+      {
+        "id": "c7c71b8189908011",
+        "label": "unclear",
+        "cosine": 0.1358138620853424,
+        "correct": false,
+        "accepted": [
+          "pan",
+          "stove"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 62.304899969603866
+      },
+      {
+        "id": "2cfb499e4024b32c",
+        "label": "other",
+        "cosine": 0.14895661175251007,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 60.77199999708682
+      },
+      {
+        "id": "00ff185256c0dc67",
+        "label": "other",
+        "cosine": 0.13077013194561005,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 65.73139998363331
+      },
+      {
+        "id": "535f6ac27e88e6d6",
+        "label": "unclear",
+        "cosine": 0.14025191962718964,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 62.43749998975545
+      },
+      {
+        "id": "7c43089cf235d1a9",
+        "label": "unclear",
+        "cosine": 0.14202497899532318,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 62.20779998693615
+      },
+      {
+        "id": "4fafa63aab9187e3",
+        "label": "pasta",
+        "cosine": 0.15198208391666412,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 65.0681999977678
+      },
+      {
+        "id": "1ff181d69ef19502",
+        "label": "other",
+        "cosine": 0.16481244564056396,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 66.96090003242716
+      },
+      {
+        "id": "eefed11264749b42",
+        "label": "unclear",
+        "cosine": 0.1394139975309372,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 63.03060002392158
+      },
+      {
+        "id": "6c93afc482872440",
+        "label": "other",
+        "cosine": 0.1543823629617691,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 62.08709999918938
+      },
+      {
+        "id": "5ec5448c6bc4e86d",
+        "label": "other",
+        "cosine": 0.13069599866867065,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 67.74259998928756
+      },
+      {
+        "id": "2c43aba1965ccc40",
+        "label": "other",
+        "cosine": 0.12485304474830627,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 65.06950000766665
+      },
+      {
+        "id": "865818e827cdfe7b",
+        "label": "other",
+        "cosine": 0.12633228302001953,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 64.73990000085905
+      },
+      {
+        "id": "c51922ae1d97c8cc",
+        "label": "unclear",
+        "cosine": 0.13358072936534882,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 63.59899998642504
+      },
+      {
+        "id": "0f3a8d79829e0af1",
+        "label": "unclear",
+        "cosine": 0.13736388087272644,
+        "correct": false,
+        "accepted": [
+          "knife"
+        ],
+        "designated": "knife",
+        "partition": "test",
+        "wallMs": 61.883000016678125
+      },
+      {
+        "id": "4d0bc744909f36f4",
+        "label": "pasta",
+        "cosine": 0.1445760726928711,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 65.04999997559935
+      },
+      {
+        "id": "02c221b14cbcc489",
+        "label": "unclear",
+        "cosine": 0.14424176514148712,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 64.26200002897531
+      },
+      {
+        "id": "f5d9d92fa89d79fb",
+        "label": "other",
+        "cosine": 0.1456117033958435,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 63.71499999659136
+      },
+      {
+        "id": "9dd5dd9bc5f8f481",
+        "label": "lemon",
+        "cosine": 0.0987885370850563,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 63.805899990256876
+      },
+      {
+        "id": "743782b4b99f67de",
+        "label": "other",
+        "cosine": 0.1461004763841629,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 62.491799995768815
+      },
+      {
+        "id": "2607f946dc091571",
+        "label": "unclear",
+        "cosine": 0.16505052149295807,
+        "correct": false,
+        "accepted": [
+          "oven",
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 64.73540002480149
+      },
+      {
+        "id": "ec35b3c29893433a",
+        "label": "other",
+        "cosine": 0.1335371732711792,
+        "correct": false,
+        "accepted": [
+          "pan"
+        ],
+        "designated": "pan",
+        "partition": "test",
+        "wallMs": 64.68099995981902
+      },
+      {
+        "id": "ca6d51ce769782ab",
+        "label": "other",
+        "cosine": 0.12036490440368652,
+        "correct": false,
+        "accepted": [
+          "oven"
+        ],
+        "designated": "oven",
+        "partition": "test",
+        "wallMs": 62.20970000140369
+      },
+      {
+        "id": "37172175625ba0f5",
+        "label": "unclear",
+        "cosine": 0.13876967132091522,
+        "correct": false,
+        "accepted": [
+          "stove"
+        ],
+        "designated": "stove",
+        "partition": "test",
+        "wallMs": 61.23059999663383
+      }
+    ]
+  }
+}

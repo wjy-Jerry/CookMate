@@ -1,0 +1,16 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "visionConfigured": false,
+  "checks": [
+    "studio launch",
+    "recipe navigation",
+    "timer confirmation and pause",
+    "local preference and timer rehydration",
+    "source-linked lookup with remembered servings",
+    "Chromium microphone replay via AudioWorklet, Vosk, and step tool",
+    "sample video capture",
+    "sample cleanup",
+    "original UI launch"
+  ]
+}

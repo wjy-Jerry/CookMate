@@ -1,0 +1,15 @@
+{
+  "rule": "within one development hit of best, then lowest p50",
+  "perModel": [
+    {
+      "model": "256m",
+      "imageSplitting": true,
+      "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3"
+    }
+  ],
+  "recommended": {
+    "model": "256m",
+    "imageSplitting": true,
+    "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3"
+  }
+}
