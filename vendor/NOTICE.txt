@@ -1,0 +1,19 @@
+Third-party components distributed with CookMate
+
+MediaPipe Hands 0.4.1675469240
+Google LLC and MediaPipe contributors. Apache License 2.0.
+Package: https://www.npmjs.com/package/@mediapipe/hands
+Project: https://github.com/google-ai-edge/mediapipe
+
+vosk-browser 0.0.8
+Vosk Browser contributors. Apache License 2.0.
+Project: https://github.com/ccoreilly/vosk-browser
+Uses Vosk API / Kaldi. Original embedded third-party notices are retained.
+CookMate modification: the worker loads the local model into MEMFS and skips the IndexedDB mount and synchronization. The model is bundled locally.
+
+Vosk small English model vosk-model-small-en-us-0.15
+Alpha Cephei. Apache License 2.0.
+Source: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Repacked as a gzip-compressed tar archive for the browser loader.
+
+Apache License 2.0 text is in LICENSE-APACHE.txt.

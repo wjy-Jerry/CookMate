@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f5ef"><link rel="icon" href="data:,"><title>CookMate · Kitchen Studio</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="mast"><div class="brand"><span class="brandmark" data-icon="chef"></span>CookMate<span class="divider"></span><span class="studio">Kitchen Studio</span></div><button id="guide" class="quiet" data-act="guide"><i data-icon="book"></i> Interaction guide</button></header>
+<main class="workspace"><section class="deviceArea" aria-label="Phone app"><div class="phone"><div class="status"><span>9:41</span><span class="system">▴▮ ▰</span></div><div id="screen"></div><div id="overlay"></div><div class="homebar"></div></div></section>
+<section class="console"><div class="sectionline"><span class="kicker"><b></b> INTERACTION STUDIO</span></div>
+<h1>Camera workspace<span>.</span></h1><p class="subtitle">Your camera feed and hands-free controls.</p>
+<div class="monitor"><div class="monitorTop"><span><i data-icon="camera"></i> Camera feed</span><em id="camBadge">OFFLINE</em></div>
+<div id="viewport"><video id="video" autoplay playsinline muted></video><canvas id="landmarks"></canvas><div class="corners"><i></i><i></i><i></i><i></i></div><div id="standby"><span class="lens" data-icon="camera"></span><strong>Camera is off</strong><small>Enable your camera to track hand gestures.</small></div><div class="viewMeta"><span id="frameLabel">● &nbsp; STANDBY</span><span>MIRRORED VIEW</span></div></div>
+<div class="equipment"><button data-act="camera" id="camControl"></button><button data-act="mic" id="micControl"></button></div></div>
+<p class="deviceNote" id="deviceNote" role="status" hidden></p>
+<div class="panelTabs"><button data-act="tab-live" id="liveTab">Interaction activity</button><button data-act="tab-demo" id="demoTab">Demo inputs</button></div><div id="panel"></div>
+</section></main><template id="modalRoot"></template><script src="icons.js"></script><script src="recipes.js"></script><script src="app.js"></script><script src="actions.js"></script><script src="voice.js"></script><script src="sensors.js"></script></body></html>
