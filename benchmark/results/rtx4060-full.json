@@ -1,0 +1,2578 @@
+{
+  "repeats": 3,
+  "config": {
+    "vision": true,
+    "model": "smolvlm-256m",
+    "tts": true
+  },
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "beganAt": "2026-12-03T12:20:36.524Z",
+  "speech": [
+    {
+      "trial": 1,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1378.2999999523163,
+      "acousticEndToFinalMs": 434.10000002384186,
+      "acousticEndToFirstOutputMs": 472.39999997615814
+    },
+    {
+      "trial": 1,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1286.699999988079,
+      "acousticEndToFinalMs": 417.4000000357628,
+      "acousticEndToFirstOutputMs": 439.69999998807907
+    },
+    {
+      "trial": 1,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2057.199999988079,
+      "acousticEndToFinalMs": 413,
+      "acousticEndToFirstOutputMs": 449.19999998807907
+    },
+    {
+      "trial": 1,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1206,
+      "acousticEndToFinalMs": 455.4000000357628,
+      "acousticEndToFirstOutputMs": 500
+    },
+    {
+      "trial": 1,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 1673.199999988079,
+      "acousticEndToFinalMs": 496.80000001192093,
+      "acousticEndToFirstOutputMs": 523.3000000119209
+    },
+    {
+      "trial": 1,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": true,
+      "starts": 0,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 1,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1867.5999999642372,
+      "acousticEndToFinalMs": 938.3000000119209,
+      "acousticEndToFirstOutputMs": 960.6999999880791
+    },
+    {
+      "trial": 1,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1812.300000011921,
+      "acousticEndToFinalMs": 941.5,
+      "acousticEndToFirstOutputMs": 962.8000000119209
+    },
+    {
+      "trial": 1,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2667.600000023842,
+      "acousticEndToFinalMs": 1029.199999988079,
+      "acousticEndToFirstOutputMs": 1063.699999988079
+    },
+    {
+      "trial": 1,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1790.300000011921,
+      "acousticEndToFinalMs": 1050.8999999761581,
+      "acousticEndToFirstOutputMs": 1087.5999999642372
+    },
+    {
+      "trial": 1,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 2197.600000023842,
+      "acousticEndToFinalMs": 1031.6000000238419,
+      "acousticEndToFirstOutputMs": 1057.5
+    },
+    {
+      "trial": 1,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 1,
+      "id": "1272-128104-0000",
+      "source": "librispeech",
+      "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+      "prediction": "mr quilter as the apostle of the middle classes and we're glad to welcome his gospel",
+      "edits": 4,
+      "words": 17,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 414.7999999523163,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 1,
+      "id": "1272-128104-0009",
+      "source": "librispeech",
+      "reference": "HE LAMENTS MOST BITTERLY THE DIVORCE THAT HAS BEEN MADE BETWEEN DECORATIVE ART AND WHAT WE USUALLY CALL PICTURES MAKES THE CUSTOMARY APPEAL TO THE LAST JUDGMENT AND REMINDS US THAT IN THE GREAT DAYS OF ART MICHAEL ANGELO WAS THE FURNISHING UPHOLSTERER",
+      "prediction": "he laments most bitterly the divorce that has been made between decorative art and what we usually call pictures makes the customary appeal to the last judgment and reminds us that integrate days of art michelangelo was the furnishing a pollster",
+      "edits": 7,
+      "words": 43,
+      "gate": true,
+      "starts": 3,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": -11717.800000011921,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 1,
+      "id": "1272-135031-0012",
+      "source": "librispeech",
+      "reference": "WHERE IS MY BROTHER NOW",
+      "prediction": "where's my brother now",
+      "edits": 2,
+      "words": 5,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 424.19999998807907,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 2,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1858.800000011921,
+      "acousticEndToFinalMs": 922.6999999880791,
+      "acousticEndToFirstOutputMs": 951.3000000119209
+    },
+    {
+      "trial": 2,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1808.199999988079,
+      "acousticEndToFinalMs": 946.8000000119209,
+      "acousticEndToFirstOutputMs": 967.3999999761581
+    },
+    {
+      "trial": 2,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2670.600000023842,
+      "acousticEndToFinalMs": 1029.699999988079,
+      "acousticEndToFirstOutputMs": 1063.4000000357628
+    },
+    {
+      "trial": 2,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1771.800000011921,
+      "acousticEndToFinalMs": 1039,
+      "acousticEndToFirstOutputMs": 1072.300000011921
+    },
+    {
+      "trial": 2,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 2168.400000035763,
+      "acousticEndToFinalMs": 1002.3999999761581,
+      "acousticEndToFirstOutputMs": 1026.800000011921
+    },
+    {
+      "trial": 2,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 2,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1356.5,
+      "acousticEndToFinalMs": 430,
+      "acousticEndToFirstOutputMs": 452.39999997615814
+    },
+    {
+      "trial": 2,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1277.1000000238419,
+      "acousticEndToFinalMs": 407.80000001192093,
+      "acousticEndToFirstOutputMs": 435.4000000357628
+    },
+    {
+      "trial": 2,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2060.599999964237,
+      "acousticEndToFinalMs": 414.39999997615814,
+      "acousticEndToFirstOutputMs": 453.7999999523163
+    },
+    {
+      "trial": 2,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1212.6000000238419,
+      "acousticEndToFinalMs": 460,
+      "acousticEndToFirstOutputMs": 505.9000000357628
+    },
+    {
+      "trial": 2,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 1661.199999988079,
+      "acousticEndToFinalMs": 481.89999997615814,
+      "acousticEndToFirstOutputMs": 508.0999999642372
+    },
+    {
+      "trial": 2,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": true,
+      "starts": 0,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 2,
+      "id": "1272-128104-0000",
+      "source": "librispeech",
+      "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+      "prediction": "mr quilter as the apostle of the middle classes and we're glad to welcome his gospel",
+      "edits": 4,
+      "words": 17,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 428.30000001192093,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 2,
+      "id": "1272-128104-0009",
+      "source": "librispeech",
+      "reference": "HE LAMENTS MOST BITTERLY THE DIVORCE THAT HAS BEEN MADE BETWEEN DECORATIVE ART AND WHAT WE USUALLY CALL PICTURES MAKES THE CUSTOMARY APPEAL TO THE LAST JUDGMENT AND REMINDS US THAT IN THE GREAT DAYS OF ART MICHAEL ANGELO WAS THE FURNISHING UPHOLSTERER",
+      "prediction": "he laments most bitterly the divorce that has been made between decorative art and what we usually call pictures makes the customary appeal to the last judgment and reminds us that integrate days of art michelangelo was the furnishing a pollster",
+      "edits": 7,
+      "words": 43,
+      "gate": true,
+      "starts": 3,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": -11713,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 2,
+      "id": "1272-135031-0012",
+      "source": "librispeech",
+      "reference": "WHERE IS MY BROTHER NOW",
+      "prediction": "where's my brother now",
+      "edits": 2,
+      "words": 5,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 422.89999997615814,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 3,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1375.800000011921,
+      "acousticEndToFinalMs": 448,
+      "acousticEndToFirstOutputMs": 475.9000000357628
+    },
+    {
+      "trial": 3,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1287.0999999642372,
+      "acousticEndToFinalMs": 424.30000001192093,
+      "acousticEndToFirstOutputMs": 445.19999998807907
+    },
+    {
+      "trial": 3,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2076.800000011921,
+      "acousticEndToFinalMs": 434.80000001192093,
+      "acousticEndToFirstOutputMs": 474.80000001192093
+    },
+    {
+      "trial": 3,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1260.9000000357628,
+      "acousticEndToFinalMs": 503.9000000357628,
+      "acousticEndToFirstOutputMs": 551.9000000357628
+    },
+    {
+      "trial": 3,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 1684,
+      "acousticEndToFinalMs": 513.5,
+      "acousticEndToFirstOutputMs": 540.2000000476837
+    },
+    {
+      "trial": 3,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": true,
+      "starts": 0,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 3,
+      "id": "next",
+      "source": "piper",
+      "reference": "next step",
+      "prediction": "next step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "next",
+      "success": true,
+      "leadToFirstOutputMs": 1897.699999988079,
+      "acousticEndToFinalMs": 964.2999999523163,
+      "acousticEndToFirstOutputMs": 995.1999999880791
+    },
+    {
+      "trial": 3,
+      "id": "previous",
+      "source": "piper",
+      "reference": "previous step",
+      "prediction": "previous step",
+      "edits": 0,
+      "words": 2,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "previous",
+      "success": true,
+      "leadToFirstOutputMs": 1796.5999999642372,
+      "acousticEndToFinalMs": 920.2000000476837,
+      "acousticEndToFirstOutputMs": 948.3000000119209
+    },
+    {
+      "trial": 3,
+      "id": "setTimer",
+      "source": "piper",
+      "reference": "set a timer for ten seconds",
+      "prediction": "set a timer for ten seconds",
+      "edits": 0,
+      "words": 6,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "setTimer",
+      "success": true,
+      "leadToFirstOutputMs": 2658.100000023842,
+      "acousticEndToFinalMs": 1025.2000000476837,
+      "acousticEndToFirstOutputMs": 1058.4000000357628
+    },
+    {
+      "trial": 3,
+      "id": "confirm",
+      "source": "piper",
+      "reference": "confirm",
+      "prediction": "confirm",
+      "edits": 0,
+      "words": 1,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "confirm",
+      "success": true,
+      "leadToFirstOutputMs": 1788.800000011921,
+      "acousticEndToFinalMs": 1050,
+      "acousticEndToFirstOutputMs": 1086.300000011921
+    },
+    {
+      "trial": 3,
+      "id": "pause",
+      "source": "piper",
+      "reference": "pause the timer",
+      "prediction": "pause the timer",
+      "edits": 0,
+      "words": 3,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": "pause",
+      "success": true,
+      "leadToFirstOutputMs": 2207.5,
+      "acousticEndToFinalMs": 1026.699999988079,
+      "acousticEndToFirstOutputMs": 1060.199999988079
+    },
+    {
+      "trial": 3,
+      "id": "quiet",
+      "source": "quiet",
+      "reference": "",
+      "prediction": "",
+      "edits": 0,
+      "words": 0,
+      "gate": false,
+      "starts": 1,
+      "errors": 0,
+      "exact": true,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": null,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 3,
+      "id": "1272-128104-0000",
+      "source": "librispeech",
+      "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL",
+      "prediction": "mr quilter as the apostle of the middle classes and we're glad to welcome his gospel",
+      "edits": 4,
+      "words": 17,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 439.60000002384186,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 3,
+      "id": "1272-128104-0009",
+      "source": "librispeech",
+      "reference": "HE LAMENTS MOST BITTERLY THE DIVORCE THAT HAS BEEN MADE BETWEEN DECORATIVE ART AND WHAT WE USUALLY CALL PICTURES MAKES THE CUSTOMARY APPEAL TO THE LAST JUDGMENT AND REMINDS US THAT IN THE GREAT DAYS OF ART MICHAEL ANGELO WAS THE FURNISHING UPHOLSTERER",
+      "prediction": "he laments most bitterly the divorce that has been made between decorative art and what we usually call pictures makes the customary appeal to the last judgment and reminds us that integrate days of art michelangelo was the furnishing a pollster",
+      "edits": 7,
+      "words": 43,
+      "gate": true,
+      "starts": 3,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": -11704.400000035763,
+      "acousticEndToFirstOutputMs": null
+    },
+    {
+      "trial": 3,
+      "id": "1272-135031-0012",
+      "source": "librispeech",
+      "reference": "WHERE IS MY BROTHER NOW",
+      "prediction": "where's my brother now",
+      "edits": 2,
+      "words": 5,
+      "gate": true,
+      "starts": 1,
+      "errors": 0,
+      "exact": false,
+      "action": null,
+      "success": null,
+      "leadToFirstOutputMs": null,
+      "acousticEndToFinalMs": 417.69999998807907,
+      "acousticEndToFirstOutputMs": null
+    }
+  ],
+  "vision": [
+    {
+      "trial": 1,
+      "trigger": true,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 606.6999999880791,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 590.5,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 574.6999999880791,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 553,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 560.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 560,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 554.7000000476837,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 600.0999999642372,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        }
+      ],
+      "fault": {
+        "failure": "vision.unavailable",
+        "recovery": "vision.observed",
+        "ms": 1870.800000011921,
+        "recovered": true
+      }
+    },
+    {
+      "trial": 1,
+      "trigger": false,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 643.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 603.1000000238419,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 597.6999999880791,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 599.8000000119209,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 591.7999999523163,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 584.5,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 588.8000000119209,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 611,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 568.5999999642372,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 565.9000000357628,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 565,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 564.5999999642372,
+          "correct": true
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 569.5,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 568.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 580.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 571.3999999761581,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 608.6999999880791,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 615.2000000476837,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 605.8999999761581,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 619,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "trigger": false,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 795.5999999642372,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 635.5,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 613.9000000357628,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 614.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 596.8000000119209,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 599,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 590.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 602.3999999761581,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 565.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 575.0999999642372,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 560.4000000357628,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 560.6999999880791,
+          "correct": true
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 562.7000000476837,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 563.6999999880791,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 579.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 560,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 606.9000000357628,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 610.0999999642372,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 604,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 610.2000000476837,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "trigger": true,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 638,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 579.5,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 592.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 570.8000000119209,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 567.1000000238419,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 563.6000000238419,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 570.0999999642372,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 617.8999999761581,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        }
+      ],
+      "fault": {
+        "failure": "vision.unavailable",
+        "recovery": "vision.observed",
+        "ms": 611.4000000357628,
+        "recovered": true
+      }
+    },
+    {
+      "trial": 3,
+      "trigger": true,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 620.2000000476837,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 617,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 596.3999999761581,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 582,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 590.5999999642372,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 591.6999999880791,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 578.4000000357628,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 623.1000000238419,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.skipped",
+          "ms": null,
+          "correct": false
+        }
+      ],
+      "fault": {
+        "failure": "vision.unavailable",
+        "recovery": "vision.observed",
+        "ms": 902,
+        "recovered": true
+      }
+    },
+    {
+      "trial": 3,
+      "trigger": false,
+      "rows": [
+        {
+          "scene": 1,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 610.8999999761581,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 632.5,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 627.4000000357628,
+          "correct": false
+        },
+        {
+          "scene": 1,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 632,
+          "correct": false
+        },
+        {
+          "scene": 2,
+          "frame": 1,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 606,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 2,
+          "expected": "pasta",
+          "kind": "vision.changed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 620.5,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 3,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 619.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 2,
+          "frame": 4,
+          "expected": "pasta",
+          "kind": "vision.observed",
+          "label": "pasta",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 3
+          },
+          "ms": 612.8999999761581,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 1,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 595.1999999880791,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 2,
+          "expected": "chicken",
+          "kind": "vision.changed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 587.5,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 3,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 598.3000000119209,
+          "correct": true
+        },
+        {
+          "scene": 3,
+          "frame": 4,
+          "expected": "chicken",
+          "kind": "vision.observed",
+          "label": "chicken",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 601.3000000119209,
+          "correct": true
+        },
+        {
+          "scene": 4,
+          "frame": 1,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 603.5,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 2,
+          "expected": "unclear",
+          "kind": "vision.changed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 573.8000000119209,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 3,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 589.9000000357628,
+          "correct": false
+        },
+        {
+          "scene": 4,
+          "frame": 4,
+          "expected": "unclear",
+          "kind": "vision.observed",
+          "label": "garlic",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 2
+          },
+          "ms": 572,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 1,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 646.8999999761581,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 2,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 634.1999999880791,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 3,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 611.3000000119209,
+          "correct": false
+        },
+        {
+          "scene": 5,
+          "frame": 4,
+          "expected": "garlic",
+          "kind": "vision.observed",
+          "label": "unclear",
+          "model": "smolvlm-256m",
+          "tokens": {
+            "input": 923,
+            "output": 4
+          },
+          "ms": 632.5,
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "barge": [
+    {
+      "trial": 1,
+      "enabled": true,
+      "stopped": true,
+      "stillPlaying": false,
+      "acousticOnsetToCancelMs": 47.60000002384186
+    },
+    {
+      "trial": 1,
+      "enabled": false,
+      "stopped": false,
+      "stillPlaying": true,
+      "acousticOnsetToCancelMs": null
+    },
+    {
+      "trial": 2,
+      "enabled": false,
+      "stopped": false,
+      "stillPlaying": true,
+      "acousticOnsetToCancelMs": null
+    },
+    {
+      "trial": 2,
+      "enabled": true,
+      "stopped": true,
+      "stillPlaying": false,
+      "acousticOnsetToCancelMs": 48.59999996423721
+    },
+    {
+      "trial": 3,
+      "enabled": true,
+      "stopped": true,
+      "stillPlaying": false,
+      "acousticOnsetToCancelMs": 49.69999998807907
+    },
+    {
+      "trial": 3,
+      "enabled": false,
+      "stopped": false,
+      "stillPlaying": true,
+      "acousticOnsetToCancelMs": null
+    }
+  ],
+  "persistence": [
+    {
+      "trial": 1,
+      "memory": true,
+      "preferenceRecalled": true,
+      "recovered": true,
+      "ms": 0.699999988079071
+    },
+    {
+      "trial": 1,
+      "memory": false,
+      "preferenceRecalled": false,
+      "recovered": true,
+      "ms": 0.19999998807907104
+    },
+    {
+      "trial": 2,
+      "memory": false,
+      "preferenceRecalled": false,
+      "recovered": true,
+      "ms": 0.09999996423721313
+    },
+    {
+      "trial": 2,
+      "memory": true,
+      "preferenceRecalled": true,
+      "recovered": true,
+      "ms": 0.30000001192092896
+    },
+    {
+      "trial": 3,
+      "memory": true,
+      "preferenceRecalled": true,
+      "recovered": true,
+      "ms": 0.19999998807907104
+    },
+    {
+      "trial": 3,
+      "memory": false,
+      "preferenceRecalled": false,
+      "recovered": true,
+      "ms": 0.30000001192092896
+    }
+  ],
+  "endedAt": "2026-12-03T12:24:06.165Z",
+  "summary": {
+    "taskSuccessPct": 100,
+    "voice": [
+      {
+        "gate": true,
+        "n": 15,
+        "exactPct": 100,
+        "werPct": 0,
+        "acousticEndToFinalMs": {
+          "n": 15,
+          "p50": 434.8,
+          "p95": 513.5
+        },
+        "taskSuccessPct": 100,
+        "successfulTasks": 15,
+        "quietFalseStarts": 0,
+        "quietTrials": 3,
+        "leadToFirstOutputMs": {
+          "n": 15,
+          "p50": 1375.8,
+          "p95": 2076.8
+        },
+        "acousticEndToFirstOutputMs": {
+          "n": 15,
+          "p50": 474.8,
+          "p95": 551.9
+        }
+      },
+      {
+        "gate": false,
+        "n": 15,
+        "exactPct": 100,
+        "werPct": 0,
+        "acousticEndToFinalMs": {
+          "n": 15,
+          "p50": 1025.2,
+          "p95": 1050.9
+        },
+        "taskSuccessPct": 100,
+        "successfulTasks": 15,
+        "quietFalseStarts": 3,
+        "quietTrials": 3,
+        "leadToFirstOutputMs": {
+          "n": 15,
+          "p50": 1867.6,
+          "p95": 2670.6
+        },
+        "acousticEndToFirstOutputMs": {
+          "n": 15,
+          "p50": 1057.5,
+          "p95": 1087.6
+        }
+      }
+    ],
+    "human": {
+      "n": 9,
+      "exactPct": 0,
+      "werPct": 20,
+      "acousticEndToFinalMs": {
+        "n": 9,
+        "p50": 417.7,
+        "p95": 439.6
+      }
+    },
+    "vision": [
+      {
+        "trigger": true,
+        "frames": 60,
+        "requests": 24,
+        "labeled": 24,
+        "frameAccuracyPct": 50,
+        "firstFrameAccuracyPct": 40,
+        "stableEvents": 9,
+        "correctStableEvents": 6,
+        "latencyMs": {
+          "n": 24,
+          "p50": 582,
+          "p95": 623.1
+        },
+        "tokenCountedRequests": 24,
+        "tokens": {
+          "input": 22152,
+          "output": 66,
+          "total": 22218
+        }
+      },
+      {
+        "trigger": false,
+        "frames": 60,
+        "requests": 60,
+        "labeled": 60,
+        "frameAccuracyPct": 40,
+        "firstFrameAccuracyPct": 40,
+        "stableEvents": 9,
+        "correctStableEvents": 6,
+        "latencyMs": {
+          "n": 60,
+          "p50": 599.8,
+          "p95": 635.5
+        },
+        "tokenCountedRequests": 60,
+        "tokens": {
+          "input": 55380,
+          "output": 180,
+          "total": 55560
+        }
+      }
+    ],
+    "interruption": [
+      {
+        "enabled": true,
+        "n": 3,
+        "stopped": 3,
+        "latencyMs": {
+          "n": 3,
+          "p50": 48.6,
+          "p95": 49.7
+        }
+      },
+      {
+        "enabled": false,
+        "n": 3,
+        "stopped": 0,
+        "latencyMs": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    ],
+    "recovery": {
+      "provider": 3,
+      "providerN": 3,
+      "state": 6,
+      "stateN": 6,
+      "memory": 3,
+      "noMemory": 0
+    }
+  },
+  "host": {
+    "platform": "win32",
+    "release": "10.0.26200",
+    "processor": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics     ",
+    "logicalCpus": 16,
+    "node": "v24.21.0",
+    "providerDevice": "NVIDIA RTX 4060 Laptop CUDA fp16"
+  }
+}

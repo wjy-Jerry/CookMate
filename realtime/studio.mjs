@@ -82,6 +82,7 @@ function updateClock() {
 
 function command(action, source = 'touch') {
   if (action.name === 'inspect') {
+    log('tool.inspect', source);
     void observe(true);
     return;
   }

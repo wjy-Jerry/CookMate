@@ -1,0 +1,37 @@
+[
+  {
+    "id": "next",
+    "file": "piper-next.wav",
+    "text": "next step",
+    "sampleRate": 22050,
+    "sha256": "0dded50cef22c072f536f5e59332c9d83df539b103968974f356a0edb0f4e6ac"
+  },
+  {
+    "id": "previous",
+    "file": "piper-previous.wav",
+    "text": "previous step",
+    "sampleRate": 22050,
+    "sha256": "4fd83eb0368f1dddfd73f450941c8902f7cddee4795d815869d412610738df44"
+  },
+  {
+    "id": "setTimer",
+    "file": "piper-setTimer.wav",
+    "text": "set a timer for ten seconds",
+    "sampleRate": 22050,
+    "sha256": "6a1c2262ed828cc4e10e26811cae615756b632baeeee5951df4b53ec71c0f4dc"
+  },
+  {
+    "id": "confirm",
+    "file": "piper-confirm.wav",
+    "text": "confirm",
+    "sampleRate": 22050,
+    "sha256": "d600f2e42ff218defc7606cb2921b53c6154945dd2aec7064edcc88979566b20"
+  },
+  {
+    "id": "pause",
+    "file": "piper-pause.wav",
+    "text": "pause the timer",
+    "sampleRate": 22050,
+    "sha256": "e83cb658229f35e732700690c8ef49515d1d2bb6a646f135f4c0fa49d18bdae8"
+  }
+]

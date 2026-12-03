@@ -3,9 +3,13 @@ import argparse
 import base64
 import io
 import json
+import os
+import shutil
+import tempfile
 import threading
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 
 
 class Vision:
@@ -50,6 +54,7 @@ def main():
     parser.add_argument("--vision")
     parser.add_argument("--piper")
     parser.add_argument("--piper-lib", help="Optional project-local pip --target path")
+    parser.add_argument("--espeak-data", help="Override Piper eSpeak data directory")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--host", default="127.0.0.1")
@@ -58,11 +63,24 @@ def main():
     if not (args.vision or args.piper):
         parser.error("provide --vision, --piper, or both")
     vision = Vision(args.vision, args.device, args.threads) if args.vision else None
+    speech_temp = None
     if args.piper:
         if args.piper_lib:
             sys.path.append(args.piper_lib)
         from piper import PiperVoice
-        voice = PiperVoice.load(args.piper)
+        from piper.phonemize_espeak import ESPEAK_DATA_DIR
+        data = Path(args.espeak_data or ESPEAK_DATA_DIR).resolve()
+        if os.name == "nt" and not str(data).isascii():
+            speech_temp = tempfile.TemporaryDirectory(prefix="cookmate-espeak-")
+            target = Path(speech_temp.name) / "espeak-ng-data"
+            if not str(target).isascii():
+                parser.error("pass --espeak-data pointing to an ASCII directory on Windows")
+            shutil.copytree(data, target)
+            data = target
+        if not (data / "phontab").is_file():
+            parser.error("Piper eSpeak data missing phontab")
+        voice = PiperVoice.load(args.piper, espeak_data_dir=data)
+        next(iter(voice.synthesize("Ready.")))
     else:
         voice = None
 
@@ -144,7 +162,11 @@ def main():
 
     with ThreadingHTTPServer((args.host, args.port), Handler) as service:
         print(f"CookMate models at http://{args.host}:{service.server_port}", flush=True)
-        service.serve_forever()
+        try:
+            service.serve_forever()
+        finally:
+            if speech_temp is not None:
+                speech_temp.cleanup()
 
 
 if __name__ == "__main__":

@@ -2,19 +2,28 @@ import { VoiceGate } from './vad.mjs';
 
 let voskTask;
 export function voiceModel() {
-  voskTask ??= new Promise((resolve, reject) => {
-    const model = new globalThis.Vosk.Model(new URL('/vendor/vosk/english.tar.gz', location.href).href, -1);
-    const timeout = setTimeout(() => finish(false), 90000);
-    function finish(ok) {
-      clearTimeout(timeout);
-      if (ok) resolve(model);
-      else {
-        model.terminate();
-        reject(new Error('Local Vosk model unavailable'));
+  voskTask ??= (async () => {
+    if (!globalThis.Vosk) await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = '/vendor/vosk/vosk.js';
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); reject(new Error('Vosk browser library unavailable')); };
+      document.head.append(script);
+    });
+    return new Promise((resolve, reject) => {
+      const model = new globalThis.Vosk.Model(new URL('/vendor/vosk/english.tar.gz', location.href).href, -1);
+      const timeout = setTimeout(() => finish(false), 90000);
+      function finish(ok) {
+        clearTimeout(timeout);
+        if (ok) resolve(model);
+        else {
+          model.terminate();
+          reject(new Error('Local Vosk model unavailable'));
+        }
       }
-    }
-    model.on('load', message => finish(message.result));
-  }).catch(error => {
+      model.on('load', message => finish(message.result));
+    });
+  })().catch(error => {
     voskTask = undefined;
     throw error;
   });
