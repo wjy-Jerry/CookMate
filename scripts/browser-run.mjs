@@ -20,6 +20,7 @@ const suite = flag('--suite', 'all');
 const screenshot = flag('--screenshot');
 const voiceSmoke = mode === 'smoke' && options.includes('--voice-smoke');
 const multimodalSmoke = mode === 'smoke' && options.includes('--multimodal-smoke');
+if (voiceSmoke && multimodalSmoke) throw Error('Choose one microphone smoke test per run');
 const profile = await mkdtemp(join(tmpdir(), 'cookmate-chromium-'));
 const server = createApp();
 await new Promise((resolve, reject) => {
@@ -148,6 +149,8 @@ try {
     await send('Page.reload');
     await until(() => evaluate("document.getElementById('servings')?.value === '5'"));
     assert.equal(await evaluate("document.getElementById('timer-state').textContent"), 'Timer paused');
+    assert.equal(await evaluate("document.getElementById('ingredient-summary').textContent"), 'Ingredients for 5 servings');
+    assert.match(await evaluate("document.getElementById('ingredients').textContent"), /1,000 g/);
     if (voiceSmoke) {
       await evaluate("document.getElementById('mic').click()");
       await until(() => evaluate("document.getElementById('mic-status')?.textContent === 'Listening'"), 95000);
@@ -170,7 +173,6 @@ try {
       assert.match(events, /tool.inspect · voice/);
       assert.match(events, /vision.observed/);
       voiceVision = await evaluate("document.getElementById('vision-status').textContent");
-      await evaluate("document.getElementById('mic').click()");
     }
     if (visionConfigured && !multimodalSmoke) {
       await until(() => evaluate("document.getElementById('inspect')?.disabled === false"));
@@ -181,6 +183,7 @@ try {
       const capture = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
       await writeFile(resolve(screenshot), Buffer.from(capture.data, 'base64'));
     }
+    if (multimodalSmoke) await evaluate("document.getElementById('mic').click()");
     await evaluate("document.getElementById('sample').click()");
     assert.equal(await evaluate("document.getElementById('video').srcObject === null"), true);
     await send('Page.navigate', { url: base + '/legacy' });

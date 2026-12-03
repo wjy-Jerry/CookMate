@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { difference, VisionLoop } from '../realtime/perception.mjs';
+import { difference, hasSceneDetail, VisionLoop } from '../realtime/perception.mjs';
 import { VoiceGate } from '../realtime/vad.mjs';
 import { SpeechInput, SpeechOutput } from '../realtime/speech.mjs';
 
@@ -60,6 +60,16 @@ test('does not overlap vision requests and ignores results after stop', async ()
   assert.equal(signal.aborted, true);
   finish({ label: 'pasta' });
   assert.equal((await old).kind, 'vision.stale');
+});
+
+test('returns unclear for a near-uniform frame without encoding or calling a model', async () => {
+  assert.equal(hasSceneDetail(Uint8Array.of(8, 40, 80, 10, 43, 84)), false);
+  assert.equal(hasSceneDetail(Uint8Array.of(8, 40, 80, 18, 40, 80)), true);
+  const loop = new VisionLoop({ classify: () => assert.fail('blank frame reached the model') });
+  const result = await loop.submit({ sample: Uint8Array.of(9, 8, 9), hasDetail: false,
+    image: () => assert.fail('blank frame was encoded') });
+  assert.equal(result.kind, 'vision.blank');
+  assert.equal(result.label, 'unclear');
 });
 
 test('returns recoverable provider errors and retries unchanged failed scenes', async () => {

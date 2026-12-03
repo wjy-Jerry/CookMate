@@ -11,12 +11,12 @@ export function canvasVideo(canvas, fps = 12) {
 }
 
 export async function sampleVideo() {
-  const pictures = await Promise.all(['garlic', 'pasta', 'chicken'].map(name => imageSource('/assets/' + name + '.webp')));
+  const pictures = await Promise.all(['chicken', 'pasta', 'garlic'].map(name => imageSource('/assets/' + name + '.webp')));
   const canvas = Object.assign(document.createElement('canvas'), { width: 480, height: 300 });
   const context = canvas.getContext('2d');
   let index = 0;
   const draw = () => {
-    const photo = pictures[Math.floor(index / 84) % pictures.length];
+    const photo = pictures[Math.floor(index / 120) % pictures.length];
     context.fillStyle = '#26382e';
     context.fillRect(0, 0, canvas.width, canvas.height);
     const scale = Math.min(canvas.width / photo.width, canvas.height / photo.height);

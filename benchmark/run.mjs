@@ -281,12 +281,14 @@ function summarize(raw) {
   const vision = [true, false].map(trigger => {
     const runs = raw.vision.filter(run => run.trigger === trigger);
     const rows = runs.flatMap(run => run.rows);
-    const requested = rows.filter(row => row.kind !== 'vision.skipped');
+    const blank = rows.filter(row => row.kind === 'vision.blank');
+    const requested = rows.filter(row => !['vision.skipped', 'vision.blank'].includes(row.kind));
     const decoded = requested.filter(row => row.label);
     const firstPerScene = runs.flatMap(run => run.rows.filter(row => row.frame === 1));
     const sum = key => decoded.reduce((n, row) => n + row.tokens[key], 0);
     const completeness = decoded.length > 0 && decoded.every(row => row.tokens.input !== null && row.tokens.output !== null);
     return { trigger, frames: rows.length, requests: requested.length, labeled: decoded.length,
+      blankPrechecks: blank.length, systemAccuracyPct: percent(count(decoded, 'correct') + count(blank, 'correct'), requested.length + blank.length),
       frameAccuracyPct: percent(count(decoded, 'correct'), requested.length),
       firstFrameAccuracyPct: percent(count(firstPerScene, 'correct'), firstPerScene.length),
       stableEvents: requested.filter(row => row.kind === 'vision.changed').length,
@@ -311,23 +313,26 @@ async function run() {
   const query = new URLSearchParams(location.search);
   const count = Number(query.get('repeats') ?? 3);
   if (!Number.isInteger(count) || count < 1 || count > 10) throw Error('repeats must be 1 to 10');
+  const visionOnly = query.get('suite') === 'vision';
   const config = await fetch('/api/config').then(r => r.json());
-  if (!config.vision || !config.tts) throw Error('Both local model endpoints must be configured.');
-  const context = new AudioContext({ sampleRate: 16000 });
-  await context.resume();
+  if (!config.vision || (!visionOnly && !config.tts)) throw Error('Required model endpoints are not configured.');
+  const context = visionOnly ? null : new AudioContext({ sampleRate: 16000 });
+  await context?.resume();
   try {
-    status.textContent = 'Loading Vosk and checking audio fixtures…';
-    const model = await voiceModel();
-    const human = await loadClips(context, 'librispeech');
-    const commandClips = await loadClips(context, 'piper-commands');
-    const commands = tasks.map(task => {
-      const clip = commandClips.find(item => item.id === task.action && item.text === task.text);
-      if (!clip) throw Error('Missing command fixture: ' + task.action);
-      return clip.pcm;
-    });
-    const raw = { repeats: count, config, userAgent: navigator.userAgent, beganAt: new Date().toISOString(),
+    let model, human, commands;
+    if (!visionOnly) {
+      status.textContent = 'Loading Vosk and checking audio fixtures…';
+      model = await voiceModel();
+      human = await loadClips(context, 'librispeech');
+      const commandClips = await loadClips(context, 'piper-commands');
+      commands = tasks.map(task => {
+        const clip = commandClips.find(item => item.id === task.action && item.text === task.text);
+        if (!clip) throw Error('Missing command fixture: ' + task.action);
+        return clip.pcm;
+      });
+    }
+    const raw = { repeats: count, scope: visionOnly ? 'vision' : 'all', config, userAgent: navigator.userAgent, beganAt: new Date().toISOString(),
       speech: [], vision: [], barge: [], persistence: [] };
-    const visionOnly = query.get('suite') === 'vision';
     for (let trial = 1; trial <= count; trial++) {
       status.textContent = 'Run ' + trial + ' of ' + count + ' · vision replay';
       for (const trigger of trial % 2 ? [true, false] : [false, true]) {
@@ -352,7 +357,7 @@ async function run() {
     }
     return { ...raw, endedAt: new Date().toISOString(), summary: summarize(raw) };
   } finally {
-    await context.close();
+    await context?.close();
   }
 }
 

@@ -7,7 +7,10 @@ const $ = id => document.getElementById(id);
 const video = $('video');
 const fullCanvas = document.createElement('canvas');
 const smallCanvas = Object.assign(document.createElement('canvas'), { width: 24, height: 16 });
-const agent = new CookingAgent({ recipes, storage: globalThis.localStorage });
+const amount = new Intl.NumberFormat('en', { maximumFractionDigits: 2 });
+let storage;
+try { storage = globalThis.localStorage; } catch { /* The current tab still supports cooking. */ }
+const agent = new CookingAgent({ recipes, storage });
 const vision = new VisionLoop({ classify: classifyFrame });
 let camera;
 let cameraEpoch = 0;
@@ -64,7 +67,16 @@ function render() {
   $('next').textContent = state.step === recipe.steps.length - 1 ? 'Finish' : 'Next step';
   $('default-timer').disabled = state.done;
   $('confirm-box').hidden = !agent.pending;
-  $('local-state').textContent = agent.storageHealthy ? 'Local session' : 'Session storage unavailable';
+  $('local-state').textContent = storage && agent.storageHealthy ? 'Local session' : 'Session storage unavailable';
+  const servings = state.preferences.servings;
+  $('ingredient-summary').textContent = 'Ingredients for ' + servings + (servings === 1 ? ' serving' : ' servings');
+  $('ingredients').replaceChildren(...recipe.ingredients.map(([name, quantity, unit]) => {
+    const item = document.createElement('li');
+    const count = document.createElement('span');
+    count.textContent = amount.format(quantity * servings / 2) + ' ' + unit;
+    item.append(name, count);
+    return item;
+  }));
   updateClock();
 }
 
@@ -81,6 +93,8 @@ function updateClock() {
 }
 
 function command(action, source = 'touch') {
+  const elapsed = agent.tick();
+  if (elapsed) log(elapsed.kind);
   if (action.name === 'inspect') {
     log('tool.inspect', source);
     void observe(true);
@@ -267,7 +281,8 @@ addEventListener('pagehide', () => {
 setInterval(() => {
   const event = agent.tick();
   if (event) { output(event.text); log(event.kind); }
-  render();
+  $('confirm-box').hidden = !agent.pending;
+  updateClock();
 }, 250);
 setInterval(() => { if ($('auto').checked) void observe(false); }, 650);
 render();
