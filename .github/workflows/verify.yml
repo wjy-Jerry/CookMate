@@ -1,0 +1,18 @@
+name: Verify CookMate
+on: [push, pull_request]
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run coverage
+      - run: CHROME_PATH=google-chrome node scripts/browser-run.mjs --smoke --output smoke.json
+      - run: docker compose -f compose.yaml -f compose.models.yaml config --quiet
+      - run: docker compose build studio
+      - run: docker compose up -d --wait --wait-timeout 45
+      - run: curl --fail http://127.0.0.1:8080/api/config
+      - if: always()
+        run: docker compose down

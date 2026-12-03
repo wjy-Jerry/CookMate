@@ -1,0 +1,13 @@
+services:
+  studio:
+    environment:
+      COOKMATE_VISION_URL: http://127.0.0.1:8091
+      COOKMATE_TTS_URL: http://127.0.0.1:8091
+  models:
+    build:
+      context: .
+      dockerfile: Dockerfile.models
+    network_mode: "service:studio"
+    read_only: true
+    volumes:
+      - "${COOKMATE_MODELS_DIR:-./models}:/models:ro"

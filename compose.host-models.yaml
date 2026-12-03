@@ -1,0 +1,7 @@
+services:
+  studio:
+    environment:
+      COOKMATE_VISION_URL: http://host.docker.internal:8091
+      COOKMATE_TTS_URL: http://host.docker.internal:8091
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
