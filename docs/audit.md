@@ -1,0 +1,30 @@
+# CookMate baseline audit
+
+Source: `CookMate-demo.zip` (SHA-256 `d197c548d695bf1d6e3fc3605db37063b5912e7600bf585b2190f980ac6fd50c`). The ZIP contains 33 files and no Git metadata. The `stable` ref points to the byte-preserving archive import, `420cfc7`. The activity and test claims in its README were treated as source material.
+
+| Area | Baseline behavior | Findings and 2.0 decision |
+| --- | --- | --- |
+| Entry and UI | `serve.py` launches a Python stdlib server on loopback. `index.html` loads classic scripts. `app.js` renders two recipes, practice, bookmarks and kitchen status. | The launcher serves its entire current project tree, including directory listings and any files later added. The 2.0 server serves explicit assets only. Preserve the original launcher and UI on their existing paths. |
+| Domain | `actions.js` handles navigation, timers and voice confirmations. `recipes.js` stores two six-step recipes. | UI, device callbacks, mutable session globals and wall-clock timers are tightly coupled. Only bookmarks persist. The 2.0 engine shares original recipe content and defines explicit state transitions, scoped preferences and absolute timer deadlines. |
+| Vision | `sensors.js` loads MediaPipe Hands 0.4.1675469240 and tracks swipes and palm holds. | Hand landmarks support gestures. The archive has no object/scene understanding, freshness policy or backpressure for a VLM. |
+| Audio | `voice.js` loads modified vosk-browser 0.0.8, with the bundled small English 0.15 model and a grammar. Web Audio detects high noise. Browser speech synthesis reads instructions. | Uses deprecated ScriptProcessorNode and suppresses ASR during TTS. Speech confidence uses a weakest-word heuristic. The archive has no barge-in or utterance-level instrumentation. Reuse the local model and browser recognizer in an AudioWorklet/PCM pipeline. |
+| Persistence and errors | USB/device lifecycle and permissions are handled in sensor scripts. Browser storage saves bookmarks. UI catches some device failures. | Audit JS found no testable repository abstraction for trial replay or state recovery. Transport/profiling decisions are implicit. |
+| Dependencies | No dependency manifests or build step for the original app. Bundled vendor notices identify Apache-2.0 dependencies. | Pin additional model/tool versions in the 2.0 setup guide. No general license for original first-party material was provided in the archive. Keep vendor notices intact for local delivery. |
+| Tests and coverage | The archive contains zero executable test files, test scripts, test config or coverage data. The README describes prior manual browser checks. | Historical statement could not be reproduced from the archive alone. No numerical baseline line/branch coverage can be calculated from a missing suite. The 2.0 suite tests its own modules and runs a browser replay. |
+
+## Related projects reviewed
+
+- **AgentForge** local source export `e031423fdc7e99301580c4ee659961fdad510784`. `harness/tools.py` validates calls before executing typed file operations. `harness/memory_langgraph.py` namespaces a repository catalog. `harness/trace_replay.py` separates recorded transport from event comparison. `evaluation/runtime_benchmark.py` toggles features and records repeated trials. Use these patterns for authoritative tool results, per-profile storage, run traces and ablations. The repository-oriented operations, graph dependencies and recorded providers do not belong on the live media path.
+- **FieldTalk** local checkout `b392f28e548b1faf6189ca90504b3bb4105e597c`. Its `backend/models/asr.py` and `backend/models/tts.py` use provider interfaces, and `benchmark/run.py` labels mock runs and stores case-level results. Carry over those interface and evidence patterns. Its ASR handles complete inputs, and its adapters/content target emergency communication. CookMate already ships a browser streaming engine and can avoid a second microphone transport.
+- Source imports from these projects: zero. CookMate's original vendored models and recipe data are reused directly.
+
+## Options and decisions for RTX 4060 Laptop (8,188 MiB observed)
+
+| Component | Candidates | Decision |
+| --- | --- | --- |
+| Media orchestration | [Pipecat](https://github.com/pipecat-ai/pipecat), [LiveKit Agents](https://docs.livekit.io/agents/) | Both cover turn-taking and remote transports. Single-browser capture plus a small local gateway keeps this milestone portable. |
+| VLM | [SmolVLM 256M](https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct), [Qwen2.5-VL 3B in Ollama](https://ollama.com/library/qwen2.5vl), [llama.cpp multimodal](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) | Use SmolVLM as the small reproducible provider and support Ollama locally. The Ollama 3B entry lists a 3.2 GB artifact, while runtime memory depends on context and image encoding. Compare on the same cases before choosing a default for broader use. |
+| ASR | [Vosk](https://alphacephei.com/vosk/), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Use existing Vosk weights on CPU for incremental results, leaving GPU budget available for vision. Whisper variants can be tested for broader language coverage with an incremental decoder. |
+| VAD | Energy hysteresis, [Silero VAD](https://github.com/snakers4/silero-vad) | Ship energy hysteresis with pre-roll in the browser and measure it against a disabled gate. Kitchen noise is a known limit. Silero is a candidate if the measured error warrants it. |
+| TTS | Browser OS synthesis, [Piper streaming](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/STREAMING.md) | Use an interruptible OS voice when present and opt-in local Piper for PCM streaming. Voice traffic remains local. Piper runtime and model are separately installed. |
+| Model API | [Ollama chat schema](https://docs.ollama.com/api/chat) | The server sends frames only on user opt-in and only to configured loopback or Docker host endpoints. Cloud execution and paid authorization are outside this implementation. |
