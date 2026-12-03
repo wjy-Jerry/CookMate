@@ -1,0 +1,60 @@
+* { box-sizing: border-box }
+:root { color-scheme: light; --ink: #242820; --muted: #5d6658; --green: #345844; --border: #dedfd1; --paper: #fffdf7; font-family: "Segoe UI", sans-serif }
+body { margin: 0; background: #f2f1e8; color: var(--ink); font-size: 15px }
+.top { min-height: 66px; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px max(24px,calc((100vw - 1152px) / 2)); border-bottom: 1px solid var(--border); background: var(--paper) }
+.brand { font: bold 28px Georgia,serif; text-decoration: none; color: var(--ink); letter-spacing: -.04em }
+.brand span { color: var(--green) }
+nav { display: flex; gap: 20px }
+nav a { color: var(--green); text-underline-offset: 4px }
+main { max-width: 1200px; padding: 36px 24px; margin: auto }
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 26px }
+h1, h2 { font-family: Georgia, serif; line-height: 1.08; margin: 0 }
+h1 { font-size: clamp(42px, 7vw, 75px); font-weight: normal; letter-spacing: -.065em }
+h2 { font-size: clamp(25px, 3vw, 34px); letter-spacing: -.025em }
+p { line-height: 1.5 }
+.heading p { color: var(--muted); margin: 8px 0 0 }
+.local { color: var(--green); border: 1px solid #b8c8b9; background: #e7efe4; padding: 9px 14px; border-radius: 100px; text-align: center }
+.workspace { display: grid; grid-template-columns: 1.12fr 1fr; gap: 22px; align-items: start }
+.panel { border: 1px solid var(--border); background: var(--paper); border-radius: 17px; overflow: hidden }
+.pad { padding: 23px }
+.recipe-image { height: 235px; overflow: hidden; display: grid; align-items: end; position: relative }
+.recipe-image img { position: absolute; width: 100%; height: 100%; object-fit: cover }
+.recipe-image::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent,#15190fe6) }
+.recipe-title { position: relative; z-index: 1; display: grid; gap: 5px; padding: 22px; color: white }
+.recipe-title select { width: max-content; max-width: 100%; font: bold 19px Georgia, serif }
+select, input, button { min-height: 40px; padding: 8px 11px; border: 1px solid #c9d0bf; border-radius: 7px; background: white; color: var(--ink); font: inherit }
+button { cursor: pointer; font-weight: 600; white-space: nowrap }
+button:hover:not(:disabled) { border-color: var(--green); background: #ecf2e8 }
+:focus-visible { outline: 3px solid #a45632; outline-offset: 2px }
+button:disabled { cursor: default; opacity: .45 }
+button.primary { background: var(--green); color: white; border-color: var(--green) }
+button.primary:hover:not(:disabled) { background: #254632 }
+.step-count { color: var(--muted); margin: 0 0 5px; font-weight: 600 }
+progress { accent-color: var(--green); width: 100%; height: 8px; display: block; margin-bottom: 20px }
+.instruction { color: var(--muted); min-height: 42px }
+.row, .preference { display: flex; gap: 8px; flex-wrap: wrap }
+.timer { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 23px 0 18px; padding: 15px; background: #edf1e7; border-radius: 11px }
+.timer span, .timer strong { display: block }
+.timer strong { color: var(--green); font-size: 27px; font-variant-numeric: tabular-nums }
+.preference { align-items: center }
+.preference input { width: 70px }
+.view { position: relative; display: grid; place-items: center; min-height: 195px; margin: 15px 0 12px; background: #26382e; border-radius: 10px; color: #e0ecdf; overflow: hidden }
+.view video { position: absolute; width: 100%; height: 100%; object-fit: contain }
+.option { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; cursor: pointer }
+.option input { min-height: 0; accent-color: var(--green); margin-left: 0 }
+.status, .transcript { color: var(--muted); margin: 4px 0 0; overflow-wrap: anywhere }
+.transcript:empty { display: none }
+.voice-controls { border-top: 1px solid var(--border); margin-top: 17px; padding-top: 17px }
+.voice-controls h2 { margin-bottom: 11px }
+form { margin-top: 14px }
+form label { display: block; margin-bottom: 6px }
+form input { flex: 1 0 180px; min-width: 0 }
+.response { background: #f4ede0; border-radius: 8px; margin-top: 12px; padding: 10px 12px }
+.response p { margin: 0 }
+.response .row { margin-top: 8px }
+.telemetry { margin-top: 20px; padding: 14px 20px }
+summary { cursor: pointer; color: var(--green); font-weight: 600 }
+.telemetry li { margin-bottom: 4px; font: 13px ui-monospace,monospace }
+[hidden] { display: none !important }
+@media (max-width: 850px) { .workspace { grid-template-columns: 1fr } }
+@media (max-width: 480px) { main { padding: 23px 12px }.top { padding-inline: 12px }.pad { padding: 15px }.heading { align-items: start }.local { padding: 6px 10px }.recipe-image { height: 190px } }

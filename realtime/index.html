@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CookMate | Kitchen Studio</title>
+  <link rel="stylesheet" href="/realtime/studio.css">
+  <script defer src="/recipes.js"></script>
+  <script type="module" src="/realtime/studio.mjs"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">Cook<span>Mate</span></a><nav><a href="/legacy">Original demo</a><a href="/benchmark/index.html">Benchmark</a></nav></header>
+<main>
+  <div class="heading"><div><h1>Kitchen studio</h1><p>Cook hands-free with voice, a camera and a shared timer.</p></div><span class="local" id="local-state">Local session</span></div>
+  <div class="workspace">
+    <section class="cook panel" aria-labelledby="recipe-heading">
+      <div class="recipe-image"><img id="recipe-photo" src="/assets/chicken.webp" alt=""><div class="recipe-title"><label for="recipe">Recipe</label><select id="recipe"></select></div></div>
+      <div class="pad">
+        <p class="step-count" id="step-count"></p>
+        <progress id="progress"></progress>
+        <h2 id="recipe-heading"></h2>
+        <p id="instruction" class="instruction"></p>
+        <div class="row"><button id="previous" data-command="previous">Previous</button><button data-command="repeat">Repeat</button><button id="next" class="primary" data-command="next">Next step</button></div>
+        <div class="timer">
+          <div><span id="timer-state">Timer</span><strong id="clock">—</strong></div>
+          <div class="row"><button id="default-timer">Set step timer</button><button id="pause" data-command="pause" hidden>Pause</button><button id="resume" data-command="resume" hidden>Resume</button><button id="cancel-timer" data-command="cancelTimer" hidden>Cancel timer</button></div>
+        </div>
+        <div class="preference"><label for="servings">Remember servings</label><input id="servings" type="number" min="1" max="12" value="2"><button id="remember">Save</button><button data-command="clearMemory">Clear</button></div>
+      </div>
+    </section>
+    <section class="panel devices" aria-labelledby="perception-title">
+      <div class="pad">
+        <h2 id="perception-title">Live perception</h2>
+        <div class="view"><video id="video" autoplay playsinline muted></video><span id="video-placeholder">Camera and sample video are off</span></div>
+        <div class="row"><button id="camera">Start camera</button><button id="sample">Play sample video</button><button id="inspect" disabled>Analyze frame</button></div>
+        <label class="option"><input id="auto" type="checkbox" disabled> Analyze scene changes</label>
+        <p class="status" id="vision-status" role="status">Checking local vision provider…</p>
+        <div class="voice-controls">
+          <h2>Voice controls</h2>
+          <div class="row"><button id="mic">Start microphone</button><button data-command="interrupt">Stop speaking</button></div>
+          <label class="option"><input id="voice-output" type="checkbox"> Read responses aloud</label>
+          <p class="status" id="mic-status" role="status">Microphone off</p>
+          <p class="transcript" id="transcript"></p>
+          <form id="command-form"><label for="command">Type a command</label><div class="row"><input id="command" maxlength="160" placeholder="Set a timer for ten seconds" required><button class="primary" type="submit">Send</button></div></form>
+          <div class="response" aria-live="polite"><p id="response">Try “next step” or “set a timer for ten seconds”.</p><div id="confirm-box" class="row" hidden><button class="primary" data-command="confirm">Confirm</button><button data-command="decline">Decline</button></div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <details class="panel telemetry"><summary>Session events</summary><ol id="events" reversed></ol></details>
+</main>
+</body>
+</html>
