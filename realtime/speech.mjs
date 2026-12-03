@@ -63,10 +63,11 @@ export class SpeechInput {
       return;
     }
     const rec = new this.model.KaldiRecognizer(this.rate);
-    const turn = { rec, parts: [], sent: 0, received: 0, finishing: false };
+    const turn = { rec, parts: [], sent: 0, received: 0, finishing: false,
+      traceId: crypto.randomUUID(), startedAt: performance.now() };
     this.turns.add(turn);
     this.current = turn;
-    this.start();
+    this.start(turn.traceId);
     rec.on('partialresult', ({ result }) => {
       turn.received++;
       if (this.current === turn) this.partial(result.partial || '');
@@ -79,7 +80,8 @@ export class SpeechInput {
       }
       if (turn.finishing && this.turns.has(turn)) {
         this.release(turn);
-        this.final(turn.parts.join(' '));
+        this.final(turn.parts.join(' '), { traceId: turn.traceId,
+          startedAt: turn.startedAt, flushAt: turn.flushAt, endedAt: performance.now() });
       }
     });
   }
@@ -90,6 +92,7 @@ export class SpeechInput {
     this.current = null;
     this.gate.reset();
     turn.finishing = true;
+    turn.flushAt = performance.now();
     turn.deadline = setTimeout(() => {
       this.release(turn);
       this.error();
@@ -126,8 +129,8 @@ export async function attachMicrophone(context, stream, input) {
 }
 
 export class SpeechOutput {
-  constructor({ context, piper, event = () => {} }) {
-    Object.assign(this, { context, piper, event });
+  constructor({ context, piper, buffered = false, event = () => {} }) {
+    Object.assign(this, { context, piper, buffered, event });
     this.nodes = new Set();
     this.turn = null;
   }
@@ -139,22 +142,23 @@ export class SpeechOutput {
     globalThis.speechSynthesis?.cancel();
     for (const node of this.nodes) node.stop();
     this.nodes.clear();
-    this.event('tts.interrupted', { reason });
+    this.event('tts.interrupted', { reason, traceId: this.traceId });
     return true;
   }
 
-  async speak(text) {
+  async speak(text, traceId = crypto.randomUUID()) {
     this.stop('superseded');
     const turn = new AbortController();
+    this.traceId = traceId;
     this.turn = turn;
     let first = false;
-    const started = () => {
+    const started = (scheduledMs = 0) => {
       if (this.turn !== turn || first) return;
       first = true;
-      this.event('tts.first_audio', { engine: this.piper ? 'piper' : 'os' });
+      this.event('tts.first_audio', { engine: this.piper ? 'piper' : 'os', traceId, scheduledMs });
     };
     try {
-      if (this.piper) await this.stream(text, turn.signal, started);
+      if (this.piper) await this.stream(text, turn.signal, started, traceId);
       else await this.systemVoice(text, turn.signal, started);
       if (this.turn === turn) this.event('tts.finished');
     } catch {
@@ -190,19 +194,29 @@ export class SpeechOutput {
     });
   }
 
-  async stream(text, signal, started) {
+  async stream(text, signal, started, traceId) {
     const context = this.context;
     await context.resume();
+    const requestedAt = performance.now();
     const response = await fetch('/api/tts', {
-      method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text })
+      method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'X-CookMate-Trace-ID': traceId }, body: JSON.stringify({ text })
     });
     const rate = Number(response.headers.get('x-sample-rate'));
     if (!response.ok || !response.body || rate < 8000 || rate > 48000) throw new Error('Piper unavailable');
+    const receivedHeadersAt = performance.now();
+    const durationHeader = name => {
+      const value = response.headers.get(name);
+      return value !== null && Number.isFinite(Number(value)) ? Number(value) : null;
+    };
+    this.event('tts.headers', { traceId, headerMs: receivedHeadersAt - requestedAt,
+      synthesisMs: durationHeader('X-CookMate-Synthesis-Ms'),
+      upstreamMs: durationHeader('X-CookMate-Upstream-Headers-Ms') });
     let leftover;
     let next = context.currentTime + 0.035;
     let last;
     let playback;
-    for await (const incoming of response.body) {
+    const chunks = this.buffered ? [new Uint8Array(await response.arrayBuffer())] : response.body;
+    for await (const incoming of chunks) {
       if (signal.aborted) return;
       let bytes = incoming;
       if (leftover !== undefined) {
@@ -230,7 +244,10 @@ export class SpeechOutput {
       });
       const begin = Math.max(next, context.currentTime + 0.015);
       node.start(begin);
-      if (!last) started();
+      if (!last) {
+        this.event('tts.first_pcm', { traceId, fromHeadersMs: performance.now() - receivedHeadersAt });
+        started(Math.max(0, (begin - context.currentTime) * 1000));
+      }
       next = begin + buffer.duration;
       last = node;
     }

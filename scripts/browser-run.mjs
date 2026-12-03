@@ -17,6 +17,7 @@ const mode = options.includes('--smoke') ? 'smoke' : 'benchmark';
 const report = resolve(flag('--output', 'benchmark-run.json'));
 const repeats = flag('--repeats', '3');
 const suite = flag('--suite', 'all');
+const audioSet = flag('--audio-set', 'all');
 const screenshot = flag('--screenshot');
 const voiceSmoke = mode === 'smoke' && options.includes('--voice-smoke');
 const multimodalSmoke = mode === 'smoke' && options.includes('--multimodal-smoke');
@@ -135,7 +136,9 @@ try {
   }
   await send('Runtime.enable');
   await send('Page.enable');
-  await send('Page.navigate', { url: mode === 'smoke' ? base : base + '/benchmark/index.html?repeats=' + repeats + '&suite=' + suite });
+  const benchmarkUrl = suite === 'speech21' ? '/benchmark/hardening/audio.html?set=' + encodeURIComponent(audioSet)
+    : '/benchmark/index.html?repeats=' + repeats + '&suite=' + suite;
+  await send('Page.navigate', { url: mode === 'smoke' ? base : base + benchmarkUrl });
 
   if (mode === 'smoke') {
     await until(() => evaluate("document.getElementById('recipe-heading')?.textContent === 'Prepare the ingredients'"));

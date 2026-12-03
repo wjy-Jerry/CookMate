@@ -5,7 +5,8 @@ import { extname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import { LABELS } from './realtime/perception.mjs';
+import { randomUUID } from 'node:crypto';
+import { modelLabel, VISION_PROMPT } from './realtime/perception.mjs';
 
 const root = fileURLToPath(new URL('./', import.meta.url));
 const types = { '.html': 'text/html', '.css': 'text/css', '.mjs': 'text/javascript',
@@ -60,6 +61,15 @@ export function createApp() {
       return reply(res, 200, { vision: Boolean(vision), model: vision ? model : null, tts: Boolean(tts) });
     }
     if (req.method === 'POST' && ['/api/vision', '/api/tts'].includes(pathname)) {
+      const incomingId = req.headers['x-cookmate-trace-id'];
+      const traceId = typeof incomingId === 'string' && /^[a-f0-9-]{36}$/i.test(incomingId) ? incomingId : randomUUID();
+      const began = performance.now();
+      res.setHeader('X-CookMate-Trace-ID', traceId);
+      if (process.env.COOKMATE_LOG === 'json') {
+        res.once('close', () => console.log(JSON.stringify({ event: 'gateway.request', traceId,
+          endpoint: pathname, status: res.headersSent ? res.statusCode : null,
+          complete: res.writableFinished, durationMs: performance.now() - began })));
+      }
       const origin = req.headers.origin;
       if (origin && origin !== 'http://' + req.headers.host && origin !== 'https://' + req.headers.host) {
         return reply(res, 403, { error: 'origin' });
@@ -81,19 +91,18 @@ export function createApp() {
         if (visionActive) return reply(res, 429, { error: 'vision busy' });
         visionActive = true;
         try {
-          const prompt = 'Which one item is most prominently visible? Choose from: ' +
-            LABELS.join(', ') + '. Use other for objects outside the list, and unclear if nothing is visible. Reply with a single choice.';
           const response = await fetch(vision + '/api/chat', {
-            method: 'POST', headers: { 'Content-Type': 'application/json' }, signal, redirect: 'error',
-            body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt, images: [body.image] }],
+            method: 'POST', headers: { 'Content-Type': 'application/json', 'X-CookMate-Trace-ID': traceId }, signal, redirect: 'error',
+            body: JSON.stringify({ model, messages: [{ role: 'user', content: VISION_PROMPT, images: [body.image] }],
               stream: false, options: { temperature: 0, num_ctx: 2048, num_predict: 16 } })
           });
           if (!response.ok) throw new Error('vision provider error');
           const result = await response.json();
-          const label = result.message?.content?.trim().toLowerCase().replace(/[.!]$/, '');
+          const label = modelLabel(result.message?.content);
           const count = n => Number.isSafeInteger(n) && n >= 0 ? n : null;
           return reply(res, 200, {
-            label: LABELS.includes(label) ? label : 'unclear', model,
+            label, model,
+            score: Number.isFinite(result.sequence_score) && result.sequence_score >= 0 && result.sequence_score <= 1 ? result.sequence_score : null,
             tokens: { input: count(result.prompt_eval_count), output: count(result.eval_count) }
           });
         } catch {
@@ -107,14 +116,18 @@ export function createApp() {
         return reply(res, 400, { error: 'invalid text' });
       }
       try {
+        const upstreamStarted = performance.now();
         const response = await fetch(tts + '/tts', {
-          method: 'POST', headers: { 'Content-Type': 'application/json' }, signal, redirect: 'error',
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'X-CookMate-Trace-ID': traceId }, signal, redirect: 'error',
           body: JSON.stringify({ text: body.text })
         });
         const rate = Number(response.headers.get('x-sample-rate'));
         if (!response.ok || !response.body || !Number.isInteger(rate) || rate < 8000 || rate > 48000) {
           throw new Error('TTS provider error');
         }
+        const providerMs = response.headers.get('x-cookmate-synthesis-ms');
+        if (providerMs !== null && Number.isFinite(Number(providerMs))) res.setHeader('X-CookMate-Synthesis-Ms', providerMs);
+        res.setHeader('X-CookMate-Upstream-Headers-Ms', (performance.now() - upstreamStarted).toFixed(3));
         res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'X-Sample-Rate': rate, 'Cache-Control': 'no-store' });
         res.flushHeaders();
         await pipeline(Readable.fromWeb(response.body), res, { signal });
