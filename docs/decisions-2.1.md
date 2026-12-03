@@ -1,0 +1,9 @@
+# Technical decisions
+
+1. **Keep the deterministic runtime.** Timers and stateful recipe navigation need guarded writes and explainable recovery. The new receipt is scoped and bounded. An HTTP retry is allowed for visual reads; writes are reconciled with the saved receipt. Browser profile storage remains the persistence boundary.
+2. **Use the official data partitions and public human recordings.** The original three-recipe-photo replay and synthetic commands remain smoke fixtures. Held-out photos and real recordings give independent examples. The 2.1 policy simulator shares inputs and measured model cost, so its outcomes are scoped to that replay.
+3. **Retain tiled preprocessing unless development results justify a change.** Evaluate both versions before test. Compare within one development hit and choose the lower p50. This discourages buying latency by discarding essential visual detail.
+4. **Keep scene-change sampling as the shipped default.** Evaluate fixed, semantic-probe and adaptive policies under a common timeline and count every semantic probe. A lower p50 on a subset is insufficient without reporting scene misses and requests.
+5. **Add source-linked lookup without an LLM dependency.** Active recipes are small and structured. The query path must return the cited ingredient or step and use the saved portion count. Evaluate as deterministic retrieval, separately from model inference.
+6. **Keep noisy-audio failures visible.** The 12 dB mixed control and the noise-only files measure whether the existing energy gate falsely detects speech. No noise threshold was tuned on those results. Future calibration must use fresh data.
+7. **Scope deployment evidence by environment.** Native providers and Chromium are exercised locally. Compose parsing is a separate check from building and running images. Hosted CI needs a hosted execution record before reporting success.

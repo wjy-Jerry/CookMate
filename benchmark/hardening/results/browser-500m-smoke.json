@@ -1,0 +1,16 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "visionConfigured": true,
+  "checks": [
+    "studio launch",
+    "recipe navigation",
+    "timer confirmation and pause",
+    "local preference and timer rehydration",
+    "source-linked lookup with remembered servings",
+    "sample video capture",
+    "sample frame inference",
+    "sample cleanup",
+    "original UI launch"
+  ]
+}
