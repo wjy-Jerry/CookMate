@@ -58,6 +58,11 @@ form input { flex: 1 0 180px; min-width: 0 }
 .telemetry { margin-top: 20px; padding: 14px 20px }
 summary { cursor: pointer; color: var(--green); font-weight: 600 }
 .telemetry li { margin-bottom: 4px; font: 13px ui-monospace,monospace }
+.telemetry table { border-collapse: collapse; margin: 14px 0; text-align: left }
+.telemetry caption { text-align: left; color: var(--muted); margin-bottom: 6px }
+.telemetry th, .telemetry td { padding: 5px 14px 5px 0; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums }
+.devices label[for=sampling] { margin-left: 9px }
+.devices label[for=sampling] select { min-height: 32px; padding: 4px 6px }
 [hidden] { display: none !important }
 @media (max-width: 850px) { .workspace { grid-template-columns: 1fr } }
 @media (max-width: 480px) { main { padding: 23px 12px }.top { padding-inline: 12px }.pad { padding: 15px }.heading { align-items: start }.local { padding: 6px 10px }.recipe-image { height: 190px } }

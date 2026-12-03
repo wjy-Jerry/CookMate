@@ -1,3 +1,5 @@
+import { lookupRecipe } from './recipe-lookup.mjs';
+
 const MAX_TIMER = 86_399;
 const initial = () => ({
   version: 1, recipe: 0, step: 0, done: false, timer: null, preferences: { servings: 2 }
@@ -50,6 +52,11 @@ export function intent(input) {
   if (timer) return { name: 'setTimer', seconds: duration(timer[1]) };
   const servings = /^(?:remember |set )?(?:servings (?:to|for) |i cook for )(.+)$/.exec(text);
   if (servings) return { name: 'remember', servings: number(servings[1]) };
+  if (/^(?:is |how (?:do i know|can i tell))/.test(text) && /\b(?:done|safe|cooked|dangerous|raw)\b/.test(text)) return { name: 'safety' };
+  const amount = /^how (?:much|many) (.+?)(?: (?:do i need|should i use))?$/.exec(text);
+  if (amount) return { name: 'lookup', topic: 'amount', query: amount[1] };
+  const step = /^which step (?:uses?|adds?|mentions?) (.+)$/.exec(text);
+  if (step) return { name: 'lookup', topic: 'step', query: step[1] };
   return { name: 'unknown' };
 }
 
@@ -59,14 +66,16 @@ const validTimer = timer => timer === null || (timer && (
   (timer.mode === 'paused' && integer(timer.remaining, 1, MAX_TIMER * 1000)) ||
   timer.mode === 'elapsed'
 ));
+const requestId = value => typeof value === 'string' && /^[a-z0-9-]{8,48}$/i.test(value);
 
 export class CookingAgent {
-  constructor({ recipes, storage, profile = 'default', now = Date.now, memory = true }) {
+  constructor({ recipes, storage, profile = 'default', now = Date.now, memory = true, retrieval = true }) {
     this.recipes = recipes;
     this.storage = storage;
     this.key = 'cookmate.v2.' + profile;
     this.now = now;
     this.memory = memory;
+    this.retrieval = retrieval;
     this.state = initial();
     this.pending = null;
     this.storageHealthy = true;
@@ -78,7 +87,8 @@ export class CookingAgent {
         this.state = {
           version: 1, recipe: saved.recipe, step: saved.step, done: saved.done,
           timer: saved.timer,
-          preferences: { servings: memory && integer(saved.preferences?.servings, 1, 12) ? saved.preferences.servings : 2 }
+          preferences: { servings: memory && integer(saved.preferences?.servings, 1, 12) ? saved.preferences.servings : 2 },
+          receipts: Array.isArray(saved.receipts) ? saved.receipts.filter(requestId).slice(-16) : []
         };
       }
     } catch {
@@ -89,7 +99,7 @@ export class CookingAgent {
 
   save(state) {
     this.state = state;
-    if (!this.storage) return;
+    if (!this.storage || this.inOperation) return;
     try {
       const snapshot = this.memory ? state : { ...state, preferences: { servings: 2 } };
       this.storage.setItem(this.key, JSON.stringify(snapshot));
@@ -116,8 +126,22 @@ export class CookingAgent {
     return this.state.done ? 'Recipe complete.' : 'Step ' + (this.state.step + 1) + '. ' + current[0] + '. ' + current[1];
   }
 
-  execute(command) {
+  execute(command, id) {
     this.tick();
+    if (!requestId(id)) return this.apply(command);
+    const before = this.state;
+    const receipts = before.receipts ?? [];
+    if (receipts.includes(id)) return { name: command.name, ok: true, duplicate: true, text: 'Already applied.' };
+    this.inOperation = true;
+    let result;
+    try { result = this.apply(command); }
+    finally { this.inOperation = false; }
+    if (this.state === before) return result;
+    this.save({ ...this.state, receipts: [...receipts, id].slice(-16) });
+    return { ...result, durable: Boolean(this.storage && this.storageHealthy) };
+  }
+
+  apply(command) {
     const result = (text, ok = true) => ({ name: command.name, ok, text });
     const { timer, recipe, step, done } = this.state;
     if (command.name === 'confirm') {
@@ -151,6 +175,13 @@ export class CookingAgent {
       case 'status':
       case 'repeat':
         return result(this.current());
+      case 'safety':
+        return result('CookMate cannot determine doneness or safety from a video. Check the recipe and use a suitable thermometer.', false);
+      case 'lookup': {
+        if (!this.retrieval) return result('Recipe lookup is disabled.', false);
+        const match = lookupRecipe(this.recipes[recipe], recipe, this.state.preferences.servings, command);
+        return match ? { ...result(match.text), ...match } : result('I could not find a match in the active recipe.', false);
+      }
       case 'setTimer':
       case 'cancelTimer':
         if (command.name === 'setTimer' && !integer(command.seconds, 1, MAX_TIMER)) {

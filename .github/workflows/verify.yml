@@ -9,7 +9,9 @@ jobs:
         with:
           node-version: 22
       - run: npm run coverage
+      - run: npm run test:recovery
       - run: CHROME_PATH=google-chrome node scripts/browser-run.mjs --smoke --output smoke.json
+      - run: CHROME_PATH=google-chrome node scripts/browser-run.mjs --smoke --voice-smoke --output voice-smoke.json
       - run: docker compose -f compose.yaml -f compose.models.yaml config --quiet
       - run: docker compose build studio
       - run: docker compose up -d --wait --wait-timeout 45

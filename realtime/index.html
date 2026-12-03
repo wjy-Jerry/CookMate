@@ -35,6 +35,7 @@
         <div class="view"><video id="video" autoplay playsinline muted></video><span id="video-placeholder">Camera and sample video are off</span></div>
         <div class="row"><button id="camera">Start camera</button><button id="sample">Play sample video</button><button id="inspect" disabled>Analyze frame</button></div>
         <label class="option"><input id="auto" type="checkbox" disabled> Analyze scene changes</label>
+        <label class="option" for="sampling">Sampling <select id="sampling"><option value="scene">Scene changes</option><option value="fixed">Fixed interval</option><option value="semantic">Semantic probes</option><option value="adaptive">Adaptive</option></select></label>
         <p class="status" id="vision-status" role="status">Checking local vision provider…</p>
         <div class="voice-controls">
           <h2>Voice controls</h2>
@@ -48,7 +49,10 @@
       </div>
     </section>
   </div>
-  <details class="panel telemetry"><summary>Session events</summary><ol id="events" reversed></ol></details>
+  <details class="panel telemetry"><summary>Session events and performance</summary>
+    <table><caption>Recent stage timings (ms)</caption><thead><tr><th>Stage</th><th>n</th><th>p50</th><th>p95</th></tr></thead><tbody id="perf-rows"></tbody></table>
+    <button id="export-trace">Export session timings</button><ol id="events" reversed></ol>
+  </details>
 </main>
 </body>
 </html>

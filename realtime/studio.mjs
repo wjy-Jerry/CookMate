@@ -2,6 +2,7 @@ import { CookingAgent, intent } from './agent.mjs';
 import { classifyFrame, readFrame, VisionLoop } from './perception.mjs';
 import { attachMicrophone, SpeechInput, SpeechOutput, voiceModel } from './speech.mjs';
 import { sampleVideo } from './video.mjs';
+import { TraceBuffer } from './trace.mjs';
 
 const $ = id => document.getElementById(id);
 const video = $('video');
@@ -12,6 +13,7 @@ let storage;
 try { storage = globalThis.localStorage; } catch { /* The current tab still supports cooking. */ }
 const agent = new CookingAgent({ recipes, storage });
 const vision = new VisionLoop({ classify: classifyFrame });
+const trace = new TraceBuffer();
 let camera;
 let cameraEpoch = 0;
 let microphone;
@@ -28,20 +30,40 @@ function log(kind, detail) {
   if ($('events').children.length > 30) $('events').lastElementChild.remove();
 }
 
+function measure(kind, values) {
+  trace.add(kind, values);
+  $('perf-rows').replaceChildren(...trace.summary().map(row => {
+    const line = document.createElement('tr');
+    for (const value of [row.event, row.count, row.p50.toFixed(1), row.p95.toFixed(1)]) {
+      const cell = document.createElement('td');
+      cell.textContent = value;
+      line.append(cell);
+    }
+    return line;
+  }));
+}
+
 function display(text) {
   $('response').textContent = text;
 }
 
-function output(text) {
+function output(text, traceId) {
   display(text);
   if ($('voice-output').checked) {
     speaker ??= new SpeechOutput({ context: audio(), piper: config.tts,
       event: (kind, meta) => {
         log(kind, meta?.reason || meta?.engine);
+        if (kind === 'tts.headers') {
+          measure('tts.synthesis', { traceId: meta.traceId, ms: meta.synthesisMs });
+          measure('audio.response_headers', { traceId: meta.traceId, ms: meta.headerMs });
+        }
+        if (kind === 'tts.first_pcm') measure('audio.header_to_pcm', { traceId: meta.traceId, ms: meta.fromHeadersMs });
+        if (kind === 'tts.first_audio') measure('audio.schedule_lead', { traceId: meta.traceId, ms: meta.scheduledMs });
+        if (kind === 'tts.interrupted') measure(kind, { traceId: meta.traceId, status: meta.reason });
         if (kind === 'tts.unavailable') $('mic-status').textContent = 'Local speech output unavailable. Responses remain visible.';
       }
     });
-    void speaker.speak(text);
+    void speaker.speak(text, traceId);
   }
 }
 
@@ -92,25 +114,27 @@ function updateClock() {
   $('cancel-timer').hidden = !timer || timer.mode === 'elapsed';
 }
 
-function command(action, source = 'touch') {
+function command(action, source = 'touch', traceId = crypto.randomUUID()) {
   const elapsed = agent.tick();
   if (elapsed) log(elapsed.kind);
   if (action.name === 'inspect') {
     log('tool.inspect', source);
-    void observe(true);
+    void observe(true, traceId);
     return;
   }
-  const result = agent.execute(action);
+  const started = performance.now();
+  const result = agent.execute(action, traceId);
+  measure('agent.tool', { traceId, ms: performance.now() - started, status: result.ok ? 'ok' : 'rejected' });
   log('tool.' + result.name, [source, result.ok ? 'ok' : 'rejected', result.applied].filter(Boolean).join(' / '));
   render();
   if (action.name === 'remember' || action.name === 'clearMemory') $('servings').value = agent.state.preferences.servings;
   if (action.name === 'interrupt') {
     speaker?.stop(source);
     display(result.text);
-  } else output(result.text);
+  } else output(result.text, traceId);
 }
 
-async function observe(manual) {
+async function observe(manual, traceId = crypto.randomUUID()) {
   if (!config.vision) {
     if (manual) display('Start the local vision provider to analyze a frame.');
     return;
@@ -122,7 +146,7 @@ async function observe(manual) {
   }
   const epoch = cameraEpoch;
   if (manual) $('vision-status').textContent = 'Analyzing frame…';
-  const event = await vision.submit(frame, { manual });
+  const event = await vision.submit(frame, { manual, traceId });
   if (epoch !== cameraEpoch || event.kind === 'vision.stale') return;
   if (event.kind === 'vision.busy') {
     if (manual) $('vision-status').textContent = 'An analysis is already in progress.';
@@ -130,6 +154,7 @@ async function observe(manual) {
   }
   if (event.kind === 'vision.skipped') return;
   log(event.kind, event.label);
+  measure('vision.request', { traceId, ms: event.ms, status: event.kind });
   if (event.kind === 'vision.unavailable') {
     $('vision-status').textContent = 'Vision unavailable. You can keep cooking and retry.';
     if (manual) display('Vision is unavailable. Try another frame.');
@@ -137,9 +162,10 @@ async function observe(manual) {
   }
   const label = event.label;
   const identified = !['other', 'unclear'].includes(label);
-  const description = identified ? 'Possible match: ' + label + '.' : 'No supported item identified.';
+  const description = identified ? 'Possible match: ' + label + '.' : event.kind === 'vision.uncertain'
+    ? 'Low confidence. Try a steadier, well-lit view.' : 'No supported item identified.';
   $('vision-status').textContent = description;
-  if (manual) output(description);
+  if (manual) output(description, traceId);
   if (event.kind === 'vision.changed') {
     const recipe = recipes[agent.state.recipe];
     const ingredient = recipe.ingredients.find(item => item[0].toLowerCase().includes(label));
@@ -226,11 +252,12 @@ async function toggleMic() {
       model, rate: audio().sampleRate,
       start: () => { speaker?.stop('barge-in'); $('mic-status').textContent = 'Speech detected'; },
       partial: text => { $('transcript').textContent = text; },
-      final: text => {
+      final: (text, timing) => {
         if (epoch !== micEpoch) return;
         $('transcript').textContent = text;
         $('mic-status').textContent = 'Listening';
-        if (text) command(intent(text), 'voice');
+        measure('asr.flush_to_final', { traceId: timing.traceId, ms: timing.endedAt - timing.flushAt });
+        if (text) command(intent(text), 'voice', timing.traceId);
       },
       error: () => { $('mic-status').textContent = 'Speech was not decoded. Try again or type a command.'; }
     });
@@ -268,6 +295,12 @@ $('command-form').addEventListener('submit', event => {
 $('camera').addEventListener('click', () => void startVideo('camera'));
 $('sample').addEventListener('click', () => void startVideo('sample'));
 $('inspect').addEventListener('click', () => void observe(true));
+$('sampling').addEventListener('change', event => { vision.policy.mode = event.target.value; vision.reset(); });
+$('export-trace').addEventListener('click', () => {
+  const href = URL.createObjectURL(new Blob([JSON.stringify(trace.events, null, 2)], { type: 'application/json' }));
+  Object.assign(document.createElement('a'), { href, download: 'cookmate-session-trace.json' }).click();
+  setTimeout(() => URL.revokeObjectURL(href), 1000);
+});
 $('mic').addEventListener('click', () => void toggleMic());
 $('voice-output').addEventListener('change', () => {
   if ($('voice-output').checked && config.tts) void audio().resume();
