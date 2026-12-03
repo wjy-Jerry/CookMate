@@ -154,6 +154,9 @@ try {
     assert.equal(await evaluate("document.getElementById('timer-state').textContent"), 'Timer paused');
     assert.equal(await evaluate("document.getElementById('ingredient-summary').textContent"), 'Ingredients for 5 servings');
     assert.match(await evaluate("document.getElementById('ingredients').textContent"), /1,000 g/);
+    await evaluate("document.getElementById('command').value='how much garlic';document.getElementById('command-form').requestSubmit()");
+    assert.match(await evaluate("document.getElementById('response').textContent"), /7\.5 cloves/);
+    assert.match(await evaluate("document.getElementById('response-source').textContent"), /ingredient 3/);
     if (voiceSmoke) {
       await evaluate("document.getElementById('mic').click()");
       await until(() => evaluate("document.getElementById('mic-status')?.textContent === 'Listening'"), 95000);
@@ -183,7 +186,10 @@ try {
       await until(() => evaluate("document.getElementById('events')?.textContent.includes('vision.observed')"), 35000);
     }
     if (screenshot) {
-      const capture = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+      await evaluate("document.querySelector('.telemetry').open = true");
+      const { cssContentSize } = await send('Page.getLayoutMetrics');
+      const capture = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true,
+        clip: { x: 0, y: 0, width: cssContentSize.width, height: cssContentSize.height, scale: 1 } });
       await writeFile(resolve(screenshot), Buffer.from(capture.data, 'base64'));
     }
     if (multimodalSmoke) await evaluate("document.getElementById('mic').click()");
@@ -193,7 +199,7 @@ try {
     await until(() => evaluate("document.getElementById('screen')?.textContent.includes('What are we cooking?')"));
     assert.deepEqual(browserErrors, []);
     const smoke = { mode, passed: true, visionConfigured, voiceVision, checks: [
-      'studio launch', 'recipe navigation', 'timer confirmation and pause', 'local preference and timer rehydration',
+      'studio launch', 'recipe navigation', 'timer confirmation and pause', 'local preference and timer rehydration', 'source-linked lookup with remembered servings',
       ...(voiceSmoke ? ['Chromium microphone replay via AudioWorklet, Vosk, and step tool'] : []),
       ...(multimodalSmoke ? ['Chromium microphone replay to Vosk, live video JPEG, VLM observation and Piper PCM response'] : []),
       'sample video capture', ...(visionConfigured ? ['sample frame inference'] : []), 'sample cleanup', 'original UI launch'

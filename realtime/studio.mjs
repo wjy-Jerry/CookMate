@@ -43,12 +43,15 @@ function measure(kind, values) {
   }));
 }
 
-function display(text) {
+function display(text, sources = []) {
   $('response').textContent = text;
+  $('response-source').hidden = !sources.length;
+  $('response-source').textContent = sources.map(source => recipes[source.recipe].name + ' · ' +
+    (source.kind === 'step' ? 'step ' : 'ingredient ') + source.number).join(' / ');
 }
 
-function output(text, traceId) {
-  display(text);
+function output(text, traceId, sources) {
+  display(text, sources);
   if ($('voice-output').checked) {
     speaker ??= new SpeechOutput({ context: audio(), piper: config.tts,
       event: (kind, meta) => {
@@ -131,7 +134,7 @@ function command(action, source = 'touch', traceId = crypto.randomUUID()) {
   if (action.name === 'interrupt') {
     speaker?.stop(source);
     display(result.text);
-  } else output(result.text, traceId);
+  } else output(result.text, traceId, result.sources);
 }
 
 async function observe(manual, traceId = crypto.randomUUID()) {

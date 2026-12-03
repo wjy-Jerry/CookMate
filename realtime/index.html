@@ -44,7 +44,7 @@
           <p class="status" id="mic-status" role="status">Microphone off</p>
           <p class="transcript" id="transcript"></p>
           <form id="command-form"><label for="command">Type a command</label><div class="row"><input id="command" maxlength="160" placeholder="Set a timer for ten seconds" required><button class="primary" type="submit">Send</button></div></form>
-          <div class="response" aria-live="polite"><p id="response">Try “next step” or “set a timer for ten seconds”.</p><div id="confirm-box" class="row" hidden><button class="primary" data-command="confirm">Confirm</button><button data-command="decline">Decline</button></div></div>
+          <div class="response" aria-live="polite"><p id="response">Try “next step” or “set a timer for ten seconds”.</p><p id="response-source" class="status" hidden></p><div id="confirm-box" class="row" hidden><button class="primary" data-command="confirm">Confirm</button><button data-command="decline">Decline</button></div></div>
         </div>
       </div>
     </section>
