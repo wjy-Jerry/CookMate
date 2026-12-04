@@ -2,8 +2,42 @@
 
 CookMate guides a cooking session through recipe steps, timed actions and serving preferences. One browser tab handles camera frames and speech and runs the cooking tools. Local vision and speech synthesis providers are optional for basic use and required for the full benchmark.
 
-## Quick start
+## Recommended release
 
+Use `cookmate-2.1-rc1` at commit `9692283` for the measured demo and reproducible evaluation. The default branch carries the release documentation. [Download the recommended candidate](https://github.com/wjy-Jerry/CookMate/releases/tag/cookmate-2.1-rc1).
+
+![CookMate studio with live perception, voice controls, and timing panel](CookMate-2.1-demo.png)
+
+The screenshot shows a real Chromium replay with a test microphone, sample video, local VLM inference, and Piper audio.
+
+## Architecture
+
+Browser video flows through frame sampling and temporal scene tracking to a local vision model. AudioWorklet sends microphone frames to Vosk; activity detection can interrupt Piper playback. Final transcripts enter a deterministic recipe and timer runtime with confirmation, persistent state, and bounded operation receipts. A local Node gateway correlates provider requests with browser timings. [System diagram](docs/architecture-2.1.md)
+
+## Measured benchmark
+
+| Evaluation | Result |
+| --- | --- |
+| Vision on 112 held-out Open Images photos | SmolVLM-256M with tiling: 56/112, p50 594.0 ms. SmolVLM-500M without tiling: 52/112, p50 169.7 ms. Both ran on an RTX 4060 Laptop GPU. |
+| Sampling ablation on a scripted replay of the same photos | Scene gating reduced requests from 299 to 183. Correct scene events decreased from 45 to 42. |
+| Speech Commands held-out recordings | Clean task completion was 17/18 for each mode. At 12 dB mixed noise, streaming scored 14/18 and buffered processing scored 16/18. |
+| MINDS-14 speech recognition | WER was 37.3% for streaming and 34.1% for buffered recognition on 24 telephone recordings. |
+
+[Evaluation protocol and raw results](benchmark/hardening/README.md) · [Technical report and ablations](docs/report-2.1.md)
+
+## Known limitations
+
+All latency numbers use software boundaries. The vision sampling replay uses annotated photos with scripted timing. The voice activity detector triggered on all six background-only controls in the recorded trial. The visual cue supplies an item suggestion and cannot establish doneness or hazards. Native smoke checks, Compose configuration validation, and CI static lint have been recorded. Container execution and hosted CI require separate run evidence.
+
+## Project lineage
+
+The original course prototype was a group project. The `stable` branch contains the imported course archive, and the 2.0 and 2.1 histories record later development. The later work includes local multimodal inference, guarded tool calls, persistence, source-linked recipe lookup, tracing, and the evaluation harness. The course contributors approved public publication of the project. Their work covered the initial interface designs, the integrated prototype, the course report, and the original demonstration. The 2.0 and 2.1 iterations were developed independently after the course. See [third-party notices](vendor/NOTICE.txt) and the [dataset attribution](benchmark/hardening/README.md).
+
+## Rights and attribution
+
+The original course work is credited collectively to its contributors. Permission covers the public publication of this project. No repository-wide open-source license has been granted. Bundled third-party software and models retain their original terms, including the licenses in [vendor](vendor/NOTICE.txt). Benchmark fixtures and annotations retain their respective dataset licenses and attribution. [Dataset provenance](benchmark/hardening/README.md)
+
+## Quick start
 Use Node.js 22 or later and desktop Chrome or Edge.
 
 ```sh
@@ -90,6 +124,6 @@ docker compose -f compose.yaml -f compose.models.yaml up --build
 
 The CPU sidecar shares the studio container's network namespace and reads the model weights from the host mount. It can take several seconds to initialize after the studio starts. To use a host model endpoint, use `compose.host-models.yaml` with the base file and expose the sidecar to the Docker host interface at port 8091. For GPU use on the tested Windows setup, run the CUDA provider and the Node gateway natively via loopback.
 
-## Evidence boundaries
+## Historical 2.0 evidence
 
 The demo uses a small supported item list and deterministic kitchen tools. The benchmark includes fixed Piper command waveforms, three LibriSpeech clips from one speaker, project photos presented as a browser video track, and explicit fault injection. Its output reports case-by-case labels, actual provider token counts where available, and timing at software boundaries. Refer to the report for measured conditions and coverage.
